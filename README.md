@@ -17,7 +17,7 @@
 
 **精装博物馆：** [下载独立 Deluxe 整合包](https://github.com/MujoVerse/ecosystem/releases/download/v1.21.1-rc.1/MujoVerse-Museum-Deluxe-1.21.1-rc.1.mrpack)。以普通馆为底，额外布置家具、灯具和窗框；第三方模组和光影由启动器按锁定地址下载。
 
-**教学视频：**[108 秒生态玩法](https://github.com/MujoVerse/ecosystem/releases/download/v1.21.1-rc.1/MujoVerse-Ecosystem-Guide.zh-CN.mp4) · [115 秒 Go1 入门](https://github.com/MujoVerse/ecosystem/releases/download/v1.21.1-rc.1/MujoVerse-Go1-Guide.zh-CN.mp4)。两片提供独立中文字幕；两片按十模组整合包校订。实拍画面，中文旁白使用 Fish Audio 官方音色晓彤（s2.1-pro-free）。[官网在线播放](https://mujoverse.github.io/guide/videos/)
+**教学视频：**[85 秒生态玩法](https://github.com/MujoVerse/ecosystem/releases/download/v1.21.1-rc.1/MujoVerse-Ecosystem-Guide.zh-CN.mp4) · [96 秒 Go1 入门](https://github.com/MujoVerse/ecosystem/releases/download/v1.21.1-rc.1/MujoVerse-Go1-Guide.zh-CN.mp4)。两片提供独立中文字幕；两片按十模组整合包校订。实拍画面，中文旁白使用 Fish Audio 社区音色「曼波」（上传者：168931532）（s2.1-pro-free）。[官网在线播放](https://mujoverse.github.io/guide/videos/)
 
 **内容与许可。** 四个核心模块、模板和各包的源码与许可证分别位于对应目录。T2 展品可以直接使用。实时 T2 仅提供[自备资产适配器](extensions/T2-local-adapter)，需自行合法持有匹配输入。本批不分发组内私有策略或 T2 固件权重。第三方素材并非统一 Apache 许可，详情见各包内 `NOTICE`、许可与 `provenance.json`。
 
