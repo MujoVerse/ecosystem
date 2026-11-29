@@ -1,0 +1,152 @@
+{
+ "format": "mujobots-exhibit",
+ "version": 1,
+ "id": "unitree_z1",
+ "name": "Unitree Z1",
+ "nameZh": "宇树 Z1 机械臂",
+ "maker": "Unitree Robotics",
+ "year": null,
+ "category": "arm",
+ "dof": 7,
+ "heightMetres": 0.391,
+ "blurb": "A lightweight 6-DoF robot arm from Unitree, shown with its gripper.",
+ "blurbZh": "宇树推出的轻量 6 自由度机械臂，此处带有夹爪。",
+ "licenseSpdx": "BSD-3-Clause",
+ "licenseFile": "LICENSE",
+ "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/unitree_z1",
+ "sourceCommit": "98a70c569c4c1b6da467a20012f766ee1f8dc521",
+ "sourceModel": "mujoco_menagerie/unitree_z1/z1_gripper.xml",
+ "sourceModelSha256": "b7cf72ca30b53808f70f96e1a01758cbde4912d4541abba7d24ce63b63e8e86d",
+ "coordinateTransform": "MuJoCo (x,y,z) -> Minecraft (x,z,-y); link poses relative to root",
+ "bodies": [
+  "link00",
+  "link01",
+  "link02",
+  "link03",
+  "link04",
+  "link05",
+  "link06",
+  "gripperMover"
+ ],
+ "meshes": [
+  {
+   "body": "link00",
+   "resource": "meshes/00_link00.rvmesh",
+   "color": [
+    0.5,
+    0.5,
+    0.5,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link01",
+   "resource": "meshes/01_link01.rvmesh",
+   "color": [
+    0.5,
+    0.5,
+    0.5,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link02",
+   "resource": "meshes/02_link02.rvmesh",
+   "color": [
+    0.5,
+    0.5,
+    0.5,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link03",
+   "resource": "meshes/03_link03.rvmesh",
+   "color": [
+    0.5,
+    0.5,
+    0.5,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link04",
+   "resource": "meshes/04_link04.rvmesh",
+   "color": [
+    0.5,
+    0.5,
+    0.5,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link05",
+   "resource": "meshes/05_link05.rvmesh",
+   "color": [
+    0.5,
+    0.5,
+    0.5,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link06",
+   "resource": "meshes/06_link06.rvmesh",
+   "color": [
+    0.5,
+    0.5,
+    0.5,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "gripperMover",
+   "resource": "meshes/07_grippermover.rvmesh",
+   "color": [
+    0.5,
+    0.5,
+    0.5,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  }
+ ],
+ "clips": {
+  "sweep": {
+   "resource": "clips/sweep.rmr",
+   "kind": "sweep",
+   "frames": 160,
+   "fps": 20.0,
+   "loop": true,
+   "label": "sweep"
+  },
+  "pose": {
+   "resource": "clips/pose.rmr",
+   "kind": "pose",
+   "frames": 1,
+   "fps": 1.0,
+   "loop": true,
+   "label": "pose"
+  }
+ },
+ "defaultClip": "sweep",
+ "statistics": {
+  "vertices": 16293,
+  "triangles": 25993
+ }
+}

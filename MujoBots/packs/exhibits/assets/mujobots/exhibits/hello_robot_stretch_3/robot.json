@@ -1,0 +1,883 @@
+{
+ "format": "mujobots-exhibit",
+ "version": 1,
+ "id": "hello_robot_stretch_3",
+ "name": "Hello Robot Stretch 3",
+ "nameZh": "Hello Robot Stretch 3",
+ "maker": "Hello Robot",
+ "year": 2024,
+ "category": "mobile",
+ "dof": 20,
+ "heightMetres": 1.41,
+ "blurb": "A lightweight mobile manipulator with a telescoping arm on a vertical lift.",
+ "blurbZh": "一款轻量移动操作机器人，伸缩臂安装在竖直升降柱上。",
+ "licenseSpdx": "Apache-2.0",
+ "licenseFile": "LICENSE",
+ "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/hello_robot_stretch_3",
+ "sourceCommit": "98a70c569c4c1b6da467a20012f766ee1f8dc521",
+ "sourceModel": "mujoco_menagerie/hello_robot_stretch_3/stretch.xml",
+ "sourceModelSha256": "154088989df3b3d01a184b8e2df7cb82481efcd532f2498719acf1d77f001a6d",
+ "coordinateTransform": "MuJoCo (x,y,z) -> Minecraft (x,z,-y); link poses relative to root",
+ "bodies": [
+  "base_link",
+  "link_mast",
+  "link_head",
+  "link_aruco_right_base",
+  "link_aruco_left_base",
+  "laser",
+  "link_right_wheel",
+  "link_left_wheel",
+  "link_lift",
+  "link_arm_l4",
+  "link_arm_l3",
+  "link_arm_l2",
+  "link_arm_l1",
+  "link_arm_l0",
+  "link_aruco_top_wrist",
+  "link_aruco_inner_wrist",
+  "link_wrist_yaw",
+  "link_DW3_wrist_pitch",
+  "link_SG3_gripper_body",
+  "link_SG3_aruco_d405",
+  "link_d405",
+  "link_gripper_finger_left",
+  "rubber_tip_left",
+  "link_SG3_gripper_left_finger_aruco",
+  "link_gripper_finger_right",
+  "rubber_tip_right",
+  "link_SG3_gripper_right_finger_aruco",
+  "link_aruco_shoulder",
+  "link_head_pan",
+  "link_head_tilt",
+  "link_SE3_head_nav_cam"
+ ],
+ "meshes": [
+  {
+   "body": "base_link",
+   "resource": "meshes/00_base_link.rvmesh",
+   "color": [
+    0.8,
+    0.001,
+    0.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "base_link",
+   "resource": "meshes/01_base_link.rvmesh",
+   "color": [
+    0.0,
+    0.8,
+    0.003,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "base_link",
+   "resource": "meshes/02_base_link.rvmesh",
+   "color": [
+    0.011,
+    0.024,
+    0.003,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "base_link",
+   "resource": "meshes/03_base_link.rvmesh",
+   "color": [
+    0.001,
+    0.01,
+    0.8,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "base_link",
+   "resource": "meshes/04_base_link.rvmesh",
+   "color": [
+    0.037,
+    0.037,
+    0.037,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "base_link",
+   "resource": "meshes/05_base_link.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "base_link",
+   "resource": "meshes/06_base_link.rvmesh",
+   "color": [
+    1.0,
+    0.723,
+    0.761,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "base_link",
+   "resource": "meshes/07_base_link.rvmesh",
+   "color": [
+    0.474,
+    0.479,
+    0.485,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_mast",
+   "resource": "meshes/08_link_mast.rvmesh",
+   "color": [
+    0.037,
+    0.037,
+    0.037,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_head",
+   "resource": "meshes/09_link_head.rvmesh",
+   "color": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_head",
+   "resource": "meshes/10_link_head.rvmesh",
+   "color": [
+    0.037,
+    0.037,
+    0.037,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_head",
+   "resource": "meshes/11_link_head.rvmesh",
+   "color": [
+    0.004,
+    0.004,
+    0.004,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_head",
+   "resource": "meshes/12_link_head.rvmesh",
+   "color": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_head",
+   "resource": "meshes/13_link_head.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_head",
+   "resource": "meshes/14_link_head.rvmesh",
+   "color": [
+    0.114,
+    0.114,
+    0.114,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_head",
+   "resource": "meshes/15_link_head.rvmesh",
+   "color": [
+    0.007,
+    0.054,
+    0.799,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_head",
+   "resource": "meshes/16_link_head.rvmesh",
+   "color": [
+    0.072,
+    0.076,
+    0.093,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_aruco_right_base",
+   "resource": "meshes/17_link_aruco_right_base.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_aruco_left_base",
+   "resource": "meshes/18_link_aruco_left_base.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "laser",
+   "resource": "meshes/19_laser.rvmesh",
+   "color": [
+    0.037,
+    0.037,
+    0.037,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_right_wheel",
+   "resource": "meshes/20_link_right_wheel.rvmesh",
+   "color": [
+    0.419,
+    0.424,
+    0.429,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_right_wheel",
+   "resource": "meshes/21_link_right_wheel.rvmesh",
+   "color": [
+    0.037,
+    0.037,
+    0.037,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_left_wheel",
+   "resource": "meshes/22_link_left_wheel.rvmesh",
+   "color": [
+    0.419,
+    0.424,
+    0.429,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_left_wheel",
+   "resource": "meshes/23_link_left_wheel.rvmesh",
+   "color": [
+    0.037,
+    0.037,
+    0.037,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_lift",
+   "resource": "meshes/24_link_lift.rvmesh",
+   "color": [
+    1.0,
+    0.723,
+    0.761,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_lift",
+   "resource": "meshes/25_link_lift.rvmesh",
+   "color": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_lift",
+   "resource": "meshes/26_link_lift.rvmesh",
+   "color": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_lift",
+   "resource": "meshes/27_link_lift.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_lift",
+   "resource": "meshes/28_link_lift.rvmesh",
+   "color": [
+    0.072,
+    0.076,
+    0.093,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_lift",
+   "resource": "meshes/29_link_lift.rvmesh",
+   "color": [
+    0.037,
+    0.037,
+    0.037,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_lift",
+   "resource": "meshes/30_link_lift.rvmesh",
+   "color": [
+    0.114,
+    0.114,
+    0.114,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_arm_l4",
+   "resource": "meshes/31_link_arm_l4.rvmesh",
+   "color": [
+    0.061,
+    0.061,
+    0.061,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_arm_l4",
+   "resource": "meshes/32_link_arm_l4.rvmesh",
+   "color": [
+    0.114,
+    0.114,
+    0.114,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_arm_l3",
+   "resource": "meshes/33_link_arm_l3.rvmesh",
+   "color": [
+    0.061,
+    0.061,
+    0.061,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_arm_l3",
+   "resource": "meshes/34_link_arm_l3.rvmesh",
+   "color": [
+    0.114,
+    0.114,
+    0.114,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_arm_l2",
+   "resource": "meshes/35_link_arm_l2.rvmesh",
+   "color": [
+    0.061,
+    0.061,
+    0.061,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_arm_l2",
+   "resource": "meshes/36_link_arm_l2.rvmesh",
+   "color": [
+    0.114,
+    0.114,
+    0.114,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_arm_l1",
+   "resource": "meshes/37_link_arm_l1.rvmesh",
+   "color": [
+    0.061,
+    0.061,
+    0.061,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_arm_l1",
+   "resource": "meshes/38_link_arm_l1.rvmesh",
+   "color": [
+    0.114,
+    0.114,
+    0.114,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_arm_l0",
+   "resource": "meshes/39_link_arm_l0.rvmesh",
+   "color": [
+    0.114,
+    0.114,
+    0.114,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_arm_l0",
+   "resource": "meshes/40_link_arm_l0.rvmesh",
+   "color": [
+    0.061,
+    0.061,
+    0.061,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_arm_l0",
+   "resource": "meshes/41_link_arm_l0.rvmesh",
+   "color": [
+    0.037,
+    0.037,
+    0.037,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_aruco_top_wrist",
+   "resource": "meshes/42_link_aruco_top_wrist.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_aruco_inner_wrist",
+   "resource": "meshes/43_link_aruco_inner_wrist.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_wrist_yaw",
+   "resource": "meshes/44_link_wrist_yaw.rvmesh",
+   "color": [
+    0.037,
+    0.037,
+    0.037,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_DW3_wrist_pitch",
+   "resource": "meshes/45_link_dw3_wrist_pitch.rvmesh",
+   "color": [
+    0.037,
+    0.037,
+    0.037,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_SG3_gripper_body",
+   "resource": "meshes/46_link_sg3_gripper_body.rvmesh",
+   "color": [
+    0.037,
+    0.037,
+    0.037,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_SG3_aruco_d405",
+   "resource": "meshes/47_link_sg3_aruco_d405.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_d405",
+   "resource": "meshes/48_link_d405.rvmesh",
+   "color": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_d405",
+   "resource": "meshes/49_link_d405.rvmesh",
+   "color": [
+    0.3,
+    0.3,
+    0.3,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_d405",
+   "resource": "meshes/50_link_d405.rvmesh",
+   "color": [
+    0.072,
+    0.076,
+    0.093,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_gripper_finger_left",
+   "resource": "meshes/51_link_gripper_finger_left.rvmesh",
+   "color": [
+    0.037,
+    0.037,
+    0.037,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_gripper_finger_left",
+   "resource": "meshes/52_link_gripper_finger_left.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_gripper_finger_left",
+   "resource": "meshes/53_link_gripper_finger_left.rvmesh",
+   "color": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "rubber_tip_left",
+   "resource": "meshes/54_rubber_tip_left.rvmesh",
+   "color": [
+    0.251,
+    0.251,
+    0.251,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_SG3_gripper_left_finger_aruco",
+   "resource": "meshes/55_link_sg3_gripper_left_finger_aruco.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_gripper_finger_right",
+   "resource": "meshes/56_link_gripper_finger_right.rvmesh",
+   "color": [
+    0.037,
+    0.037,
+    0.037,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_gripper_finger_right",
+   "resource": "meshes/57_link_gripper_finger_right.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_gripper_finger_right",
+   "resource": "meshes/58_link_gripper_finger_right.rvmesh",
+   "color": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "rubber_tip_right",
+   "resource": "meshes/59_rubber_tip_right.rvmesh",
+   "color": [
+    0.251,
+    0.251,
+    0.251,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_SG3_gripper_right_finger_aruco",
+   "resource": "meshes/60_link_sg3_gripper_right_finger_aruco.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_aruco_shoulder",
+   "resource": "meshes/61_link_aruco_shoulder.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_head_pan",
+   "resource": "meshes/62_link_head_pan.rvmesh",
+   "color": [
+    0.114,
+    0.114,
+    0.114,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_head_pan",
+   "resource": "meshes/63_link_head_pan.rvmesh",
+   "color": [
+    0.037,
+    0.037,
+    0.037,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_head_tilt",
+   "resource": "meshes/64_link_head_tilt.rvmesh",
+   "color": [
+    0.474,
+    0.479,
+    0.485,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_head_tilt",
+   "resource": "meshes/65_link_head_tilt.rvmesh",
+   "color": [
+    0.114,
+    0.114,
+    0.114,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_SE3_head_nav_cam",
+   "resource": "meshes/66_link_se3_head_nav_cam.rvmesh",
+   "color": [
+    0.037,
+    0.037,
+    0.037,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  }
+ ],
+ "clips": {
+  "sweep": {
+   "resource": "clips/sweep.rmr",
+   "kind": "sweep",
+   "frames": 200,
+   "fps": 20.0,
+   "loop": true,
+   "label": "sweep"
+  },
+  "pose": {
+   "resource": "clips/pose.rmr",
+   "kind": "pose",
+   "frames": 1,
+   "fps": 1.0,
+   "loop": true,
+   "label": "pose"
+  }
+ },
+ "defaultClip": "sweep",
+ "statistics": {
+  "vertices": 48868,
+  "triangles": 38487
+ }
+}

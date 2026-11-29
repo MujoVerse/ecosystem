@@ -1,0 +1,4 @@
+ONNX Runtime 1.31.1, Copyright Microsoft Corporation, MIT License.
+This library mod includes the Java API and macOS ARM64, Linux x86-64 and
+Windows x86-64 native libraries. The original ThirdPartyNotices.txt is retained
+inside the nested library jar. Native debug symbols are omitted.

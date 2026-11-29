@@ -1,0 +1,10 @@
+<mujoco model="ArenaFootball">
+  <!-- Matches Robocup-Arena components/physics/asset/T1.xml ball inertial/geom values. -->
+  <worldbody>
+    <body name="ball">
+      <freejoint name="ball_root"/>
+      <inertial pos="0 0 0" mass="0.43" diaginertia="0.01 0.01 0.01"/>
+      <geom name="ball_collision" type="sphere" size="0.1" friction="1 0.005 0.0038" condim="3"/>
+    </body>
+  </worldbody>
+</mujoco>

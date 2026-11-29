@@ -1,0 +1,417 @@
+{
+ "format": "mujobots-exhibit",
+ "version": 1,
+ "id": "fourier_n1",
+ "name": "Fourier N1",
+ "nameZh": "傅利叶 N1",
+ "maker": "Fourier",
+ "year": 2025,
+ "category": "humanoid",
+ "dof": 23,
+ "heightMetres": 1.235,
+ "blurb": "A humanoid robot from Fourier whose design files are published as open source.",
+ "blurbZh": "傅利叶推出的人形机器人，其设计资料以开源形式发布。",
+ "licenseSpdx": "Apache-2.0",
+ "licenseFile": "LICENSE",
+ "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/fourier_n1",
+ "sourceCommit": "98a70c569c4c1b6da467a20012f766ee1f8dc521",
+ "sourceModel": "mujoco_menagerie/fourier_n1/n1.xml",
+ "sourceModelSha256": "9ad3a1f332e42483f22147dc7f0705acb2db2876d3c2c3a4a157a9dac161eb85",
+ "coordinateTransform": "MuJoCo (x,y,z) -> Minecraft (x,z,-y); link poses relative to root",
+ "bodies": [
+  "base_link",
+  "left_thigh_pitch_link",
+  "left_thigh_roll_link",
+  "left_thigh_yaw_link",
+  "left_shank_pitch_link",
+  "left_foot_roll_link",
+  "left_foot_pitch_link",
+  "right_thigh_pitch_link",
+  "right_thigh_roll_link",
+  "right_thigh_yaw_link",
+  "right_shank_pitch_link",
+  "right_foot_roll_link",
+  "right_foot_pitch_link",
+  "imu_link",
+  "waist_yaw_link",
+  "torso_link",
+  "camera_link",
+  "left_upper_arm_pitch_link",
+  "left_upper_arm_roll_link",
+  "left_upper_arm_yaw_link",
+  "left_lower_arm_pitch_link",
+  "left_hand_yaw_link",
+  "left_end_effector_link",
+  "right_upper_arm_pitch_link",
+  "right_upper_arm_roll_link",
+  "right_upper_arm_yaw_link",
+  "right_lower_arm_pitch_link",
+  "right_hand_yaw_link",
+  "right_end_effector_link"
+ ],
+ "meshes": [
+  {
+   "body": "base_link",
+   "resource": "meshes/00_base_link.rvmesh",
+   "color": [
+    0.3,
+    0.3,
+    0.3,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "left_thigh_pitch_link",
+   "resource": "meshes/01_left_thigh_pitch_link.rvmesh",
+   "color": [
+    0.3,
+    0.3,
+    0.3,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "left_thigh_roll_link",
+   "resource": "meshes/02_left_thigh_roll_link.rvmesh",
+   "color": [
+    0.3,
+    0.3,
+    0.3,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "left_thigh_yaw_link",
+   "resource": "meshes/03_left_thigh_yaw_link.rvmesh",
+   "color": [
+    0.3,
+    0.3,
+    0.3,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "left_shank_pitch_link",
+   "resource": "meshes/04_left_shank_pitch_link.rvmesh",
+   "color": [
+    0.3,
+    0.3,
+    0.3,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "left_foot_roll_link",
+   "resource": "meshes/05_left_foot_roll_link.rvmesh",
+   "color": [
+    0.3,
+    0.3,
+    0.3,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "left_foot_pitch_link",
+   "resource": "meshes/06_left_foot_pitch_link.rvmesh",
+   "color": [
+    0.3,
+    0.3,
+    0.3,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "right_thigh_pitch_link",
+   "resource": "meshes/07_right_thigh_pitch_link.rvmesh",
+   "color": [
+    0.3,
+    0.3,
+    0.3,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "right_thigh_roll_link",
+   "resource": "meshes/08_right_thigh_roll_link.rvmesh",
+   "color": [
+    0.3,
+    0.3,
+    0.3,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "right_thigh_yaw_link",
+   "resource": "meshes/09_right_thigh_yaw_link.rvmesh",
+   "color": [
+    0.3,
+    0.3,
+    0.3,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "right_shank_pitch_link",
+   "resource": "meshes/10_right_shank_pitch_link.rvmesh",
+   "color": [
+    0.3,
+    0.3,
+    0.3,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "right_foot_roll_link",
+   "resource": "meshes/11_right_foot_roll_link.rvmesh",
+   "color": [
+    0.3,
+    0.3,
+    0.3,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "right_foot_pitch_link",
+   "resource": "meshes/12_right_foot_pitch_link.rvmesh",
+   "color": [
+    0.3,
+    0.3,
+    0.3,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "imu_link",
+   "resource": "meshes/13_imu_link.rvmesh",
+   "color": [
+    0.3,
+    0.3,
+    0.3,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "waist_yaw_link",
+   "resource": "meshes/14_waist_yaw_link.rvmesh",
+   "color": [
+    0.3,
+    0.3,
+    0.3,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "torso_link",
+   "resource": "meshes/15_torso_link.rvmesh",
+   "color": [
+    0.3,
+    0.3,
+    0.3,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "camera_link",
+   "resource": "meshes/16_camera_link.rvmesh",
+   "color": [
+    0.3,
+    0.3,
+    0.3,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "left_upper_arm_pitch_link",
+   "resource": "meshes/17_left_upper_arm_pitch_link.rvmesh",
+   "color": [
+    0.3,
+    0.3,
+    0.3,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "left_upper_arm_roll_link",
+   "resource": "meshes/18_left_upper_arm_roll_link.rvmesh",
+   "color": [
+    0.3,
+    0.3,
+    0.3,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "left_upper_arm_yaw_link",
+   "resource": "meshes/19_left_upper_arm_yaw_link.rvmesh",
+   "color": [
+    0.3,
+    0.3,
+    0.3,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "left_lower_arm_pitch_link",
+   "resource": "meshes/20_left_lower_arm_pitch_link.rvmesh",
+   "color": [
+    0.3,
+    0.3,
+    0.3,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "left_hand_yaw_link",
+   "resource": "meshes/21_left_hand_yaw_link.rvmesh",
+   "color": [
+    0.3,
+    0.3,
+    0.3,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "left_end_effector_link",
+   "resource": "meshes/22_left_end_effector_link.rvmesh",
+   "color": [
+    0.3,
+    0.3,
+    0.3,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "right_upper_arm_pitch_link",
+   "resource": "meshes/23_right_upper_arm_pitch_link.rvmesh",
+   "color": [
+    0.3,
+    0.3,
+    0.3,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "right_upper_arm_roll_link",
+   "resource": "meshes/24_right_upper_arm_roll_link.rvmesh",
+   "color": [
+    0.3,
+    0.3,
+    0.3,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "right_upper_arm_yaw_link",
+   "resource": "meshes/25_right_upper_arm_yaw_link.rvmesh",
+   "color": [
+    0.3,
+    0.3,
+    0.3,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "right_lower_arm_pitch_link",
+   "resource": "meshes/26_right_lower_arm_pitch_link.rvmesh",
+   "color": [
+    0.3,
+    0.3,
+    0.3,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "right_hand_yaw_link",
+   "resource": "meshes/27_right_hand_yaw_link.rvmesh",
+   "color": [
+    0.3,
+    0.3,
+    0.3,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "right_end_effector_link",
+   "resource": "meshes/28_right_end_effector_link.rvmesh",
+   "color": [
+    0.3,
+    0.3,
+    0.3,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  }
+ ],
+ "clips": {
+  "pose": {
+   "resource": "clips/pose.rmr",
+   "kind": "pose",
+   "frames": 1,
+   "fps": 1.0,
+   "loop": true,
+   "label": "pose"
+  }
+ },
+ "defaultClip": "pose",
+ "statistics": {
+  "vertices": 49672,
+  "triangles": 36738
+ }
+}

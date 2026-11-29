@@ -1,0 +1,503 @@
+{
+  "format": "mujobots-policy",
+  "version": 1,
+  "kind": "policy",
+  "id": "booster_k1",
+  "mjcf": "model.xml",
+  "model_files": [
+    "model.xml",
+    "meshes/Trunk.STL",
+    "meshes/K1logo.STL",
+    "meshes/Head_1.STL",
+    "meshes/Head_2.STL",
+    "meshes/Left_Arm_1.STL",
+    "meshes/Left_Arm_2.STL",
+    "meshes/Left_Arm_3.STL",
+    "meshes/Left_Arm_4.STL",
+    "meshes/Right_Arm_1.STL",
+    "meshes/Right_Arm_2.STL",
+    "meshes/Right_Arm_3.STL",
+    "meshes/Right_Arm_4.STL",
+    "meshes/Left_Hip_Pitch.STL",
+    "meshes/Left_Hip_Roll.STL",
+    "meshes/Left_Hip_Yaw.STL",
+    "meshes/Left_Shank.STL",
+    "meshes/Left_Ankle_Cross.STL",
+    "meshes/Left_Foot.STL",
+    "meshes/Right_Hip_Pitch.STL",
+    "meshes/Right_Hip_Roll.STL",
+    "meshes/Right_Hip_Yaw.STL",
+    "meshes/Right_Shank.STL",
+    "meshes/Right_Ankle_Cross.STL",
+    "meshes/Right_Foot.STL"
+  ],
+  "joints": [
+    "aahead_yaw_joint",
+    "aahead_pitch_joint",
+    "aaleft_shoulder_pitch_joint",
+    "left_shoulder_roll_joint",
+    "left_elbow_pitch_joint",
+    "left_elbow_yaw_joint",
+    "aaright_shoulder_pitch_joint",
+    "right_shoulder_roll_joint",
+    "right_elbow_pitch_joint",
+    "right_elbow_yaw_joint",
+    "left_hip_pitch_joint",
+    "left_hip_roll_joint",
+    "left_hip_yaw_joint",
+    "left_knee_pitch_joint",
+    "left_ankle_pitch_joint",
+    "left_ankle_roll_joint",
+    "right_hip_pitch_joint",
+    "right_hip_roll_joint",
+    "right_hip_yaw_joint",
+    "right_knee_pitch_joint",
+    "right_ankle_pitch_joint",
+    "right_ankle_roll_joint"
+  ],
+  "bodies": [
+    "trunk",
+    "aahead_yaw_link",
+    "aahead_pitch_link",
+    "head_realsense_rgb_link",
+    "head_booster_stereo_rgb_link",
+    "aaleft_shoulder_pitch_link",
+    "left_shoulder_roll_link",
+    "left_elbow_pitch_link",
+    "left_elbow_yaw_link",
+    "aaright_shoulder_pitch_link",
+    "right_shoulder_roll_link",
+    "right_elbow_pitch_link",
+    "right_elbow_yaw_link",
+    "left_hip_pitch_link",
+    "left_hip_roll_link",
+    "left_hip_yaw_link",
+    "left_knee_pitch_link",
+    "left_ankle_pitch_link",
+    "left_ankle_roll_link",
+    "right_hip_pitch_link",
+    "right_hip_roll_link",
+    "right_hip_yaw_link",
+    "right_knee_pitch_link",
+    "right_ankle_pitch_link",
+    "right_ankle_roll_link"
+  ],
+  "root_body": "trunk",
+  "feet": [
+    "left_ankle_roll_link",
+    "right_ankle_roll_link"
+  ],
+  "mass": 19.665999999999997,
+  "view": {
+    "body": "aahead_pitch_link",
+    "offset": [
+      0.06,
+      0.09,
+      0
+    ]
+  },
+  "default": {
+    "keyframe": "home",
+    "joint_pos": [
+      0.0,
+      0.0,
+      0.0,
+      -1.361356816555577,
+      0.0,
+      -0.5235987755982988,
+      0.0,
+      1.361356816555577,
+      0.0,
+      0.5235987755982988,
+      -0.2,
+      0.0,
+      0.0,
+      0.4,
+      -0.25,
+      0.0,
+      -0.2,
+      0.0,
+      0.0,
+      0.4,
+      -0.25,
+      0.0
+    ],
+    "root_pose": [
+      0.0,
+      0.0,
+      0.6,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "control_dt": 0.02,
+  "observation": {
+    "state_dtype": "float32",
+    "layout": "cyclic_history",
+    "phase": {
+      "history": 10,
+      "base_frequency": 1.5,
+      "frequency_clip": [
+        -0.5,
+        0.5
+      ],
+      "joint_limits": [
+        [
+          -2.9845130209103035,
+          2.199114857512855
+        ],
+        [
+          -0.3839724354387525,
+          1.5533430342749535
+        ],
+        [
+          -1.0297442586766543,
+          1.0297442586766543
+        ],
+        [
+          0.0,
+          2.356194490192345
+        ],
+        [
+          -0.8691739674931761,
+          0.34487706019407954
+        ],
+        [
+          -0.34487706019407954,
+          0.34487706019407954
+        ],
+        [
+          -2.9845130209103035,
+          2.199114857512855
+        ],
+        [
+          -1.5533430342749535,
+          0.3839724354387525
+        ],
+        [
+          -1.0297442586766543,
+          1.0297442586766543
+        ],
+        [
+          0.0,
+          2.356194490192345
+        ],
+        [
+          -0.8691739674931761,
+          0.34487706019407954
+        ],
+        [
+          -0.34487706019407954,
+          0.34487706019407954
+        ]
+      ],
+      "velocity_scale": 0.1,
+      "velocity_change_limit": 1.7453292519943295,
+      "stop_delay": 1.0,
+      "slow_command": [
+        0.075,
+        0.03,
+        0.17453292519943295
+      ],
+      "stop_forward": 1e-06,
+      "ball_position_limit": 2.0,
+      "old_ball_reset_distance": 0.2,
+      "soles": [
+        {
+          "body": "left_ankle_roll_link",
+          "offset": [
+            0,
+            0,
+            -0.038
+          ]
+        },
+        {
+          "body": "right_ankle_roll_link",
+          "offset": [
+            0,
+            0,
+            -0.038
+          ]
+        }
+      ]
+    }
+  },
+  "action": {
+    "joints": [
+      "left_hip_pitch_joint",
+      "left_hip_roll_joint",
+      "left_hip_yaw_joint",
+      "left_knee_pitch_joint",
+      "left_ankle_pitch_joint",
+      "left_ankle_roll_joint",
+      "right_hip_pitch_joint",
+      "right_hip_roll_joint",
+      "right_hip_yaw_joint",
+      "right_knee_pitch_joint",
+      "right_ankle_pitch_joint",
+      "right_ankle_roll_joint"
+    ],
+    "offset": [
+      -0.2,
+      0.0,
+      0.0,
+      0.4,
+      -0.25,
+      0.0,
+      -0.2,
+      0.0,
+      0.0,
+      0.4,
+      -0.25,
+      0.0
+    ],
+    "scale": 1.0,
+    "clip": [
+      -2.0,
+      2.0
+    ],
+    "dtype": "float32",
+    "frequency": true
+  },
+  "actuation": {
+    "type": "pd",
+    "actuators": [
+      "aahead_yaw_joint",
+      "aahead_pitch_joint",
+      "aaleft_shoulder_pitch_joint",
+      "left_shoulder_roll_joint",
+      "left_elbow_pitch_joint",
+      "left_elbow_yaw_joint",
+      "aaright_shoulder_pitch_joint",
+      "right_shoulder_roll_joint",
+      "right_elbow_pitch_joint",
+      "right_elbow_yaw_joint",
+      "left_hip_pitch_joint",
+      "left_hip_roll_joint",
+      "left_hip_yaw_joint",
+      "left_knee_pitch_joint",
+      "left_ankle_pitch_joint",
+      "left_ankle_roll_joint",
+      "right_hip_pitch_joint",
+      "right_hip_roll_joint",
+      "right_hip_yaw_joint",
+      "right_knee_pitch_joint",
+      "right_ankle_pitch_joint",
+      "right_ankle_roll_joint"
+    ],
+    "kp": [
+      10.0,
+      10.0,
+      40.0,
+      40.0,
+      40.0,
+      40.0,
+      40.0,
+      40.0,
+      40.0,
+      40.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      50.0,
+      65.0,
+      80.0,
+      80.0,
+      80.0,
+      80.0,
+      50.0,
+      65.0
+    ],
+    "kd": [
+      1.2,
+      1.2,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      2.0,
+      2.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      2.0,
+      2.0
+    ],
+    "effort": [
+      7.0,
+      7.0,
+      14.0,
+      14.0,
+      14.0,
+      14.0,
+      14.0,
+      14.0,
+      14.0,
+      14.0,
+      50.0,
+      50.0,
+      30.0,
+      60.0,
+      30.0,
+      30.0,
+      50.0,
+      50.0,
+      30.0,
+      60.0,
+      30.0,
+      30.0
+    ]
+  },
+  "commands": [
+    {
+      "name": "vx",
+      "limits": [
+        -1,
+        2
+      ]
+    },
+    {
+      "name": "vy",
+      "limits": [
+        -1,
+        1
+      ]
+    },
+    {
+      "name": "yaw",
+      "limits": [
+        -1.5,
+        1.5
+      ]
+    }
+  ],
+  "models": [
+    {
+      "file": "walk.onnx",
+      "input": "input",
+      "output": "output",
+      "input_shape": [
+        1,
+        344
+      ],
+      "output_shape": [
+        1,
+        13
+      ]
+    }
+  ],
+  "ball_skill": {
+    "model": {
+      "file": "kick_inner.onnx",
+      "input": "input",
+      "output": "output",
+      "input_shape": [
+        1,
+        59
+      ],
+      "output_shape": [
+        1,
+        13
+      ]
+    },
+    "observation": {
+      "layout": "cyclic_ball",
+      "position_scale": 0.1,
+      "velocity_scale": 0.1,
+      "velocity_limit": 2.0,
+      "speed_scale": 0.1,
+      "flags": [
+        0,
+        0,
+        0
+      ]
+    },
+    "action": {
+      "joints": [
+        "left_hip_pitch_joint",
+        "left_hip_roll_joint",
+        "left_hip_yaw_joint",
+        "left_knee_pitch_joint",
+        "left_ankle_pitch_joint",
+        "left_ankle_roll_joint",
+        "right_hip_pitch_joint",
+        "right_hip_roll_joint",
+        "right_hip_yaw_joint",
+        "right_knee_pitch_joint",
+        "right_ankle_pitch_joint",
+        "right_ankle_roll_joint"
+      ],
+      "offset": [
+        -0.2,
+        0.0,
+        0.0,
+        0.4,
+        -0.25,
+        0.0,
+        -0.2,
+        0.0,
+        0.0,
+        0.4,
+        -0.25,
+        0.0
+      ],
+      "scale": 1.0,
+      "clip": [
+        -2.0,
+        2.0
+      ],
+      "dtype": "float32",
+      "frequency": true
+    },
+    "entry": {
+      "distance": 1.5,
+      "hysteresis": 0.3
+    },
+    "exit": {
+      "unseen_seconds": 1.0
+    },
+    "approach": {
+      "speed": 0.5,
+      "turn_gain": 1.6,
+      "turn_before_angle": 0.7
+    },
+    "speed": [
+      0.5,
+      3.4
+    ],
+    "handoff": "shared_phase"
+  },
+  "reference": {
+    "speed_basis": {
+      "kind": "training",
+      "source": "https://docs.b-human.de/coderelease2026/motion/motion-walking-kicking/",
+      "revision": "coderelease2026",
+      "field": "Walking Policy: learned walking speed ranges",
+      "units": [
+        "m/s",
+        "m/s",
+        "rad/s"
+      ]
+    },
+    "implementation": "cyclic-motion-v1",
+    "repository": "https://github.com/bhuman/BHumanCodeRelease",
+    "revision": "2e3374ba896da8288607f9a1881b876642fe18b8",
+    "adaptation": "Joint/phase pipeline reimplemented from source; arms/head held at declared defaults; batch dimension specialized to one."
+  },
+  "gait": {
+    "provider": "bhuman",
+    "revision": "2e3374ba896da8288607f9a1881b876642fe18b8"
+  }
+}

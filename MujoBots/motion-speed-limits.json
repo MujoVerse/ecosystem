@@ -1,0 +1,481 @@
+{
+  "version": 1,
+  "robots": {
+    "booster_k1": {
+      "bhuman": {
+        "walk": [
+          -1,
+          2,
+          1,
+          1.5
+        ],
+        "basis": {
+          "kind": "training",
+          "source": "https://docs.b-human.de/coderelease2026/motion/motion-walking-kicking/",
+          "revision": "coderelease2026",
+          "field": "Walking Policy: learned walking speed ranges",
+          "units": [
+            "m/s",
+            "m/s",
+            "rad/s"
+          ]
+        }
+      },
+      "official": {
+        "walk": [
+          -1.4,
+          2.5,
+          0.8,
+          5.0
+        ],
+        "basis": {
+          "kind": "measured",
+          "report": "docs/evidence/speed-limits-20261117.json",
+          "report_sha256": "645f4f0f137d5d25a35862b013a0791ba4921a9aec89761d0b8732a341acc3ed",
+          "protocol": "2 s stand; 2 s linear ramp; 2 s settle; 10 s measure; 2 s stop; 2 joint/tilt perturbation seeds",
+          "scope": "Single-axis flat-ground command bounds, not an absolute physical maximum or a combined-command guarantee",
+          "units": [
+            "m/s",
+            "m/s",
+            "rad/s"
+          ],
+          "seeds": [
+            317,
+            851
+          ],
+          "measurement_seconds": 10,
+          "friction": [
+            0.8,
+            0.005,
+            0.0001
+          ],
+          "directional_limits": [
+            2.5,
+            1.4,
+            0.8,
+            0.9,
+            5.0,
+            5.0
+          ],
+          "search_ceiling": [
+            6.0,
+            3.0,
+            3.0,
+            3.0,
+            6.0,
+            6.0
+          ],
+          "boundaries": [
+            {
+              "direction": 0,
+              "command": 2.5,
+              "measured_speeds": [
+                2.117496095204145,
+                2.1186568699480173
+              ],
+              "minimum_upright": 0.985968496453417
+            },
+            {
+              "direction": 1,
+              "command": -1.4,
+              "measured_speeds": [
+                -1.183092907711333,
+                -1.1808876632254754
+              ],
+              "minimum_upright": 0.9955573948422033
+            },
+            {
+              "direction": 2,
+              "command": 0.8,
+              "measured_speeds": [
+                0.7407725901952839,
+                0.7408930829020014
+              ],
+              "minimum_upright": 0.9890923776615372
+            },
+            {
+              "direction": 3,
+              "command": -0.8,
+              "measured_speeds": [
+                -0.7365733470471056,
+                -0.7356199709125465
+              ],
+              "minimum_upright": 0.98886742621276
+            },
+            {
+              "direction": 4,
+              "command": 5.0,
+              "measured_speeds": [
+                4.9563913061873865,
+                4.9575725669743935
+              ],
+              "minimum_upright": 0.9590192003885136
+            },
+            {
+              "direction": 5,
+              "command": -5.0,
+              "measured_speeds": [
+                -4.949720304600388,
+                -4.872925374821885
+              ],
+              "minimum_upright": 0.9571962424551156
+            }
+          ]
+        }
+      }
+    },
+    "booster_t1": {
+      "bhuman": {
+        "walk": [
+          -1,
+          2,
+          1,
+          1.5
+        ],
+        "basis": {
+          "kind": "training",
+          "source": "https://docs.b-human.de/coderelease2026/motion/motion-walking-kicking/",
+          "revision": "coderelease2026",
+          "field": "Walking Policy: learned walking speed ranges",
+          "units": [
+            "m/s",
+            "m/s",
+            "rad/s"
+          ]
+        }
+      },
+      "official": {
+        "walk": [
+          -1.8,
+          3.5,
+          0.7,
+          5.0
+        ],
+        "basis": {
+          "kind": "measured",
+          "report": "docs/evidence/speed-limits-20261117.json",
+          "report_sha256": "645f4f0f137d5d25a35862b013a0791ba4921a9aec89761d0b8732a341acc3ed",
+          "protocol": "2 s stand; 2 s linear ramp; 2 s settle; 10 s measure; 2 s stop; 2 joint/tilt perturbation seeds",
+          "scope": "Single-axis flat-ground command bounds, not an absolute physical maximum or a combined-command guarantee",
+          "units": [
+            "m/s",
+            "m/s",
+            "rad/s"
+          ],
+          "seeds": [
+            317,
+            851
+          ],
+          "measurement_seconds": 10,
+          "friction": [
+            0.8,
+            0.005,
+            0.0001
+          ],
+          "directional_limits": [
+            3.5,
+            1.8,
+            0.9,
+            0.7,
+            5.0,
+            5.0
+          ],
+          "search_ceiling": [
+            6.0,
+            3.0,
+            3.0,
+            3.0,
+            6.0,
+            6.0
+          ],
+          "boundaries": [
+            {
+              "direction": 0,
+              "command": 3.5,
+              "measured_speeds": [
+                3.1734813559161568,
+                3.174126175268942
+              ],
+              "minimum_upright": 0.9620305053329378
+            },
+            {
+              "direction": 1,
+              "command": -1.8,
+              "measured_speeds": [
+                -1.4573019576774546,
+                -1.5085463053099033
+              ],
+              "minimum_upright": 0.935769477810349
+            },
+            {
+              "direction": 2,
+              "command": 0.7,
+              "measured_speeds": [
+                0.6007184852191553,
+                0.6001291875359005
+              ],
+              "minimum_upright": 0.9854074534502004
+            },
+            {
+              "direction": 3,
+              "command": -0.7,
+              "measured_speeds": [
+                -0.5101747411860729,
+                -0.5099414919728676
+              ],
+              "minimum_upright": 0.9805283957241329
+            },
+            {
+              "direction": 4,
+              "command": 5.0,
+              "measured_speeds": [
+                4.605289202776619,
+                4.6766473571811975
+              ],
+              "minimum_upright": 0.835050957114289
+            },
+            {
+              "direction": 5,
+              "command": -5.0,
+              "measured_speeds": [
+                -5.211211249789699,
+                -5.206586414684144
+              ],
+              "minimum_upright": 0.9802116707567089
+            }
+          ]
+        }
+      }
+    },
+    "unitree_go1": {
+      "default": {
+        "walk": [
+          -1.5,
+          1.5,
+          0.8,
+          1.2
+        ],
+        "basis": {
+          "kind": "training",
+          "source": "https://github.com/google-deepmind/mujoco_playground",
+          "revision": "66640404324ddfefd0223359a7b15974c22d6d63",
+          "file": "rss2025/mujoco_playground/_src/locomotion/go1/joystick.py",
+          "field": "default_config.command_config.a",
+          "units": [
+            "m/s",
+            "m/s",
+            "rad/s"
+          ]
+        }
+      }
+    },
+    "t2": {
+      "default": {
+        "walk": [
+          -3.0,
+          5.0,
+          2.4,
+          4.4
+        ],
+        "basis": {
+          "kind": "measured",
+          "report": "docs/evidence/speed-limits-20261117.json",
+          "report_sha256": "645f4f0f137d5d25a35862b013a0791ba4921a9aec89761d0b8732a341acc3ed",
+          "protocol": "2 s stand; 2 s linear ramp; 2 s settle; 10 s measure; 2 s stop; 2 joint/tilt perturbation seeds",
+          "scope": "Single-axis flat-ground command bounds, not an absolute physical maximum or a combined-command guarantee",
+          "units": [
+            "m/s",
+            "m/s",
+            "rad/s"
+          ],
+          "seeds": [
+            317,
+            851
+          ],
+          "measurement_seconds": 10,
+          "friction": [
+            0.8,
+            0.005,
+            0.0001
+          ],
+          "directional_limits": [
+            5.0,
+            3.0,
+            2.4,
+            2.7,
+            4.6,
+            4.4
+          ],
+          "search_ceiling": [
+            6.0,
+            3.0,
+            3.0,
+            3.0,
+            6.0,
+            6.0
+          ],
+          "boundaries": [
+            {
+              "direction": 0,
+              "command": 5.0,
+              "measured_speeds": [
+                4.644412491168151,
+                4.6531578128980575
+              ],
+              "minimum_upright": 0.946335092829325
+            },
+            {
+              "direction": 1,
+              "command": -3.0,
+              "measured_speeds": [
+                -3.2769702499337954,
+                -3.274523437640486
+              ],
+              "minimum_upright": 0.8943282016895084
+            },
+            {
+              "direction": 2,
+              "command": 2.4,
+              "measured_speeds": [
+                2.5511083071046032,
+                2.5472259085528877
+              ],
+              "minimum_upright": 0.9737760664517681
+            },
+            {
+              "direction": 3,
+              "command": -2.4,
+              "measured_speeds": [
+                -2.72486375841981,
+                -2.721847479666775
+              ],
+              "minimum_upright": 0.9734621365850074
+            },
+            {
+              "direction": 4,
+              "command": 4.4,
+              "measured_speeds": [
+                4.36517007062919,
+                4.366739023376026
+              ],
+              "minimum_upright": 0.9388938321771637
+            },
+            {
+              "direction": 5,
+              "command": -4.4,
+              "measured_speeds": [
+                -4.41663619920809,
+                -4.417965310428029
+              ],
+              "minimum_upright": 0.9612592944373047
+            }
+          ]
+        }
+      }
+    },
+    "g1": {
+      "default": {
+        "walk": [
+          -0.8,
+          0.6,
+          0.9,
+          4.0
+        ],
+        "basis": {
+          "kind": "measured",
+          "report": "docs/evidence/speed-limits-20261117.json",
+          "report_sha256": "645f4f0f137d5d25a35862b013a0791ba4921a9aec89761d0b8732a341acc3ed",
+          "protocol": "2 s stand; 2 s linear ramp; 2 s settle; 10 s measure; 2 s stop; 2 joint/tilt perturbation seeds",
+          "scope": "Single-axis flat-ground command bounds, not an absolute physical maximum or a combined-command guarantee",
+          "units": [
+            "m/s",
+            "m/s",
+            "rad/s"
+          ],
+          "seeds": [
+            317,
+            851
+          ],
+          "measurement_seconds": 10,
+          "friction": [
+            0.8,
+            0.005,
+            0.0001
+          ],
+          "directional_limits": [
+            0.6,
+            0.8,
+            0.9,
+            0.9,
+            4.0,
+            4.0
+          ],
+          "search_ceiling": [
+            0.7,
+            0.9,
+            1.0,
+            1.0,
+            4.0,
+            4.0
+          ],
+          "boundaries": [
+            {
+              "direction": 0,
+              "command": 0.6,
+              "measured_speeds": [
+                0.6230649675842547,
+                0.6231300188452202
+              ],
+              "minimum_upright": 0.9911341842403256
+            },
+            {
+              "direction": 1,
+              "command": -0.8,
+              "measured_speeds": [
+                -0.8723084873142354,
+                -0.8724804576812683
+              ],
+              "minimum_upright": 0.9935054599493054
+            },
+            {
+              "direction": 2,
+              "command": 0.9,
+              "measured_speeds": [
+                0.8168409242455678,
+                0.8177417403135072
+              ],
+              "minimum_upright": 0.9956117959025056
+            },
+            {
+              "direction": 3,
+              "command": -0.9,
+              "measured_speeds": [
+                -0.917306283243361,
+                -0.9178362024398742
+              ],
+              "minimum_upright": 0.9915737658691843
+            },
+            {
+              "direction": 4,
+              "command": 4.0,
+              "measured_speeds": [
+                3.9971838637494024,
+                4.003602182802522
+              ],
+              "minimum_upright": 0.9925473141511904
+            },
+            {
+              "direction": 5,
+              "command": -4.0,
+              "measured_speeds": [
+                -4.001244010985017,
+                -4.005962645782168
+              ],
+              "minimum_upright": 0.9831166680890993
+            }
+          ]
+        }
+      }
+    }
+  }
+}

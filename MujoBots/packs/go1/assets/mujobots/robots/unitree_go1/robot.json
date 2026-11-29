@@ -1,0 +1,59 @@
+{
+  "format": "mujobots-robot",
+  "version": 1,
+  "id": "unitree_go1",
+  "kind": "policy",
+  "name": {
+    "en": "Unitree Go1",
+    "zh": "宇树 Go1 机器狗"
+  },
+  "category": "quadruped",
+  "mjcf": "model.xml",
+  "policy": "policy.json",
+  "joints": {
+    "profile": "policy.json",
+    "names": "joints"
+  },
+  "width": 0.7,
+  "height": 0.5,
+  "capabilities": {
+    "walk": [
+      -1.5,
+      1.5,
+      0.8,
+      1.2
+    ],
+    "recovery": false,
+    "dribble": false
+  },
+  "visual": {
+    "file": "visuals.json",
+    "headBodies": [],
+    "tintMaterials": [],
+    "repeatMaterials": []
+  },
+  "parameters": {},
+  "speed_profile": "default",
+  "speed_limits": {
+    "default": {
+      "walk": [
+        -1.5,
+        1.5,
+        0.8,
+        1.2
+      ],
+      "basis": {
+        "kind": "training",
+        "source": "https://github.com/google-deepmind/mujoco_playground",
+        "revision": "66640404324ddfefd0223359a7b15974c22d6d63",
+        "file": "rss2025/mujoco_playground/_src/locomotion/go1/joystick.py",
+        "field": "default_config.command_config.a",
+        "units": [
+          "m/s",
+          "m/s",
+          "rad/s"
+        ]
+      }
+    }
+  }
+}

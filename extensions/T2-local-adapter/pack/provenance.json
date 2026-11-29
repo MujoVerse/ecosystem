@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "sources": [
+    {
+      "url": "local://MujoVerse/T2-adapter",
+      "revision": "v1",
+      "transformations": [
+        "External matching controller and model are supplied at build time. Original MujoVerse visual meshes and textures bundled."
+      ]
+    }
+  ],
+  "files": {}
+}

@@ -1,0 +1,712 @@
+{
+  "schema": 1,
+  "robot": "booster_t2_v1p2",
+  "recipe": "silver_graphite_v3_continuous",
+  "model": "model/T2_v1p2_31dof.xml",
+  "bodyNames": [
+    "trunk",
+    "head_yaw_link",
+    "head_pitch_link",
+    "left_shoulder_pitch_link",
+    "left_shoulder_roll_link",
+    "left_elbow_pitch_link",
+    "left_elbow_yaw_link",
+    "left_wrist_pitch_link",
+    "left_wrist_yaw_link",
+    "left_wrist_roll_link",
+    "right_shoulder_pitch_link",
+    "right_shoulder_roll_link",
+    "right_elbow_pitch_link",
+    "right_elbow_yaw_link",
+    "right_wrist_pitch_link",
+    "right_wrist_yaw_link",
+    "right_wrist_roll_link",
+    "waist_pitch_link",
+    "waist_roll_link",
+    "waist_yaw_link",
+    "left_hip_pitch_link",
+    "left_hip_roll_link",
+    "left_hip_yaw_link",
+    "left_knee_pitch_link",
+    "left_ankle_pitch_link",
+    "left_ankle_roll_link",
+    "right_hip_pitch_link",
+    "right_hip_roll_link",
+    "right_hip_yaw_link",
+    "right_knee_pitch_link",
+    "right_ankle_pitch_link",
+    "right_ankle_roll_link"
+  ],
+  "materials": {
+    "TitaniumShell": {
+      "color": [
+        0.4,
+        0.405,
+        0.41,
+        1.0
+      ],
+      "metallic": 0.78,
+      "smoothness": 0.48
+    },
+    "GraphiteJoint": {
+      "color": [
+        0.085,
+        0.09,
+        0.1,
+        1.0
+      ],
+      "metallic": 0.48,
+      "smoothness": 0.36
+    },
+    "Rubber": {
+      "color": [
+        0.022,
+        0.025,
+        0.028,
+        1.0
+      ],
+      "metallic": 0.0,
+      "smoothness": 0.22
+    },
+    "MachinedSteel": {
+      "color": [
+        0.34,
+        0.35,
+        0.37,
+        1.0
+      ],
+      "metallic": 0.9,
+      "smoothness": 0.65
+    },
+    "HeadSurface": {
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "smoothness": 1.0,
+      "texture": "mujobots:textures/robots/t2/headsurface.png",
+      "metallicSmoothness": "mujobots:textures/robots/t2/headsurface_ms.png"
+    },
+    "TorsoSurface": {
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "smoothness": 1.0,
+      "texture": "mujobots:textures/robots/t2/torsosurface.png",
+      "metallicSmoothness": "mujobots:textures/robots/t2/torsosurface_ms.png"
+    }
+  },
+  "meshes": [
+    {
+      "body": "trunk",
+      "material": "TorsoSurface",
+      "resource": "assets/mujobots/robots/t2/trunk_3_SilverGraphite_SurfaceUV.rvmesh",
+      "source": "trunk_3_SilverGraphite_SurfaceUV.asset",
+      "sourceSha256": "bd0eb1653d8e12dd5635f5c5149f4ce1cd9d1d184eaa7cd323986777bee02fc1",
+      "vertices": 6521,
+      "triangles": 8097
+    },
+    {
+      "body": "right_wrist_roll_link",
+      "material": "MachinedSteel",
+      "resource": "assets/mujobots/robots/t2/right_wrist_roll_link_1_SilverGraphite.rvmesh",
+      "source": "right_wrist_roll_link_1_SilverGraphite.asset",
+      "sourceSha256": "c426a04422c91c5d26fcfaf763605cfda203af3a92648044ed01fb722d688c24",
+      "vertices": 17616,
+      "triangles": 21845
+    },
+    {
+      "body": "right_wrist_roll_link",
+      "material": "MachinedSteel",
+      "resource": "assets/mujobots/robots/t2/right_wrist_roll_link_2_SilverGraphite.rvmesh",
+      "source": "right_wrist_roll_link_2_SilverGraphite.asset",
+      "sourceSha256": "6c5f71d07e94d6a678c3ed5e3e830e064aee689472e156762e16de71678c3455",
+      "vertices": 6070,
+      "triangles": 10450
+    },
+    {
+      "body": "right_ankle_pitch_link",
+      "material": "GraphiteJoint",
+      "resource": "assets/mujobots/robots/t2/right_ankle_pitch_link_0_SilverGraphite.rvmesh",
+      "source": "right_ankle_pitch_link_0_SilverGraphite.asset",
+      "sourceSha256": "3eaf9c17afc1ad409f3fc283ac037b4e0169edda41c5462b681291fdcf2d6f7d",
+      "vertices": 5609,
+      "triangles": 4676
+    },
+    {
+      "body": "left_knee_pitch_link",
+      "material": "TitaniumShell",
+      "resource": "assets/mujobots/robots/t2/left_knee_pitch_link_3_SilverGraphite.rvmesh",
+      "source": "left_knee_pitch_link_3_SilverGraphite.asset",
+      "sourceSha256": "291033126eeeb489cf4512a6baca41311fa291518720c50aed934da3e5454571",
+      "vertices": 3595,
+      "triangles": 4968
+    },
+    {
+      "body": "trunk",
+      "material": "TorsoSurface",
+      "resource": "assets/mujobots/robots/t2/trunk_2_SilverGraphite_SurfaceUV.rvmesh",
+      "source": "trunk_2_SilverGraphite_SurfaceUV.asset",
+      "sourceSha256": "04b9ab315b95dd1fc1edb2dddba6166091996d0277f6698cf50090147bcaa41b",
+      "vertices": 19338,
+      "triangles": 21845
+    },
+    {
+      "body": "left_hip_yaw_link",
+      "material": "TitaniumShell",
+      "resource": "assets/mujobots/robots/t2/left_hip_yaw_link_0_SilverGraphite.rvmesh",
+      "source": "left_hip_yaw_link_0_SilverGraphite.asset",
+      "sourceSha256": "b80b3c6df2821a3c621f8f5998aaae165c5896b929e0769226c03727f903d93f",
+      "vertices": 16036,
+      "triangles": 21845
+    },
+    {
+      "body": "right_elbow_yaw_link",
+      "material": "GraphiteJoint",
+      "resource": "assets/mujobots/robots/t2/right_elbow_yaw_link_0_SilverGraphite.rvmesh",
+      "source": "right_elbow_yaw_link_0_SilverGraphite.asset",
+      "sourceSha256": "09e34c6067ecaf667123b4be638c23b92c4117d048409ab2c9200916fd7d0b21",
+      "vertices": 14690,
+      "triangles": 21845
+    },
+    {
+      "body": "left_wrist_pitch_link",
+      "material": "GraphiteJoint",
+      "resource": "assets/mujobots/robots/t2/left_wrist_pitch_link_0_SilverGraphite.rvmesh",
+      "source": "left_wrist_pitch_link_0_SilverGraphite.asset",
+      "sourceSha256": "ea5b6b190318da77922f2c4c2641fd054a03704015fa9966f1b0dbe21ba241e3",
+      "vertices": 14125,
+      "triangles": 21845
+    },
+    {
+      "body": "trunk",
+      "material": "TorsoSurface",
+      "resource": "assets/mujobots/robots/t2/trunk_0_SilverGraphite_SurfaceUV.rvmesh",
+      "source": "trunk_0_SilverGraphite_SurfaceUV.asset",
+      "sourceSha256": "9ab01a5b9e3c09e47759f3fe4d224166ea0f0c5ce77c348f9528beb379653816",
+      "vertices": 18978,
+      "triangles": 21845
+    },
+    {
+      "body": "right_knee_pitch_link",
+      "material": "TitaniumShell",
+      "resource": "assets/mujobots/robots/t2/right_knee_pitch_link_3_SilverGraphite.rvmesh",
+      "source": "right_knee_pitch_link_3_SilverGraphite.asset",
+      "sourceSha256": "e63015046a6297dea36dc4573a11b64744b2a7166493920849907a936e9031e5",
+      "vertices": 4171,
+      "triangles": 5226
+    },
+    {
+      "body": "right_shoulder_pitch_link",
+      "material": "TitaniumShell",
+      "resource": "assets/mujobots/robots/t2/right_shoulder_pitch_link_1_SilverGraphite.rvmesh",
+      "source": "right_shoulder_pitch_link_1_SilverGraphite.asset",
+      "sourceSha256": "7f9f31aa76702cd5971fbdd11f473a03f2b0ad7cb38f215457edf7265e01871c",
+      "vertices": 3400,
+      "triangles": 4637
+    },
+    {
+      "body": "left_shoulder_pitch_link",
+      "material": "TitaniumShell",
+      "resource": "assets/mujobots/robots/t2/left_shoulder_pitch_link_1_SilverGraphite.rvmesh",
+      "source": "left_shoulder_pitch_link_1_SilverGraphite.asset",
+      "sourceSha256": "7d75477b0407ee1b9ab2d3aa8265ebee32e4abfe247a4958999f278bdf75c335",
+      "vertices": 3487,
+      "triangles": 4733
+    },
+    {
+      "body": "right_wrist_yaw_link",
+      "material": "Rubber",
+      "resource": "assets/mujobots/robots/t2/right_wrist_yaw_link_0_SilverGraphite.rvmesh",
+      "source": "right_wrist_yaw_link_0_SilverGraphite.asset",
+      "sourceSha256": "ff2441c96395a91ae7db9fc0e830d4f22303a57d8b03eebd2c5d886387758926",
+      "vertices": 7902,
+      "triangles": 9740
+    },
+    {
+      "body": "left_hip_pitch_link",
+      "material": "GraphiteJoint",
+      "resource": "assets/mujobots/robots/t2/left_hip_pitch_link_0_SilverGraphite.rvmesh",
+      "source": "left_hip_pitch_link_0_SilverGraphite.asset",
+      "sourceSha256": "e82bbba30fa85631056cc42228747a0a048bab66ec1651379f7a94fbc0bf26ea",
+      "vertices": 16033,
+      "triangles": 21845
+    },
+    {
+      "body": "right_wrist_roll_link",
+      "material": "MachinedSteel",
+      "resource": "assets/mujobots/robots/t2/right_wrist_roll_link_0_SilverGraphite.rvmesh",
+      "source": "right_wrist_roll_link_0_SilverGraphite.asset",
+      "sourceSha256": "14d0702bd3ac8e26d38b56963336e11751f6928415cf1eec3e02dea00b4de473",
+      "vertices": 16505,
+      "triangles": 21845
+    },
+    {
+      "body": "left_shoulder_roll_link",
+      "material": "TitaniumShell",
+      "resource": "assets/mujobots/robots/t2/left_shoulder_roll_link_0_SilverGraphite.rvmesh",
+      "source": "left_shoulder_roll_link_0_SilverGraphite.asset",
+      "sourceSha256": "7fdfca981e6ab2f491a2db26f905b6a2dbc7a4d927cc6881142e44d19069a378",
+      "vertices": 14364,
+      "triangles": 20098
+    },
+    {
+      "body": "trunk",
+      "material": "TorsoSurface",
+      "resource": "assets/mujobots/robots/t2/trunk_1_SilverGraphite_SurfaceUV.rvmesh",
+      "source": "trunk_1_SilverGraphite_SurfaceUV.asset",
+      "sourceSha256": "8b309fe8935bcd7e6293bb9aa34d7981b33c395a15c89caca44fada6c5997238",
+      "vertices": 18879,
+      "triangles": 21845
+    },
+    {
+      "body": "left_elbow_yaw_link",
+      "material": "GraphiteJoint",
+      "resource": "assets/mujobots/robots/t2/left_elbow_yaw_link_0_SilverGraphite.rvmesh",
+      "source": "left_elbow_yaw_link_0_SilverGraphite.asset",
+      "sourceSha256": "380501ccced583b0f358b5edec80ac40322c1858b5b4488eb0bf5bf91ddc038b",
+      "vertices": 14723,
+      "triangles": 21845
+    },
+    {
+      "body": "waist_yaw_link",
+      "material": "TitaniumShell",
+      "resource": "assets/mujobots/robots/t2/waist_yaw_link_0_SilverGraphite.rvmesh",
+      "source": "waist_yaw_link_0_SilverGraphite.asset",
+      "sourceSha256": "c0a234b4dcdc37505a75e11857b9fc020b911d211ad562ec471af719ff06f828",
+      "vertices": 14944,
+      "triangles": 21845
+    },
+    {
+      "body": "right_hip_yaw_link",
+      "material": "TitaniumShell",
+      "resource": "assets/mujobots/robots/t2/right_hip_yaw_link_1_SilverGraphite.rvmesh",
+      "source": "right_hip_yaw_link_1_SilverGraphite.asset",
+      "sourceSha256": "a6ae672462e9cf368a227f384322bce68fcbcfdc526b6438276138ac414078af",
+      "vertices": 10344,
+      "triangles": 14067
+    },
+    {
+      "body": "waist_yaw_link",
+      "material": "TitaniumShell",
+      "resource": "assets/mujobots/robots/t2/waist_yaw_link_1_SilverGraphite.rvmesh",
+      "source": "waist_yaw_link_1_SilverGraphite.asset",
+      "sourceSha256": "412e80b233676b2e633f75be1f08cee71f71938847472bbc5e4e5ed262ab56aa",
+      "vertices": 13002,
+      "triangles": 17907
+    },
+    {
+      "body": "head_yaw_link",
+      "material": "GraphiteJoint",
+      "resource": "assets/mujobots/robots/t2/head_yaw_link_0_SilverGraphite.rvmesh",
+      "source": "head_yaw_link_0_SilverGraphite.asset",
+      "sourceSha256": "4d2b2b89689b5b76521db6586c4542e3f5d9d3df7e040b74e593110199890f74",
+      "vertices": 5308,
+      "triangles": 6344
+    },
+    {
+      "body": "left_elbow_yaw_link",
+      "material": "GraphiteJoint",
+      "resource": "assets/mujobots/robots/t2/left_elbow_yaw_link_1_SilverGraphite.rvmesh",
+      "source": "left_elbow_yaw_link_1_SilverGraphite.asset",
+      "sourceSha256": "f16c4e29f5e80f90377ea1f3daeb294d6226cdb38bd9326c6c5ae107a02c582f",
+      "vertices": 2137,
+      "triangles": 2713
+    },
+    {
+      "body": "right_elbow_pitch_link",
+      "material": "TitaniumShell",
+      "resource": "assets/mujobots/robots/t2/right_elbow_pitch_link_1_SilverGraphite.rvmesh",
+      "source": "right_elbow_pitch_link_1_SilverGraphite.asset",
+      "sourceSha256": "597b420481cb8c09f8792f4747f28ba586fba385c9406ae75a0143a50e090ed5",
+      "vertices": 5050,
+      "triangles": 7775
+    },
+    {
+      "body": "right_hip_pitch_link",
+      "material": "GraphiteJoint",
+      "resource": "assets/mujobots/robots/t2/right_hip_pitch_link_1_SilverGraphite.rvmesh",
+      "source": "right_hip_pitch_link_1_SilverGraphite.asset",
+      "sourceSha256": "f76bac420f34e4a51181560defd5db7c84ed2e097feffcd18bf5aaa682ac843f",
+      "vertices": 4491,
+      "triangles": 7261
+    },
+    {
+      "body": "right_knee_pitch_link",
+      "material": "TitaniumShell",
+      "resource": "assets/mujobots/robots/t2/right_knee_pitch_link_2_SilverGraphite.rvmesh",
+      "source": "right_knee_pitch_link_2_SilverGraphite.asset",
+      "sourceSha256": "b732f914da52a1d9e70b6fca3ba6818624cbf571d00a7c866285946d1fa7a76b",
+      "vertices": 16646,
+      "triangles": 21845
+    },
+    {
+      "body": "left_ankle_pitch_link",
+      "material": "GraphiteJoint",
+      "resource": "assets/mujobots/robots/t2/left_ankle_pitch_link_0_SilverGraphite.rvmesh",
+      "source": "left_ankle_pitch_link_0_SilverGraphite.asset",
+      "sourceSha256": "1204c597edc9c9737794a242fad387e911fb455b3359e7a1030690d691298ae5",
+      "vertices": 5609,
+      "triangles": 4676
+    },
+    {
+      "body": "head_pitch_link",
+      "material": "HeadSurface",
+      "resource": "assets/mujobots/robots/t2/head_pitch_link_1_SilverGraphite_SurfaceUV.rvmesh",
+      "source": "head_pitch_link_1_SilverGraphite_SurfaceUV.asset",
+      "sourceSha256": "74f344e66ab2152996de2f98ea2bf7ecd12419985fd3f9f10ef884083a11d632",
+      "vertices": 18625,
+      "triangles": 21845
+    },
+    {
+      "body": "left_knee_pitch_link",
+      "material": "TitaniumShell",
+      "resource": "assets/mujobots/robots/t2/left_knee_pitch_link_0_SilverGraphite.rvmesh",
+      "source": "left_knee_pitch_link_0_SilverGraphite.asset",
+      "sourceSha256": "029be0889992aa79169824acd5eec7e10491ada93232020ff081c4453ec5f93f",
+      "vertices": 14801,
+      "triangles": 21845
+    },
+    {
+      "body": "right_shoulder_roll_link",
+      "material": "TitaniumShell",
+      "resource": "assets/mujobots/robots/t2/right_shoulder_roll_link_0_SilverGraphite.rvmesh",
+      "source": "right_shoulder_roll_link_0_SilverGraphite.asset",
+      "sourceSha256": "70c33079f2525c0d5cb6d5d92600fff44d28b6568ed05ea572effbfbaad1eb00",
+      "vertices": 14516,
+      "triangles": 20438
+    },
+    {
+      "body": "left_hip_yaw_link",
+      "material": "TitaniumShell",
+      "resource": "assets/mujobots/robots/t2/left_hip_yaw_link_1_SilverGraphite.rvmesh",
+      "source": "left_hip_yaw_link_1_SilverGraphite.asset",
+      "sourceSha256": "03918fe4d6cf11b41b2a9b6667b123f2ba2179472a2ded1b596bf9de8c0bea62",
+      "vertices": 10496,
+      "triangles": 14193
+    },
+    {
+      "body": "left_knee_pitch_link",
+      "material": "TitaniumShell",
+      "resource": "assets/mujobots/robots/t2/left_knee_pitch_link_2_SilverGraphite.rvmesh",
+      "source": "left_knee_pitch_link_2_SilverGraphite.asset",
+      "sourceSha256": "1725acfdc9e2af29c3d3a67da480daced6e57b8a9c4907b5b3fbc13eb3a69516",
+      "vertices": 15276,
+      "triangles": 21845
+    },
+    {
+      "body": "left_ankle_roll_link",
+      "material": "Rubber",
+      "resource": "assets/mujobots/robots/t2/left_ankle_roll_link_1_SilverGraphite.rvmesh",
+      "source": "left_ankle_roll_link_1_SilverGraphite.asset",
+      "sourceSha256": "bd18c504c8c1b894e1646b177c8a9f9546effe5513589abc9594cd0189a90d4d",
+      "vertices": 6697,
+      "triangles": 9963
+    },
+    {
+      "body": "right_hip_roll_link",
+      "material": "TitaniumShell",
+      "resource": "assets/mujobots/robots/t2/right_hip_roll_link_0_SilverGraphite.rvmesh",
+      "source": "right_hip_roll_link_0_SilverGraphite.asset",
+      "sourceSha256": "bca49964d81b934906f23e83dcd0c36ce434a43e8e08149ace9b1fa9bf71cc85",
+      "vertices": 11234,
+      "triangles": 16666
+    },
+    {
+      "body": "right_shoulder_pitch_link",
+      "material": "TitaniumShell",
+      "resource": "assets/mujobots/robots/t2/right_shoulder_pitch_link_0_SilverGraphite.rvmesh",
+      "source": "right_shoulder_pitch_link_0_SilverGraphite.asset",
+      "sourceSha256": "2c600a5ba84b4dbb7e1f6885708316ca959811f3fda294aba6fbd0a03224eb9f",
+      "vertices": 13377,
+      "triangles": 21845
+    },
+    {
+      "body": "left_hip_roll_link",
+      "material": "TitaniumShell",
+      "resource": "assets/mujobots/robots/t2/left_hip_roll_link_0_SilverGraphite.rvmesh",
+      "source": "left_hip_roll_link_0_SilverGraphite.asset",
+      "sourceSha256": "0c1bfcddef8e8970898b6ffdd941bd48761950ce74b242cab73f375d21e0743f",
+      "vertices": 11435,
+      "triangles": 16776
+    },
+    {
+      "body": "left_wrist_roll_link",
+      "material": "MachinedSteel",
+      "resource": "assets/mujobots/robots/t2/left_wrist_roll_link_0_SilverGraphite.rvmesh",
+      "source": "left_wrist_roll_link_0_SilverGraphite.asset",
+      "sourceSha256": "7bc17cde2923b0028e1864ef815083015710af69279e16809d608a4c233412e1",
+      "vertices": 15112,
+      "triangles": 21845
+    },
+    {
+      "body": "right_wrist_pitch_link",
+      "material": "GraphiteJoint",
+      "resource": "assets/mujobots/robots/t2/right_wrist_pitch_link_1_SilverGraphite.rvmesh",
+      "source": "right_wrist_pitch_link_1_SilverGraphite.asset",
+      "sourceSha256": "77c8bb0ae46d44bb225a78f6c76b65dbc25f0ad327414020857df49028ba8a1a",
+      "vertices": 8495,
+      "triangles": 10919
+    },
+    {
+      "body": "right_hip_yaw_link",
+      "material": "TitaniumShell",
+      "resource": "assets/mujobots/robots/t2/right_hip_yaw_link_0_SilverGraphite.rvmesh",
+      "source": "right_hip_yaw_link_0_SilverGraphite.asset",
+      "sourceSha256": "c61014a1d5697e62251b37e3d859c5330286bf98e004aee723c8b5ffbae1cc3b",
+      "vertices": 15953,
+      "triangles": 21845
+    },
+    {
+      "body": "right_wrist_pitch_link",
+      "material": "GraphiteJoint",
+      "resource": "assets/mujobots/robots/t2/right_wrist_pitch_link_0_SilverGraphite.rvmesh",
+      "source": "right_wrist_pitch_link_0_SilverGraphite.asset",
+      "sourceSha256": "f5f859d84fb9b765785f9b89d214c0f2c97583afd45a62c062dba5dd1586ab30",
+      "vertices": 13974,
+      "triangles": 21845
+    },
+    {
+      "body": "left_elbow_pitch_link",
+      "material": "TitaniumShell",
+      "resource": "assets/mujobots/robots/t2/left_elbow_pitch_link_1_SilverGraphite.rvmesh",
+      "source": "left_elbow_pitch_link_1_SilverGraphite.asset",
+      "sourceSha256": "4504546fbef7bea4663b7f35c7add3ef4e7785dccd98717914a5b3af8c5a38d4",
+      "vertices": 5160,
+      "triangles": 7905
+    },
+    {
+      "body": "right_elbow_yaw_link",
+      "material": "GraphiteJoint",
+      "resource": "assets/mujobots/robots/t2/right_elbow_yaw_link_1_SilverGraphite.rvmesh",
+      "source": "right_elbow_yaw_link_1_SilverGraphite.asset",
+      "sourceSha256": "7fdba155d0ee0a620989b2c42fc83c1d63cda7e3892f812e3a79ab6a2f7878df",
+      "vertices": 2241,
+      "triangles": 2903
+    },
+    {
+      "body": "right_knee_pitch_link",
+      "material": "TitaniumShell",
+      "resource": "assets/mujobots/robots/t2/right_knee_pitch_link_0_SilverGraphite.rvmesh",
+      "source": "right_knee_pitch_link_0_SilverGraphite.asset",
+      "sourceSha256": "1219a12c1d790fae8e9988946e59da3769054ae70c28f5f5d3a177a1e6aa06f6",
+      "vertices": 14619,
+      "triangles": 21845
+    },
+    {
+      "body": "left_wrist_yaw_link",
+      "material": "Rubber",
+      "resource": "assets/mujobots/robots/t2/left_wrist_yaw_link_0_SilverGraphite.rvmesh",
+      "source": "left_wrist_yaw_link_0_SilverGraphite.asset",
+      "sourceSha256": "724d77bed710fec1e3b9c15c8bbea3b4d469dd8cea039c65d7d6954ff1d9729b",
+      "vertices": 7976,
+      "triangles": 9782
+    },
+    {
+      "body": "waist_roll_link",
+      "material": "GraphiteJoint",
+      "resource": "assets/mujobots/robots/t2/waist_roll_link_0_SilverGraphite.rvmesh",
+      "source": "waist_roll_link_0_SilverGraphite.asset",
+      "sourceSha256": "29a045fb8eb99f896875b9363d73268d2dde94b6b15f64fb7a1a078442b509a0",
+      "vertices": 13336,
+      "triangles": 16996
+    },
+    {
+      "body": "head_pitch_link",
+      "material": "HeadSurface",
+      "resource": "assets/mujobots/robots/t2/head_pitch_link_2_SilverGraphite_SurfaceUV.rvmesh",
+      "source": "head_pitch_link_2_SilverGraphite_SurfaceUV.asset",
+      "sourceSha256": "810b17c1081c1ced5e13f0da8d2baa18ab26fa933e7f4514281dfda201cffd4a",
+      "vertices": 5451,
+      "triangles": 5180
+    },
+    {
+      "body": "left_wrist_roll_link",
+      "material": "MachinedSteel",
+      "resource": "assets/mujobots/robots/t2/left_wrist_roll_link_2_SilverGraphite.rvmesh",
+      "source": "left_wrist_roll_link_2_SilverGraphite.asset",
+      "sourceSha256": "9e6fcf2c933d05bd9298c6a762c3b4e5831b21790c3534ed514e25b7a0469e5e",
+      "vertices": 7305,
+      "triangles": 9262
+    },
+    {
+      "body": "head_pitch_link",
+      "material": "HeadSurface",
+      "resource": "assets/mujobots/robots/t2/head_pitch_link_0_SilverGraphite_SurfaceUV.rvmesh",
+      "source": "head_pitch_link_0_SilverGraphite_SurfaceUV.asset",
+      "sourceSha256": "8275a43f136be2d1b39e688b6603eba1f811e2d3f4964300d6453250aee45109",
+      "vertices": 17827,
+      "triangles": 21845
+    },
+    {
+      "body": "left_elbow_pitch_link",
+      "material": "TitaniumShell",
+      "resource": "assets/mujobots/robots/t2/left_elbow_pitch_link_0_SilverGraphite.rvmesh",
+      "source": "left_elbow_pitch_link_0_SilverGraphite.asset",
+      "sourceSha256": "a4a2d8d89849014ae652c988f86da07a876b7df8ee1bfdd4f36d1f1d73e0fa45",
+      "vertices": 14851,
+      "triangles": 21845
+    },
+    {
+      "body": "right_elbow_pitch_link",
+      "material": "TitaniumShell",
+      "resource": "assets/mujobots/robots/t2/right_elbow_pitch_link_0_SilverGraphite.rvmesh",
+      "source": "right_elbow_pitch_link_0_SilverGraphite.asset",
+      "sourceSha256": "31ad9aaacb08e28c8aba5a1bc5bd0863c6947f14a2d153eda4fec50c9fff623b",
+      "vertices": 14639,
+      "triangles": 21845
+    },
+    {
+      "body": "right_hip_pitch_link",
+      "material": "GraphiteJoint",
+      "resource": "assets/mujobots/robots/t2/right_hip_pitch_link_0_SilverGraphite.rvmesh",
+      "source": "right_hip_pitch_link_0_SilverGraphite.asset",
+      "sourceSha256": "e4949e8df089b013746f1602df18c873022cf95765dd7bca743b2acea26b8848",
+      "vertices": 16008,
+      "triangles": 21845
+    },
+    {
+      "body": "left_ankle_roll_link",
+      "material": "Rubber",
+      "resource": "assets/mujobots/robots/t2/left_ankle_roll_link_0_SilverGraphite.rvmesh",
+      "source": "left_ankle_roll_link_0_SilverGraphite.asset",
+      "sourceSha256": "279db6eccccf4adddf955ede56ab6cca4bd7e71f9911f67ccd9b89671d039389",
+      "vertices": 14150,
+      "triangles": 21845
+    },
+    {
+      "body": "left_shoulder_pitch_link",
+      "material": "TitaniumShell",
+      "resource": "assets/mujobots/robots/t2/left_shoulder_pitch_link_0_SilverGraphite.rvmesh",
+      "source": "left_shoulder_pitch_link_0_SilverGraphite.asset",
+      "sourceSha256": "252e26644bcd9e23aad55230651d6c33e084dcc3b66e04d817baa84c35d04a4c",
+      "vertices": 13539,
+      "triangles": 21845
+    },
+    {
+      "body": "waist_pitch_link",
+      "material": "MachinedSteel",
+      "resource": "assets/mujobots/robots/t2/waist_pitch_link_0_SilverGraphite.rvmesh",
+      "source": "waist_pitch_link_0_SilverGraphite.asset",
+      "sourceSha256": "769622e93d3885fb275f9167b0c16298f7c0f66db47b33deb5cae615c34a63d0",
+      "vertices": 5609,
+      "triangles": 4676
+    },
+    {
+      "body": "right_knee_pitch_link",
+      "material": "TitaniumShell",
+      "resource": "assets/mujobots/robots/t2/right_knee_pitch_link_1_SilverGraphite.rvmesh",
+      "source": "right_knee_pitch_link_1_SilverGraphite.asset",
+      "sourceSha256": "e9866fb004cf900c41ca50c20f3d0cb70ea5e807a7f67a3450e5750f76b081fa",
+      "vertices": 14057,
+      "triangles": 21845
+    },
+    {
+      "body": "right_ankle_roll_link",
+      "material": "Rubber",
+      "resource": "assets/mujobots/robots/t2/right_ankle_roll_link_1_SilverGraphite.rvmesh",
+      "source": "right_ankle_roll_link_1_SilverGraphite.asset",
+      "sourceSha256": "2ca7ecffabaf1f4c446419ff6c3d42c83788ec315d54c01e1679cb9d60bee325",
+      "vertices": 5804,
+      "triangles": 9963
+    },
+    {
+      "body": "left_wrist_pitch_link",
+      "material": "GraphiteJoint",
+      "resource": "assets/mujobots/robots/t2/left_wrist_pitch_link_1_SilverGraphite.rvmesh",
+      "source": "left_wrist_pitch_link_1_SilverGraphite.asset",
+      "sourceSha256": "68e65add9fe79b0f2300c2db768c7234817981e911f5ae50113dd5bb4f02c88c",
+      "vertices": 8599,
+      "triangles": 11301
+    },
+    {
+      "body": "left_wrist_roll_link",
+      "material": "MachinedSteel",
+      "resource": "assets/mujobots/robots/t2/left_wrist_roll_link_1_SilverGraphite.rvmesh",
+      "source": "left_wrist_roll_link_1_SilverGraphite.asset",
+      "sourceSha256": "dba8fb35fc1a7a905addd66da42ace6736502d6c75e06282f122430ef744e68e",
+      "vertices": 15582,
+      "triangles": 21845
+    },
+    {
+      "body": "right_ankle_roll_link",
+      "material": "Rubber",
+      "resource": "assets/mujobots/robots/t2/right_ankle_roll_link_0_SilverGraphite.rvmesh",
+      "source": "right_ankle_roll_link_0_SilverGraphite.asset",
+      "sourceSha256": "f75d333e46faaeccda3a683067e84df6f8d21d1361dacba67d3617a6dcc4b285",
+      "vertices": 14994,
+      "triangles": 21845
+    },
+    {
+      "body": "left_knee_pitch_link",
+      "material": "TitaniumShell",
+      "resource": "assets/mujobots/robots/t2/left_knee_pitch_link_1_SilverGraphite.rvmesh",
+      "source": "left_knee_pitch_link_1_SilverGraphite.asset",
+      "sourceSha256": "bbe511a9f0c8e989eb3a579976ea39eb78f4ebf1cc2a6430d01f25edddd6be88",
+      "vertices": 17017,
+      "triangles": 21845
+    },
+    {
+      "body": "left_hip_pitch_link",
+      "material": "GraphiteJoint",
+      "resource": "assets/mujobots/robots/t2/left_hip_pitch_link_1_SilverGraphite.rvmesh",
+      "source": "left_hip_pitch_link_1_SilverGraphite.asset",
+      "sourceSha256": "869e7698082da10aad68870a8f23560bb8b94f24cecbffb4da8430873f6c865d",
+      "vertices": 4476,
+      "triangles": 7179
+    }
+  ],
+  "sourcePolicySha256": "e6e117ad0e68d2ea56c427d14f7cee3c9ab4b9fdcfb41b8909d24135eda34a46",
+  "sourceModelSha256": "49aec73da1a3914a15cac7c39a392c35ffb25d7879b3f92916305a746e30da7e",
+  "originalVertexCount": 2888460,
+  "cachedVertexCount": 702804,
+  "triangleCount": 962820,
+  "coordinateTransform": "Unity (x,y,z) -> Minecraft-local (z,y,x)",
+  "note": "Original v3 properties; later Broadcast smoothness overrides excluded. GPU buffers cached per mesh.",
+  "modelFiles": [
+    "model/T2_v1p2_31dof.xml",
+    "model/meshes/head_pitch_link.STL",
+    "model/meshes/head_pitch_link_collision.STL",
+    "model/meshes/head_yaw_link.STL",
+    "model/meshes/left_ankle_pitch_link.STL",
+    "model/meshes/left_ankle_roll_link.STL",
+    "model/meshes/left_elbow_pitch_link.STL",
+    "model/meshes/left_elbow_yaw_link.STL",
+    "model/meshes/left_hip_pitch_link.STL",
+    "model/meshes/left_hip_roll_link.STL",
+    "model/meshes/left_hip_yaw_link.STL",
+    "model/meshes/left_knee_pitch_link.STL",
+    "model/meshes/left_shoulder_pitch_link.STL",
+    "model/meshes/left_shoulder_roll_link.STL",
+    "model/meshes/left_wrist_pitch_link.STL",
+    "model/meshes/left_wrist_roll_link.STL",
+    "model/meshes/left_wrist_roll_link_collision.STL",
+    "model/meshes/left_wrist_yaw_link.STL",
+    "model/meshes/right_ankle_pitch_link.STL",
+    "model/meshes/right_ankle_roll_link.STL",
+    "model/meshes/right_elbow_pitch_link.STL",
+    "model/meshes/right_elbow_yaw_link.STL",
+    "model/meshes/right_hip_pitch_link.STL",
+    "model/meshes/right_hip_roll_link.STL",
+    "model/meshes/right_hip_yaw_link.STL",
+    "model/meshes/right_knee_pitch_link.STL",
+    "model/meshes/right_shoulder_pitch_link.STL",
+    "model/meshes/right_shoulder_roll_link.STL",
+    "model/meshes/right_wrist_pitch_link.STL",
+    "model/meshes/right_wrist_roll_link.STL",
+    "model/meshes/right_wrist_roll_link_collision.STL",
+    "model/meshes/right_wrist_yaw_link.STL",
+    "model/meshes/trunk.STL",
+    "model/meshes/waist_pitch_link.STL",
+    "model/meshes/waist_roll_link.STL",
+    "model/meshes/waist_yaw_link.STL",
+    "model/meshes/waist_yaw_link_collision.STL"
+  ]
+}

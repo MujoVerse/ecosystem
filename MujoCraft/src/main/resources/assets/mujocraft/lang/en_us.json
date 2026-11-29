@@ -1,0 +1,23 @@
+{
+  "item.mujocraft.physics_hammer": "Physics Hammer",
+  "item.mujocraft.assembly_wand": "Assembly Wand",
+  "entity.mujocraft.structure": "Rigid Body",
+  "entity.mujocraft.ragdoll": "Ragdoll",
+  "message.mujocraft.ragdoll.spawned": "Ragdoll spawned. Bump it or hit it with a physics hammer.",
+  "message.mujocraft.ragdoll.blocked": "The ragdoll needs two clear blocks in a loaded area.",
+  "message.mujocraft.wand.first": "Corner A: %s %s %s",
+  "message.mujocraft.wand.second": "Corner B: %s %s %s",
+  "message.mujocraft.wand.size": " · %s blocks selected (sneak + use to assemble)",
+  "message.mujocraft.wand.incomplete": "Select two corners first: attack a block, then use another",
+  "message.mujocraft.wand.too_large": "Selection too large: survival limit is %s blocks",
+  "message.mujocraft.wand.protected": "Cannot assemble the block at %s %s %s",
+  "message.mujocraft.wand.assembled": "Rigid body created: %s blocks, %s kg",
+  "message.mujocraft.wand.failed": "Cannot assemble: %s",
+  "item.mujocraft.physics_hammer.level": "%s (×%s)",
+  "message.mujocraft.hammer.strength": "Hammer strength %s/%s (×%s)",
+  "tooltip.mujocraft.physics_hammer.use": "Hit a rigid body or robot to push it at that point",
+  "tooltip.mujocraft.physics_hammer.adjust": "Use: stronger · Sneak + use: weaker · Sneak hit: gentle tap",
+  "tooltip.mujocraft.assembly_wand.use": "Attack a block: corner A · Use a block: corner B",
+  "tooltip.mujocraft.assembly_wand.assemble": "Sneak + use: turn the selection into one rigid body",
+  "message.mujocraft.physics.recovering": "MuJoCo is recovering a physics error in %s: %s. Diagnostics are in the server log."
+}

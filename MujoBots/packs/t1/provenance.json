@@ -1,0 +1,384 @@
+{
+  "format": 1,
+  "sources": [
+    {
+      "url": "https://github.com/bhuman/BHumanCodeRelease",
+      "revision": "2e3374ba896da8288607f9a1881b876642fe18b8",
+      "transformations": [
+        "Specialize symbolic leading batch to one, without changing weights or operators. Source-derived phase, history, ball and action contract. Arms/head held at declared defaults."
+      ]
+    },
+    {
+      "url": "https://github.com/BoosterRobotics/booster_assets",
+      "revision": "12a97516f57469078707afb587a5f84c1cb110d1",
+      "transformations": [
+        "Unchanged serial plant and meshes; home keyframe and explicit 2 ms implicitfast scene. Derived body-local visuals."
+      ]
+    },
+    {
+      "url": "local://MujoVerse/motion-speed-limits",
+      "revision": "20261117-v1",
+      "transformations": [
+        "WALK commands and metadata use documented training ranges or native measured limits. Policy weights, observations, joint actions and control timing are unchanged."
+      ]
+    },
+    {
+      "url": "https://github.com/BoosterRobotics/booster_deploy",
+      "revision": "7bb1462e2ac742eba5c01659b815e2e99fbe617f",
+      "transformations": [
+        "Unchanged official locomotion weights converted to fixed-shape ONNX; source-derived joint mapping, defaults, gains, history and command limits. Only home keyframe changed in existing serial plant; recovery unchanged. B-Human ball skill is retained as inactive data, not advertised."
+      ]
+    },
+    {
+      "url": "local://MujoVerse/motion-speed-limits",
+      "revision": "20261117-v1",
+      "transformations": [
+        "WALK commands use documented training ranges or native measured limits; network weights, timing, joint actions and conversion receipts are unchanged."
+      ]
+    },
+    {
+      "url": "local://MujoVerse/motion-profiles",
+      "revision": "v1",
+      "transformations": [
+        "One robot identity, plant and visual resource set; independently selected official/B-Human policies. Original home retained; official_home added without changing dynamics. Official football models remain candidate-only, not executable capabilities."
+      ]
+    }
+  ],
+  "imports": [
+    {
+      "source": "bhuman/BHumanCodeRelease",
+      "revision": "2e3374ba896da8288607f9a1881b876642fe18b8",
+      "path": "Config/Robots/SimulatedT1/motorParameters.cfg",
+      "sha256": "7d22a165115281367ca9cbcc7140b689a50b59d0304f1aa23c1f59109d44b719"
+    },
+    {
+      "source": "bhuman/BHumanCodeRelease",
+      "revision": "2e3374ba896da8288607f9a1881b876642fe18b8",
+      "path": "Config/Robots/SimulatedT1/walkingEngine.cfg",
+      "sha256": "d86403623d5593e477beeba036fa6dc876f5823ba63eaeb8bd4e694eb1be4de4"
+    },
+    {
+      "source": "bhuman/BHumanCodeRelease",
+      "revision": "2e3374ba896da8288607f9a1881b876642fe18b8",
+      "path": "Config/Robots/Default/T1/jointLimits.cfg",
+      "sha256": "37b667005945e088fda84234f17ddfd52bfe1127b4e7867a78547e454ae57970"
+    },
+    {
+      "source": "bhuman/BHumanCodeRelease",
+      "revision": "2e3374ba896da8288607f9a1881b876642fe18b8",
+      "path": "Config/Robots/Default/T1/robotDimensions.cfg",
+      "sha256": "5b31c1070fd2a054e38984c90932ed27c38a7868aa511986c925c46a5b8fc41e"
+    },
+    {
+      "source": "bhuman/BHumanCodeRelease",
+      "revision": "2e3374ba896da8288607f9a1881b876642fe18b8",
+      "path": "Src/Modules/MotionControl/WalkingEngine/WalkingEngine.cpp",
+      "sha256": "704186f83378272931ccc785095a9d6776bf1963cab572af9797b66943a5a1b2"
+    },
+    {
+      "source": "bhuman/BHumanCodeRelease",
+      "revision": "2e3374ba896da8288607f9a1881b876642fe18b8",
+      "path": "Src/Modules/MotionControl/WalkingEngine/WalkingEngine.h",
+      "sha256": "86020512522fe0afbb2792f20913215fa08952b63bcd85f443f31a0ce73d3c6c"
+    },
+    {
+      "source": "bhuman/BHumanCodeRelease",
+      "revision": "2e3374ba896da8288607f9a1881b876642fe18b8",
+      "path": "License.md",
+      "sha256": "e67449eaaed833d3c0cb260a9069be3167a34619c5989a8d2c06df9f48d25aa3"
+    },
+    {
+      "source": "BoosterRobotics/booster_assets",
+      "revision": "12a97516f57469078707afb587a5f84c1cb110d1",
+      "path": "robots/T1/T1_23dof.xml",
+      "sha256": "f00e3410362b1e2267e6db05d25c33d6240bbf2436d62a409f07042bad4f7fb2"
+    },
+    {
+      "source": "BoosterRobotics/booster_assets",
+      "revision": "12a97516f57469078707afb587a5f84c1cb110d1",
+      "path": "robots/T1/meshes/Trunk.STL",
+      "sha256": "39d9610b23ef8ac7ea4343231a499f9c485903bede62df9729a2cd1254fede8f"
+    },
+    {
+      "source": "BoosterRobotics/booster_assets",
+      "revision": "12a97516f57469078707afb587a5f84c1cb110d1",
+      "path": "robots/T1/meshes/H1.STL",
+      "sha256": "527a2e426db4e3d476a195754764b7f9565a950b809a34e47618f177b139c3f2"
+    },
+    {
+      "source": "BoosterRobotics/booster_assets",
+      "revision": "12a97516f57469078707afb587a5f84c1cb110d1",
+      "path": "robots/T1/meshes/H2.STL",
+      "sha256": "9cbf4fe83a721c809de65b1f0d0a379314f4523f7e2f8af7f0edc27c2ce385aa"
+    },
+    {
+      "source": "BoosterRobotics/booster_assets",
+      "revision": "12a97516f57469078707afb587a5f84c1cb110d1",
+      "path": "robots/T1/meshes/AL1.STL",
+      "sha256": "43f5d268152b3c169d34731545ddfa2a510a7e16f209a2a80f8ba9ae0e1a40aa"
+    },
+    {
+      "source": "BoosterRobotics/booster_assets",
+      "revision": "12a97516f57469078707afb587a5f84c1cb110d1",
+      "path": "robots/T1/meshes/AL2.STL",
+      "sha256": "4bca60adb29c73f701350abd23e8a8d660dc61e87c5163a80157650dd3ad88c3"
+    },
+    {
+      "source": "BoosterRobotics/booster_assets",
+      "revision": "12a97516f57469078707afb587a5f84c1cb110d1",
+      "path": "robots/T1/meshes/AL3.STL",
+      "sha256": "bfdf5611dfe90f8e02b07b037c36a244f4ce7184b45113371ef46e624fb30854"
+    },
+    {
+      "source": "BoosterRobotics/booster_assets",
+      "revision": "12a97516f57469078707afb587a5f84c1cb110d1",
+      "path": "robots/T1/meshes/left_hand_link.STL",
+      "sha256": "34df992aed438446481cfa20e78327810cd5cc5ecbb4a6f32ba2bf625462f53d"
+    },
+    {
+      "source": "BoosterRobotics/booster_assets",
+      "revision": "12a97516f57469078707afb587a5f84c1cb110d1",
+      "path": "robots/T1/meshes/AR1.STL",
+      "sha256": "6dbbd3dab4486600747be9d0e7f8523d67bf00d24d0dc9c23db1766c4d808fcf"
+    },
+    {
+      "source": "BoosterRobotics/booster_assets",
+      "revision": "12a97516f57469078707afb587a5f84c1cb110d1",
+      "path": "robots/T1/meshes/AR2.STL",
+      "sha256": "0499136785fe1bc0289d9e503e1e0ea48f5a63420a2e45b0fcd9e6b3bcf8f999"
+    },
+    {
+      "source": "BoosterRobotics/booster_assets",
+      "revision": "12a97516f57469078707afb587a5f84c1cb110d1",
+      "path": "robots/T1/meshes/AR3.STL",
+      "sha256": "92330bd8286fe420fb76949ee4c5d5bdec2e6bb30426acdc4d6fae9257464631"
+    },
+    {
+      "source": "BoosterRobotics/booster_assets",
+      "revision": "12a97516f57469078707afb587a5f84c1cb110d1",
+      "path": "robots/T1/meshes/right_hand_link.STL",
+      "sha256": "c5a73e493e17db7611a81785f80c01167f51018271b4042f72fa8d2351d8b0eb"
+    },
+    {
+      "source": "BoosterRobotics/booster_assets",
+      "revision": "12a97516f57469078707afb587a5f84c1cb110d1",
+      "path": "robots/T1/meshes/Waist.STL",
+      "sha256": "2fe0a9ccfc284beca402e554db38e83022592192afa00f02db13cb374ffe9fbc"
+    },
+    {
+      "source": "BoosterRobotics/booster_assets",
+      "revision": "12a97516f57469078707afb587a5f84c1cb110d1",
+      "path": "robots/T1/meshes/Hip_Pitch_Left.STL",
+      "sha256": "7bcb8be569aeb5379cb75a0827d682bc1d73a52a7f515d3aeffece43842c33c9"
+    },
+    {
+      "source": "BoosterRobotics/booster_assets",
+      "revision": "12a97516f57469078707afb587a5f84c1cb110d1",
+      "path": "robots/T1/meshes/Hip_Roll_Left.STL",
+      "sha256": "72dbd65bdb4e87444c8e538474f631d63bf8c0960922517456b8cf2be9e1d0f0"
+    },
+    {
+      "source": "BoosterRobotics/booster_assets",
+      "revision": "12a97516f57469078707afb587a5f84c1cb110d1",
+      "path": "robots/T1/meshes/Hip_Yaw_Left.STL",
+      "sha256": "8d7de83ab4034639db3d1be1e6f43ae16e004dc2f1c2bec170b615686d187918"
+    },
+    {
+      "source": "BoosterRobotics/booster_assets",
+      "revision": "12a97516f57469078707afb587a5f84c1cb110d1",
+      "path": "robots/T1/meshes/Shank_Left.STL",
+      "sha256": "6ae8dd7f88cb70a4a3cb3972cad4035a76f1604fd73ea66e285da553b3703c40"
+    },
+    {
+      "source": "BoosterRobotics/booster_assets",
+      "revision": "12a97516f57469078707afb587a5f84c1cb110d1",
+      "path": "robots/T1/meshes/Ankle_Cross_Left.STL",
+      "sha256": "e6ec38741838475834c147f2ad18196c0254741e602c2b676f888fd12b5d7981"
+    },
+    {
+      "source": "BoosterRobotics/booster_assets",
+      "revision": "12a97516f57469078707afb587a5f84c1cb110d1",
+      "path": "robots/T1/meshes/left_foot_link.STL",
+      "sha256": "2de026f2269fc55f80d4a8abd2e33dfd152adf9eb2c240d7d7e1dc40c13b55aa"
+    },
+    {
+      "source": "BoosterRobotics/booster_assets",
+      "revision": "12a97516f57469078707afb587a5f84c1cb110d1",
+      "path": "robots/T1/meshes/Hip_Pitch_Right.STL",
+      "sha256": "054d579c3c6ccc1f97aaf1461d802dec748ce1bf26c6fdd289283a2d0dbb2032"
+    },
+    {
+      "source": "BoosterRobotics/booster_assets",
+      "revision": "12a97516f57469078707afb587a5f84c1cb110d1",
+      "path": "robots/T1/meshes/Hip_Roll_Right.STL",
+      "sha256": "d715a7649ea4bf20d7ee17b3a57bae31732e467b9da1053fee2242c90f50980f"
+    },
+    {
+      "source": "BoosterRobotics/booster_assets",
+      "revision": "12a97516f57469078707afb587a5f84c1cb110d1",
+      "path": "robots/T1/meshes/Hip_Yaw_Right.STL",
+      "sha256": "1a7d98e021884e313c55780a3c7c24ef2aa322807d8f9f8b18b2a63c7e2b9bf6"
+    },
+    {
+      "source": "BoosterRobotics/booster_assets",
+      "revision": "12a97516f57469078707afb587a5f84c1cb110d1",
+      "path": "robots/T1/meshes/Shank_Right.STL",
+      "sha256": "dc66a8a0e2e31e413884a053e427d9b5007bef4508986587916a638a8a448599"
+    },
+    {
+      "source": "BoosterRobotics/booster_assets",
+      "revision": "12a97516f57469078707afb587a5f84c1cb110d1",
+      "path": "robots/T1/meshes/Ankle_Cross_Right.STL",
+      "sha256": "b15d91f0f2470fc4d5634db906a3d7efaf1f700302e6671824494da8faf50308"
+    },
+    {
+      "source": "BoosterRobotics/booster_assets",
+      "revision": "12a97516f57469078707afb587a5f84c1cb110d1",
+      "path": "robots/T1/meshes/right_foot_link.STL",
+      "sha256": "313a9ff2f95da5727dce2b98c50b60226bf0a3affc72050ee251ea503e4b370a"
+    },
+    {
+      "source": "BoosterRobotics/booster_assets",
+      "revision": "12a97516f57469078707afb587a5f84c1cb110d1",
+      "path": "robots/T1/meshes/Logo.STL",
+      "sha256": "221b00d090fdc9e684892805db75265c9688b152b3ccf641084f950f220596c8"
+    },
+    {
+      "source": "bhuman/BHumanCodeRelease",
+      "revision": "2e3374ba896da8288607f9a1881b876642fe18b8",
+      "path": "Config/NeuralNets/Walk/T1_walk.onnx",
+      "sha256": "318b19321c469aa782fb0a3c46a214f0b2cd07d4f0afe9fa4c9ed10c4c47436b"
+    },
+    {
+      "source": "bhuman/BHumanCodeRelease",
+      "revision": "2e3374ba896da8288607f9a1881b876642fe18b8",
+      "path": "Config/NeuralNets/Walk/T1_kick_inner.onnx",
+      "sha256": "e5d513fed7f74b3a6d3ea81476ca6c71fff037e28434ee176a80570167d391cb"
+    },
+    {
+      "source": "bhuman/BHumanCodeRelease",
+      "revision": "2e3374ba896da8288607f9a1881b876642fe18b8",
+      "path": "Config/Robots/Default/T1/walkingEngine.cfg",
+      "sha256": "e01e3c2e9a98530c7ed1c6f798ad59815742c498c7d4eca301dbbb960e341b23"
+    },
+    {
+      "source": "BoosterRobotics/booster_deploy",
+      "revision": "7bb1462e2ac742eba5c01659b815e2e99fbe617f",
+      "path": "booster_deploy/controllers/controller_cfg.py",
+      "sha256": "fbff8b6940ab78a7620cc008f2b7590b9886e91dd79cc2a8d08c07a75bea2b79"
+    },
+    {
+      "source": "BoosterRobotics/booster_deploy",
+      "revision": "7bb1462e2ac742eba5c01659b815e2e99fbe617f",
+      "path": "booster_deploy/controllers/mujoco_controller.py",
+      "sha256": "0c93fe227df892527c0ef25469a0f69064b7e0eb88c5a4f22efaf3f96a633970"
+    },
+    {
+      "source": "BoosterRobotics/booster_deploy",
+      "revision": "7bb1462e2ac742eba5c01659b815e2e99fbe617f",
+      "path": "booster_deploy/robots/t1.py",
+      "sha256": "dcb95dce97f9780f61b0fa5c37f704f62e1295d7e6f73487e3398af2cae99f7c"
+    },
+    {
+      "source": "BoosterRobotics/booster_deploy",
+      "revision": "7bb1462e2ac742eba5c01659b815e2e99fbe617f",
+      "path": "booster_deploy/utils/policy_runner.py",
+      "sha256": "f4cf0227974b4f460764a3bb495236933b66586ad3ccf85a96eac36fb5679894"
+    },
+    {
+      "source": "BoosterRobotics/booster_deploy",
+      "revision": "7bb1462e2ac742eba5c01659b815e2e99fbe617f",
+      "path": "LICENSE",
+      "sha256": "47d3bf4d0108359c1ac54bd4c5710a77efdac3741dfc02129f1a1a594b6d9c84"
+    },
+    {
+      "source": "BoosterRobotics/booster_deploy",
+      "revision": "7bb1462e2ac742eba5c01659b815e2e99fbe617f",
+      "path": "tasks/locomotion/locomotion.py",
+      "sha256": "8ef1ebeb1a4f1a52a72b7afeeb7411d080028058dffd5f9147d6deb859a82103"
+    },
+    {
+      "source": "BoosterRobotics/booster_deploy",
+      "revision": "7bb1462e2ac742eba5c01659b815e2e99fbe617f",
+      "path": "tasks/locomotion/robots/t1/__init__.py",
+      "sha256": "981ea00b2c1d25ad73fdb7dcd00fd424ee961eda4fca2b46e3275e06c15dbda2"
+    },
+    {
+      "source": "BoosterRobotics/booster_deploy",
+      "revision": "7bb1462e2ac742eba5c01659b815e2e99fbe617f",
+      "path": "tasks/locomotion/robots/t1/models/t1_walk.pt",
+      "sha256": "ef1d61e19082b83405f4320a08f4cfc2d7d7f003ed3790dab013778ba442dec7"
+    }
+  ],
+  "files": {
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "NOTICE": "769cb851b3d892a41763f3914a774929d2b3dca301f78f1c93347b0cc34909b0",
+    "assets/mujobots/packs/LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "assets/mujobots/packs/t1.json": "3fa2edf5b1bc419321787b11f59ff2ab44b1f0e205e642ed2d9f2f4a9d61936e",
+    "assets/mujobots/robots/booster_t1/BHUMAN-LICENSE": "e67449eaaed833d3c0cb260a9069be3167a34619c5989a8d2c06df9f48d25aa3",
+    "assets/mujobots/robots/booster_t1/LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "assets/mujobots/robots/booster_t1/MODEL-LICENSE": "056db8cc7dcb21feae042d97185d4689c21bb1ba7fe59cefdc7ef5917c0ea77f",
+    "assets/mujobots/robots/booster_t1/NOTICE": "9352f7ab2446cf2e95c233c9b19563e674b719ec11bf669bffdbb573ae321fb7",
+    "assets/mujobots/robots/booster_t1/kick_inner.onnx": "df76ae16782ceb41ff602bd21d4baf1e87eba4b7940b1c6921fe1c01c50e1a61",
+    "assets/mujobots/robots/booster_t1/meshes/AL1.STL": "43f5d268152b3c169d34731545ddfa2a510a7e16f209a2a80f8ba9ae0e1a40aa",
+    "assets/mujobots/robots/booster_t1/meshes/AL2.STL": "4bca60adb29c73f701350abd23e8a8d660dc61e87c5163a80157650dd3ad88c3",
+    "assets/mujobots/robots/booster_t1/meshes/AL3.STL": "bfdf5611dfe90f8e02b07b037c36a244f4ce7184b45113371ef46e624fb30854",
+    "assets/mujobots/robots/booster_t1/meshes/AR1.STL": "6dbbd3dab4486600747be9d0e7f8523d67bf00d24d0dc9c23db1766c4d808fcf",
+    "assets/mujobots/robots/booster_t1/meshes/AR2.STL": "0499136785fe1bc0289d9e503e1e0ea48f5a63420a2e45b0fcd9e6b3bcf8f999",
+    "assets/mujobots/robots/booster_t1/meshes/AR3.STL": "92330bd8286fe420fb76949ee4c5d5bdec2e6bb30426acdc4d6fae9257464631",
+    "assets/mujobots/robots/booster_t1/meshes/Ankle_Cross_Left.STL": "e6ec38741838475834c147f2ad18196c0254741e602c2b676f888fd12b5d7981",
+    "assets/mujobots/robots/booster_t1/meshes/Ankle_Cross_Right.STL": "b15d91f0f2470fc4d5634db906a3d7efaf1f700302e6671824494da8faf50308",
+    "assets/mujobots/robots/booster_t1/meshes/H1.STL": "527a2e426db4e3d476a195754764b7f9565a950b809a34e47618f177b139c3f2",
+    "assets/mujobots/robots/booster_t1/meshes/H2.STL": "9cbf4fe83a721c809de65b1f0d0a379314f4523f7e2f8af7f0edc27c2ce385aa",
+    "assets/mujobots/robots/booster_t1/meshes/Hip_Pitch_Left.STL": "7bcb8be569aeb5379cb75a0827d682bc1d73a52a7f515d3aeffece43842c33c9",
+    "assets/mujobots/robots/booster_t1/meshes/Hip_Pitch_Right.STL": "054d579c3c6ccc1f97aaf1461d802dec748ce1bf26c6fdd289283a2d0dbb2032",
+    "assets/mujobots/robots/booster_t1/meshes/Hip_Roll_Left.STL": "72dbd65bdb4e87444c8e538474f631d63bf8c0960922517456b8cf2be9e1d0f0",
+    "assets/mujobots/robots/booster_t1/meshes/Hip_Roll_Right.STL": "d715a7649ea4bf20d7ee17b3a57bae31732e467b9da1053fee2242c90f50980f",
+    "assets/mujobots/robots/booster_t1/meshes/Hip_Yaw_Left.STL": "8d7de83ab4034639db3d1be1e6f43ae16e004dc2f1c2bec170b615686d187918",
+    "assets/mujobots/robots/booster_t1/meshes/Hip_Yaw_Right.STL": "1a7d98e021884e313c55780a3c7c24ef2aa322807d8f9f8b18b2a63c7e2b9bf6",
+    "assets/mujobots/robots/booster_t1/meshes/Logo.STL": "221b00d090fdc9e684892805db75265c9688b152b3ccf641084f950f220596c8",
+    "assets/mujobots/robots/booster_t1/meshes/Shank_Left.STL": "6ae8dd7f88cb70a4a3cb3972cad4035a76f1604fd73ea66e285da553b3703c40",
+    "assets/mujobots/robots/booster_t1/meshes/Shank_Right.STL": "dc66a8a0e2e31e413884a053e427d9b5007bef4508986587916a638a8a448599",
+    "assets/mujobots/robots/booster_t1/meshes/Trunk.STL": "39d9610b23ef8ac7ea4343231a499f9c485903bede62df9729a2cd1254fede8f",
+    "assets/mujobots/robots/booster_t1/meshes/Waist.STL": "2fe0a9ccfc284beca402e554db38e83022592192afa00f02db13cb374ffe9fbc",
+    "assets/mujobots/robots/booster_t1/meshes/left_foot_link.STL": "2de026f2269fc55f80d4a8abd2e33dfd152adf9eb2c240d7d7e1dc40c13b55aa",
+    "assets/mujobots/robots/booster_t1/meshes/left_hand_link.STL": "34df992aed438446481cfa20e78327810cd5cc5ecbb4a6f32ba2bf625462f53d",
+    "assets/mujobots/robots/booster_t1/meshes/right_foot_link.STL": "313a9ff2f95da5727dce2b98c50b60226bf0a3affc72050ee251ea503e4b370a",
+    "assets/mujobots/robots/booster_t1/meshes/right_hand_link.STL": "c5a73e493e17db7611a81785f80c01167f51018271b4042f72fa8d2351d8b0eb",
+    "assets/mujobots/robots/booster_t1/model.xml": "aa375b08fd7c711bdc80c5619dfc8b53ab29b35d535cd6ef67dbfe723790c5af",
+    "assets/mujobots/robots/booster_t1/official/LICENSE": "47d3bf4d0108359c1ac54bd4c5710a77efdac3741dfc02129f1a1a594b6d9c84",
+    "assets/mujobots/robots/booster_t1/official/conversion.json": "6363393c914528a160993d62106f85a2653bd77ed575b75f1351e588db1f594a",
+    "assets/mujobots/robots/booster_t1/official/network-parity.json": "f854d3aefb96b403f647f31df99af8dc70fe8b05875ba3fdec5940a97b9bc8a9",
+    "assets/mujobots/robots/booster_t1/official/official-walk.onnx": "e2fda0b4ee5afebcb455ef93a34ea9f51dd9c5c6b6eeb9aa66d5a141953a1f1a",
+    "assets/mujobots/robots/booster_t1/official/policy.json": "e73ca2ddcd8621554d1813d4edd4790c4f530f116e6b49031f8c810e93ffd082",
+    "assets/mujobots/robots/booster_t1/policy.json": "0b169bb3c3044485b4efa6e5a23084f61e1538df925f12fa5c43625c2ee1fda7",
+    "assets/mujobots/robots/booster_t1/robot.json": "60778548f9ebb90995635801d4e13323ec602d8716e3143e5b8957bf7ad1e160",
+    "assets/mujobots/robots/booster_t1/visuals.json": "aea3a975827aae464835b1b36f100eff2e93789ac1d50dcd7745ceca82babbee",
+    "assets/mujobots/robots/booster_t1/visuals/00_trunk.rvmesh": "922f179f1dfb325cab222b9efe15318e48f95052d37cc256e452c0d686ca0eb9",
+    "assets/mujobots/robots/booster_t1/visuals/01_trunk.rvmesh": "0e64701626ec3b5f9e3d320b7b4f4853c5b3096fe9e1ddc3ec31f658137beaa2",
+    "assets/mujobots/robots/booster_t1/visuals/02_aahead_yaw_link.rvmesh": "40ed0a3a4ae5e847934106f751fbf091956c8d753113bcebcf3cb3489e94b306",
+    "assets/mujobots/robots/booster_t1/visuals/03_aahead_pitch_link.rvmesh": "2bd0efc5a45c39d6b244f46db3a3829a58dec908bcbb58b52b28ede18d850894",
+    "assets/mujobots/robots/booster_t1/visuals/04_left_shoulder_pitch_link.rvmesh": "5a925d0631d0b52bba92964a619f448cc29fe58ce9205dca4824a4d5c40ce0e2",
+    "assets/mujobots/robots/booster_t1/visuals/05_left_shoulder_roll_link.rvmesh": "7799106aad601370079a224e94c79d33f256950d578a8f3c6be099338ff808c1",
+    "assets/mujobots/robots/booster_t1/visuals/06_left_elbow_pitch_link.rvmesh": "0480c68d9f95e7edc5cdc7911bd75b46e2d3007a1ecafbe83772053e31a36261",
+    "assets/mujobots/robots/booster_t1/visuals/07_left_elbow_yaw_link.rvmesh": "78936ad18c5653da4504258550fbf93329fc665db1b773ad9663202c8af8aa27",
+    "assets/mujobots/robots/booster_t1/visuals/08_right_shoulder_pitch_link.rvmesh": "37703ff221e0829ba40e3972a444b63a4fef06a4c5ceb5d75a8416e88c368298",
+    "assets/mujobots/robots/booster_t1/visuals/09_right_shoulder_roll_link.rvmesh": "0ee4d597c86e379ecd6b7f6eb282d65e7496ac5cc083987e1f16019677a4741e",
+    "assets/mujobots/robots/booster_t1/visuals/10_right_elbow_pitch_link.rvmesh": "aaf71a911b2d3250654f2979939146bb3b1a0e70a93dfa0cbd62040d08902b0d",
+    "assets/mujobots/robots/booster_t1/visuals/11_right_elbow_yaw_link.rvmesh": "3defac9ad7d67cc820cc2e2771debb2c7ef04cde64dc668b9a808129292b46df",
+    "assets/mujobots/robots/booster_t1/visuals/12_waist_yaw_link.rvmesh": "ef06cfc80f1fe7faf982b127b79d7784f5a6c04081b01e4c6bac3aaef577116d",
+    "assets/mujobots/robots/booster_t1/visuals/13_left_hip_pitch_link.rvmesh": "2df36d17a0a358bc86538edb2687083d644f85ce6d363d51c807673941acab95",
+    "assets/mujobots/robots/booster_t1/visuals/14_left_hip_roll_link.rvmesh": "ca82d6452d13565efd8921bbb71bb04374fc37d28972581200164a3796562b8f",
+    "assets/mujobots/robots/booster_t1/visuals/15_left_hip_yaw_link.rvmesh": "1db6c2d0d51b4b3238a0569c43461896f1ec0648746e6e6780d58b3fe06b47dc",
+    "assets/mujobots/robots/booster_t1/visuals/16_left_knee_pitch_link.rvmesh": "a10b78009799caded962327a737e1417ba026c6205ba419a44551870e39c2fcd",
+    "assets/mujobots/robots/booster_t1/visuals/17_left_ankle_pitch_link.rvmesh": "0424f4d3e42eb3797230aee7728c85ee102a15a577e521322fac7ffb3641b23d",
+    "assets/mujobots/robots/booster_t1/visuals/18_left_ankle_roll_link.rvmesh": "d63d8ccccaf70fb54c62c5c50e3b593ac1e31efd45065afb22515523aa739889",
+    "assets/mujobots/robots/booster_t1/visuals/19_right_hip_pitch_link.rvmesh": "88cadf090fa7c21ebcdf679605f313a7f61b9b27f947ab193220e118d546818d",
+    "assets/mujobots/robots/booster_t1/visuals/20_right_hip_roll_link.rvmesh": "c5a445161bcbcce5ff6a16abb9309f216ec5ba9a9337f7b333faa96b65289dd5",
+    "assets/mujobots/robots/booster_t1/visuals/21_right_hip_yaw_link.rvmesh": "7a49deb25bfcaf6cff428cc81501be878e591eb01f120aeba12623fde6821ec1",
+    "assets/mujobots/robots/booster_t1/visuals/22_right_knee_pitch_link.rvmesh": "57cee20aa1017328e79684085c3378b8e5512d359bf842b378960a8a11eecd1a",
+    "assets/mujobots/robots/booster_t1/visuals/23_right_ankle_pitch_link.rvmesh": "28c3906fa891e3b51d0c2c4786ec154f2ec6765834b402bc9b2a8e3489a9d6e5",
+    "assets/mujobots/robots/booster_t1/visuals/24_right_ankle_roll_link.rvmesh": "8889e293edfb9491104db15d740108e22ee48174eed6d807bb499227e783c5a2",
+    "assets/mujobots/robots/booster_t1/walk.onnx": "0804592d1b439b80301ca07ed3e38cf13cf507f835b6fde1e5c6595c835a733a"
+  }
+}

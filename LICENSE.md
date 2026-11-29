@@ -1,0 +1,1 @@
+MujoVerse modules are distributed under the licenses in their own directories. Each mod and content pack retains its applicable LICENSE, NOTICE and third-party terms. Do not apply the project's Apache-2.0 license to all model weights, recordings, meshes or upstream software. See the component-level files and pack provenance for details.

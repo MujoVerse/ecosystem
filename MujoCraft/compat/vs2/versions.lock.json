@@ -1,0 +1,112 @@
+{
+  "minecraft": "1.20.1",
+  "loader": "0.17.2",
+  "create_note": "Mod versions pinned together for the compatibility experiment; actual startup is validated separately.",
+  "mods": [
+    {
+      "name": "vs",
+      "project_id": "V5ujR2yw",
+      "version_id": "qJr3y5vI",
+      "version": "1.20.1-fabric-2.4.11",
+      "file": "valkyrienskies-120-2.4.11.jar",
+      "url": "https://cdn.modrinth.com/data/V5ujR2yw/versions/qJr3y5vI/valkyrienskies-120-2.4.11.jar",
+      "sha512": "2d6327dbdd721a5ec75e82ce2c5338c9cf926cee63761ac30f8797fbe51070b6d029f740b61bc7fbe534446011c64bb2b1e1299f46bcee9a4cb18deba7cf313c"
+    },
+    {
+      "name": "clockwork",
+      "project_id": "84USeAvk",
+      "version_id": "6V352Hop",
+      "version": "1.20.1-fabric-0.5.6",
+      "file": "clockwork-0.5.6.jar",
+      "url": "https://cdn.modrinth.com/data/84USeAvk/versions/6V352Hop/clockwork-0.5.6.jar",
+      "sha512": "c5f4bef5de5aebe105aac2c7b71ddb64ae73cb858cdbad1c764668367280591a43170f9a11ea2cada8baeec9fd6d0334f201e4600b34150630f5cfcab11ff4f5"
+    },
+    {
+      "name": "create",
+      "project_id": "Xbc0uyRg",
+      "version_id": "HAqwA6X1",
+      "version": "6.0.8.1+build.1744-mc1.20.1",
+      "file": "create-fabric-6.0.8.1+build.1744-mc1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/Xbc0uyRg/versions/HAqwA6X1/create-fabric-6.0.8.1%2Bbuild.1744-mc1.20.1.jar",
+      "sha512": "6edaddb93bc87bf8204376d3ceddd3e3dfec1d716556a5925802f2ade59ce5a660ded50088fa94188842ff83fc29445363dfa5d423e425b1574092833b6fa896"
+    },
+    {
+      "name": "eureka",
+      "project_id": "EO8aSHxh",
+      "version_id": "Vim9JR4p",
+      "version": "1.20.1-fabric-1.6.4",
+      "file": "eureka-1201-1.6.4.jar",
+      "url": "https://cdn.modrinth.com/data/EO8aSHxh/versions/Vim9JR4p/eureka-1201-1.6.4.jar",
+      "sha512": "b6e66f6f111242bf353810575742419d9ee24d025c7ebe136fff527416c84d0fae386238d75cc41439f893a578ad2fd14d897d70ffde2ece85facc5f02ace1f2"
+    },
+    {
+      "name": "fabric-api",
+      "project_id": "P7dR8mSH",
+      "version_id": "UapVHwiP",
+      "version": "0.92.6+1.20.1",
+      "file": "fabric-api-0.92.6+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/UapVHwiP/fabric-api-0.92.6%2B1.20.1.jar",
+      "sha512": "2bd2ed0cee22305b7ff49597c103a57c8fbe5f64be54a906796d48b589862626c951ff4cbf5cb1ed764a4d6479d69c3077594e693b7a291240eeea2bb3132b0c"
+    },
+    {
+      "name": "fabric-gametest",
+      "version": "1.2.15+1802ada577",
+      "file": "fabric-gametest-api-v1-1.2.15+1802ada577.jar",
+      "url": "https://maven.fabricmc.net/net/fabricmc/fabric-api/fabric-gametest-api-v1/1.2.15+1802ada577/fabric-gametest-api-v1-1.2.15+1802ada577.jar",
+      "sha512": "74138e4b380c206b7561ba9e33fef0ad572d3f8bd8eb1a3bea6c1fae1afc75fa420820c21c75ea6f61a2c822dda8f49e7102e9de6743c0f8d9b3d27b3a4a6912",
+      "sha1": "9969332df9fbca5cfc9e1974996a4696a2e83047",
+      "testing_only": true
+    }
+  ],
+  "client": {
+    "note": "Production client inputs. Mojang files are verified against the SHA-1 values in the pinned version JSON; Fabric libraries against these SHA-1 pins (Maven .sha1 / Fabric meta).",
+    "minecraft_version_json": {
+      "url": "https://piston-meta.mojang.com/v1/packages/72ae93b0934df5541860e3e6b72cf883c74da491/1.20.1.json",
+      "sha1": "72ae93b0934df5541860e3e6b72cf883c74da491"
+    },
+    "fabric_main_class": "net.fabricmc.loader.impl.launch.knot.KnotClient",
+    "fabric_profile_id": "fabric-loader-0.17.2-1.20.1",
+    "fabric_libraries": [
+      {
+        "name": "org.ow2.asm:asm:9.8",
+        "url": "https://maven.fabricmc.net/",
+        "sha1": "dc19ecb3f7889b7860697215cae99c0f9b6f6b4b"
+      },
+      {
+        "name": "org.ow2.asm:asm-analysis:9.8",
+        "url": "https://maven.fabricmc.net/",
+        "sha1": "b9747a320844b6cb1eacd90d8ecfd260a16c01d3"
+      },
+      {
+        "name": "org.ow2.asm:asm-commons:9.8",
+        "url": "https://maven.fabricmc.net/",
+        "sha1": "36e4d212970388e5bd2c5180292012502df461bb"
+      },
+      {
+        "name": "org.ow2.asm:asm-tree:9.8",
+        "url": "https://maven.fabricmc.net/",
+        "sha1": "018419ca5b77a2f81097c741e7872e6ab8d2f40d"
+      },
+      {
+        "name": "org.ow2.asm:asm-util:9.8",
+        "url": "https://maven.fabricmc.net/",
+        "sha1": "395f1c1f035258511f27bc9b2583d76e4b143f59"
+      },
+      {
+        "name": "net.fabricmc:sponge-mixin:0.16.3+mixin.0.8.7",
+        "url": "https://maven.fabricmc.net/",
+        "sha1": "3e535042688d1265447e52ad86950b7d9678a5fa"
+      },
+      {
+        "name": "net.fabricmc:intermediary:1.20.1",
+        "url": "https://maven.fabricmc.net/",
+        "sha1": "97d0bff94981e37bd7a4362deee53c9a84e3fb21"
+      },
+      {
+        "name": "net.fabricmc:fabric-loader:0.17.2",
+        "url": "https://maven.fabricmc.net/",
+        "sha1": "0647622ac4163aad5ed5f79ccb532e31225562aa"
+      }
+    ]
+  }
+}

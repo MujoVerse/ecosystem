@@ -1,0 +1,65 @@
+{
+ "format": "mujobots-exhibit",
+ "version": 1,
+ "id": "skydio_x2",
+ "name": "Skydio X2",
+ "nameZh": "Skydio X2 无人机",
+ "maker": "Skydio",
+ "year": 2020,
+ "category": "aerial",
+ "dof": 0,
+ "heightMetres": 0.219,
+ "blurb": "A foldable autonomous quadcopter designed for enterprise and public-sector use.",
+ "blurbZh": "一款面向企业与公共部门的可折叠自主四旋翼无人机。",
+ "licenseSpdx": "Apache-2.0",
+ "licenseFile": "LICENSE",
+ "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/skydio_x2",
+ "sourceCommit": "98a70c569c4c1b6da467a20012f766ee1f8dc521",
+ "sourceModel": "mujoco_menagerie/skydio_x2/x2.xml",
+ "sourceModelSha256": "b1cc5d68eb8ff154ab93a9958b58f69210865e1793eb96b30a32f46c68cc7e71",
+ "coordinateTransform": "MuJoCo (x,y,z) -> Minecraft (x,z,-y); link poses relative to root",
+ "bodies": [
+  "x2"
+ ],
+ "meshes": [
+  {
+   "body": "x2",
+   "resource": "meshes/00_x2.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "x2",
+   "resource": "meshes/01_x2.rvmesh",
+   "color": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  }
+ ],
+ "clips": {
+  "pose": {
+   "resource": "clips/pose.rmr",
+   "kind": "pose",
+   "frames": 1,
+   "fps": 1.0,
+   "loop": true,
+   "label": "pose"
+  }
+ },
+ "defaultClip": "pose",
+ "statistics": {
+  "vertices": 3417,
+  "triangles": 2874
+ }
+}

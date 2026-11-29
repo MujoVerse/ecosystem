@@ -1,0 +1,365 @@
+{
+ "format": "mujobots-exhibit",
+ "version": 1,
+ "id": "agility_cassie",
+ "name": "Agility Cassie",
+ "nameZh": "Agility Cassie 双足",
+ "maker": "Agility Robotics",
+ "year": 2017,
+ "category": "biped",
+ "dof": 20,
+ "heightMetres": 1.167,
+ "blurb": "A bipedal robot with compliant, bird-like legs, widely used in legged-locomotion research.",
+ "blurbZh": "一款腿部具有柔顺结构、形似鸟腿的双足机器人，常用于腿足运动研究。",
+ "licenseSpdx": "MIT",
+ "licenseFile": "LICENSE",
+ "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/agility_cassie",
+ "sourceCommit": "98a70c569c4c1b6da467a20012f766ee1f8dc521",
+ "sourceModel": "mujoco_menagerie/agility_cassie/cassie.xml",
+ "sourceModelSha256": "ee650a1f643b3aaee11f8ee31e4abf4765d2488f9e5d7bf4dc2c59b5aab0ddcd",
+ "coordinateTransform": "MuJoCo (x,y,z) -> Minecraft (x,z,-y); link poses relative to root",
+ "bodies": [
+  "cassie-pelvis",
+  "left-hip-roll",
+  "left-hip-yaw",
+  "left-hip-pitch",
+  "left-achilles-rod",
+  "left-knee",
+  "left-knee-spring",
+  "left-shin",
+  "left-tarsus",
+  "left-heel-spring",
+  "left-foot-crank",
+  "left-plantar-rod",
+  "left-foot",
+  "right-hip-roll",
+  "right-hip-yaw",
+  "right-hip-pitch",
+  "right-achilles-rod",
+  "right-knee",
+  "right-knee-spring",
+  "right-shin",
+  "right-tarsus",
+  "right-heel-spring",
+  "right-foot-crank",
+  "right-plantar-rod",
+  "right-foot"
+ ],
+ "meshes": [
+  {
+   "body": "cassie-pelvis",
+   "resource": "meshes/00_cassie_pelvis.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "left-hip-roll",
+   "resource": "meshes/01_left_hip_roll.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "left-hip-yaw",
+   "resource": "meshes/02_left_hip_yaw.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "left-hip-pitch",
+   "resource": "meshes/03_left_hip_pitch.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "left-achilles-rod",
+   "resource": "meshes/04_left_achilles_rod.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "left-knee",
+   "resource": "meshes/05_left_knee.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "left-knee-spring",
+   "resource": "meshes/06_left_knee_spring.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "left-shin",
+   "resource": "meshes/07_left_shin.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "left-tarsus",
+   "resource": "meshes/08_left_tarsus.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "left-heel-spring",
+   "resource": "meshes/09_left_heel_spring.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "left-foot-crank",
+   "resource": "meshes/10_left_foot_crank.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "left-plantar-rod",
+   "resource": "meshes/11_left_plantar_rod.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "left-foot",
+   "resource": "meshes/12_left_foot.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "right-hip-roll",
+   "resource": "meshes/13_right_hip_roll.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "right-hip-yaw",
+   "resource": "meshes/14_right_hip_yaw.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "right-hip-pitch",
+   "resource": "meshes/15_right_hip_pitch.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "right-achilles-rod",
+   "resource": "meshes/16_right_achilles_rod.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "right-knee",
+   "resource": "meshes/17_right_knee.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "right-knee-spring",
+   "resource": "meshes/18_right_knee_spring.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "right-shin",
+   "resource": "meshes/19_right_shin.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "right-tarsus",
+   "resource": "meshes/20_right_tarsus.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "right-heel-spring",
+   "resource": "meshes/21_right_heel_spring.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "right-foot-crank",
+   "resource": "meshes/22_right_foot_crank.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "right-plantar-rod",
+   "resource": "meshes/23_right_plantar_rod.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "right-foot",
+   "resource": "meshes/24_right_foot.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  }
+ ],
+ "clips": {
+  "pose": {
+   "resource": "clips/pose.rmr",
+   "kind": "pose",
+   "frames": 1,
+   "fps": 1.0,
+   "loop": true,
+   "label": "pose"
+  }
+ },
+ "defaultClip": "pose",
+ "statistics": {
+  "vertices": 54132,
+  "triangles": 35975
+ }
+}

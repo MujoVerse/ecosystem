@@ -1,0 +1,238 @@
+{
+  "default": {
+    "keyframe": "home",
+    "joint_pos": [
+      0.1,
+      0.9,
+      -1.8,
+      -0.1,
+      0.9,
+      -1.8,
+      0.1,
+      0.9,
+      -1.8,
+      -0.1,
+      0.9,
+      -1.8
+    ],
+    "root_pose": [
+      0.0,
+      0.0,
+      0.35,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "control_dt": 0.02,
+  "initial_inference": "last_substep",
+  "observation": {
+    "state_dtype": "float64",
+    "imu": {
+      "body": "trunk",
+      "position": [
+        -0.01592,
+        -0.06659,
+        -0.00617
+      ],
+      "quaternion": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    "terms": [
+      {
+        "term": "base_lin_vel"
+      },
+      {
+        "term": "base_ang_vel"
+      },
+      {
+        "term": "projected_gravity"
+      },
+      {
+        "term": "joint_pos_rel"
+      },
+      {
+        "term": "joint_vel"
+      },
+      {
+        "term": "last_action"
+      },
+      {
+        "term": "command"
+      }
+    ]
+  },
+  "action": {
+    "joints": [
+      "FR_hip_joint",
+      "FR_thigh_joint",
+      "FR_calf_joint",
+      "FL_hip_joint",
+      "FL_thigh_joint",
+      "FL_calf_joint",
+      "RR_hip_joint",
+      "RR_thigh_joint",
+      "RR_calf_joint",
+      "RL_hip_joint",
+      "RL_thigh_joint",
+      "RL_calf_joint"
+    ],
+    "scale": 0.5,
+    "offset": [
+      0.1,
+      0.9,
+      -1.8,
+      -0.1,
+      0.9,
+      -1.8,
+      0.1,
+      0.9,
+      -1.8,
+      -0.1,
+      0.9,
+      -1.8
+    ],
+    "dtype": "float64"
+  },
+  "actuation": {
+    "type": "position",
+    "actuators": [
+      "FR_hip",
+      "FR_thigh",
+      "FR_calf",
+      "FL_hip",
+      "FL_thigh",
+      "FL_calf",
+      "RR_hip",
+      "RR_thigh",
+      "RR_calf",
+      "RL_hip",
+      "RL_thigh",
+      "RL_calf"
+    ]
+  },
+  "commands": [
+    {
+      "name": "vx",
+      "limits": [
+        -1.5,
+        1.5
+      ]
+    },
+    {
+      "name": "vy",
+      "limits": [
+        -0.8,
+        0.8
+      ]
+    },
+    {
+      "name": "yaw",
+      "limits": [
+        -1.2,
+        1.2
+      ]
+    }
+  ],
+  "models": [
+    {
+      "file": "policy.onnx",
+      "input": "obs",
+      "output": "continuous_actions",
+      "input_shape": [
+        1,
+        48
+      ],
+      "output_shape": [
+        1,
+        12
+      ],
+      "input_dtype": "float32",
+      "output_dtype": "float32"
+    }
+  ],
+  "reference": {
+    "implementation": "playground-go1-joystick-v1",
+    "physics_dt": 0.004,
+    "command_source": {
+      "revision": "66640404324ddfefd0223359a7b15974c22d6d63",
+      "file": "rss2025/mujoco_playground/_src/locomotion/go1/joystick.py",
+      "field": "default_config.command_config.a"
+    },
+    "speed_basis": {
+      "kind": "training",
+      "source": "https://github.com/google-deepmind/mujoco_playground",
+      "revision": "66640404324ddfefd0223359a7b15974c22d6d63",
+      "file": "rss2025/mujoco_playground/_src/locomotion/go1/joystick.py",
+      "field": "default_config.command_config.a",
+      "units": [
+        "m/s",
+        "m/s",
+        "rad/s"
+      ]
+    }
+  },
+  "feet": [
+    "FR_calf",
+    "FL_calf",
+    "RR_calf",
+    "RL_calf"
+  ],
+  "view": {
+    "body": "trunk",
+    "offset": [
+      0.3,
+      0.08,
+      0
+    ]
+  },
+  "format": "mujobots-policy",
+  "version": 1,
+  "kind": "policy",
+  "id": "unitree_go1",
+  "mjcf": "model.xml",
+  "joints": [
+    "FR_hip_joint",
+    "FR_thigh_joint",
+    "FR_calf_joint",
+    "FL_hip_joint",
+    "FL_thigh_joint",
+    "FL_calf_joint",
+    "RR_hip_joint",
+    "RR_thigh_joint",
+    "RR_calf_joint",
+    "RL_hip_joint",
+    "RL_thigh_joint",
+    "RL_calf_joint"
+  ],
+  "bodies": [
+    "trunk",
+    "FR_hip",
+    "FR_thigh",
+    "FR_calf",
+    "FL_hip",
+    "FL_thigh",
+    "FL_calf",
+    "RR_hip",
+    "RR_thigh",
+    "RR_calf",
+    "RL_hip",
+    "RL_thigh",
+    "RL_calf"
+  ],
+  "root_body": "trunk",
+  "model_files": [
+    "model.xml",
+    "meshes/trunk.stl",
+    "meshes/hip.stl",
+    "meshes/thigh_mirror.stl",
+    "meshes/calf.stl",
+    "meshes/thigh.stl"
+  ],
+  "mass": 12.743448
+}

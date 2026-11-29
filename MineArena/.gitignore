@@ -1,0 +1,9 @@
+.gradle/
+build/
+run*/
+.runtime/
+.tools/
+*.log
+logs/
+__pycache__/
+.DS_Store

@@ -1,0 +1,10 @@
+#!/bin/sh
+set -eu
+VS_MODULE_ROOT=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+MUJOCRAFT_KERNEL_ROOT=$(CDPATH= cd -- "$VS_MODULE_ROOT/../.." && pwd)
+if [ -d "$MUJOCRAFT_KERNEL_ROOT/.tools/jdk/Contents/Home" ]; then
+    JAVA_HOME="$MUJOCRAFT_KERNEL_ROOT/.tools/jdk/Contents/Home"
+    export JAVA_HOME
+fi
+exec "$JAVA_HOME/bin/java" -classpath "$MUJOCRAFT_KERNEL_ROOT/gradle/wrapper/gradle-wrapper.jar" org.gradle.wrapper.GradleWrapperMain -p "$VS_MODULE_ROOT" "$@"
+

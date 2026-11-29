@@ -1,0 +1,41 @@
+{
+  "format": "mujobots-exhibit",
+  "version": 1,
+  "id": "author_demo_bot",
+  "bodies": [
+    "root"
+  ],
+  "name": "Demo",
+  "nameZh": "Demo",
+  "maker": "Fixture",
+  "year": null,
+  "category": "other",
+  "dof": 0,
+  "heightMetres": 1,
+  "licenseSpdx": "Apache-2.0",
+  "source": "https://example.org",
+  "blurb": "",
+  "blurbZh": "",
+  "meshes": [
+    {
+      "body": "root",
+      "resource": "mesh.rvmesh",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0
+    }
+  ],
+  "clips": {
+    "pose": {
+      "resource": "pose.rmr",
+      "label": "Pose",
+      "loop": true
+    }
+  },
+  "defaultClip": "pose"
+}

@@ -1,0 +1,4 @@
+Google DeepMind Playground policy/config/plant modifications: Apache-2.0.
+model.xml derives from Menagerie Unitree Go1, BSD-3-Clause, Unitree Robotics; see MODEL-NOTICE and the in-file modification notice.
+Every imported STL (trunk, hip, thigh_mirror, calf, thigh) is from Menagerie unitree_go1, BSD-3-Clause, Unitree Robotics.
+Full source revisions, per-file input hashes and transformations are in provenance.json.

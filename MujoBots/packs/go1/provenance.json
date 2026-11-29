@@ -1,0 +1,157 @@
+{
+  "format": 1,
+  "sources": [
+    {
+      "url": "https://github.com/google-deepmind/mujoco_playground",
+      "revision": "66640404324ddfefd0223359a7b15974c22d6d63",
+      "transformations": [
+        "Read reference/config as text; copy ONNX unchanged; use feet-only plant and rough-scene home keyframe. Replace mesh paths with local files and standalone hfield with a plane; omit terrain-only sensors. MC uses 2 ms shared scene options instead of reference 4 ms Euler."
+      ]
+    },
+    {
+      "url": "https://github.com/google-deepmind/mujoco_menagerie",
+      "revision": "98a70c569c4c1b6da467a20012f766ee1f8dc521",
+      "transformations": [
+        "Copy all five referenced Unitree Go1 STL meshes unchanged, under the per-file BSD-3-Clause notice. Export derived RVM1 visuals. No Playground mesh copy is used."
+      ]
+    },
+    {
+      "url": "local://MujoVerse/motion-speed-limits",
+      "revision": "20261117-v1",
+      "transformations": [
+        "WALK commands and metadata use documented training ranges or native measured limits. Policy weights, observations, joint actions and control timing are unchanged."
+      ]
+    }
+  ],
+  "imports": [
+    {
+      "source": "google-deepmind/mujoco_playground",
+      "revision": "66640404324ddfefd0223359a7b15974c22d6d63",
+      "path": "rss2025/mujoco_playground/experimental/sim2sim/play_go1_joystick.py",
+      "sha256": "f422e041e9382d96a6b4d60f7a9065f2bc849599dadbd57939fd03677292abb9"
+    },
+    {
+      "source": "google-deepmind/mujoco_playground",
+      "revision": "66640404324ddfefd0223359a7b15974c22d6d63",
+      "path": "rss2025/mujoco_playground/_src/locomotion/go1/joystick.py",
+      "sha256": "519680905e024304c1df4c209aebc80fcdb22a74487d9e775f0077cd8c6fe3ec"
+    },
+    {
+      "source": "google-deepmind/mujoco_playground",
+      "revision": "66640404324ddfefd0223359a7b15974c22d6d63",
+      "path": "rss2025/mujoco_playground/_src/locomotion/go1/base.py",
+      "sha256": "4f9fafd8ddffebc27ec1c28dbf7ead042573d547e122f41e5f1693d4229d893f"
+    },
+    {
+      "source": "google-deepmind/mujoco_playground",
+      "revision": "66640404324ddfefd0223359a7b15974c22d6d63",
+      "path": "rss2025/mujoco_playground/_src/locomotion/go1/go1_constants.py",
+      "sha256": "03a1b094311ee8cc85d61b3f2b2001c65072267d4439eb159f0977c3457c7109"
+    },
+    {
+      "source": "google-deepmind/mujoco_playground",
+      "revision": "66640404324ddfefd0223359a7b15974c22d6d63",
+      "path": "rss2025/mujoco_playground/_src/locomotion/go1/xmls/go1_mjx_feetonly.xml",
+      "sha256": "c33da7ff33b33d305163b6b05fadde9430b8777ccf1db88fda2e58d9cfabf82a"
+    },
+    {
+      "source": "google-deepmind/mujoco_playground",
+      "revision": "66640404324ddfefd0223359a7b15974c22d6d63",
+      "path": "rss2025/mujoco_playground/_src/locomotion/go1/xmls/scene_mjx_feetonly_rough_terrain.xml",
+      "sha256": "0c616d95059e203aa57fc261ff874e238875f9d807f546167364dc2561a68413"
+    },
+    {
+      "source": "google-deepmind/mujoco_playground",
+      "revision": "66640404324ddfefd0223359a7b15974c22d6d63",
+      "path": "rss2025/mujoco_playground/experimental/sim2sim/onnx/go1_policy.onnx",
+      "sha256": "386cde6a1eac679e2f2a313ade2b395d9f26905b151ee3b019c2c4163d49b6f2"
+    },
+    {
+      "source": "google-deepmind/mujoco_playground",
+      "revision": "66640404324ddfefd0223359a7b15974c22d6d63",
+      "path": "rss2025/mujoco_playground/experimental/sim2sim/gamepad_reader.py",
+      "sha256": "68f7fd1393fc333c11e550ddfef2d5d9cc2c451441cef7b9beaf477e876700a4"
+    },
+    {
+      "source": "google-deepmind/mujoco_playground",
+      "revision": "66640404324ddfefd0223359a7b15974c22d6d63",
+      "path": "README.md",
+      "sha256": "76563cee69d1b6c8ec402c4a5229328e2a5777a6ffce34eddd343cd5b07e5daf"
+    },
+    {
+      "source": "google-deepmind/mujoco_playground",
+      "revision": "66640404324ddfefd0223359a7b15974c22d6d63",
+      "path": "LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "source": "google-deepmind/mujoco_menagerie",
+      "revision": "98a70c569c4c1b6da467a20012f766ee1f8dc521",
+      "path": "unitree_go1/assets/trunk.stl",
+      "sha256": "051a57995dc6f892fc9bc53cd94e9a894f3dc209fd646e94d55d764150013970"
+    },
+    {
+      "source": "google-deepmind/mujoco_menagerie",
+      "revision": "98a70c569c4c1b6da467a20012f766ee1f8dc521",
+      "path": "unitree_go1/assets/hip.stl",
+      "sha256": "b6599b9dd2751ebd87449203223f5683a6c235268b76fcc443e00e0d974a06c0"
+    },
+    {
+      "source": "google-deepmind/mujoco_menagerie",
+      "revision": "98a70c569c4c1b6da467a20012f766ee1f8dc521",
+      "path": "unitree_go1/assets/thigh_mirror.stl",
+      "sha256": "1a90b89de47a57cb12a2d703f6b008a6ace8a1890a381c27723296fd0d00b9d8"
+    },
+    {
+      "source": "google-deepmind/mujoco_menagerie",
+      "revision": "98a70c569c4c1b6da467a20012f766ee1f8dc521",
+      "path": "unitree_go1/assets/calf.stl",
+      "sha256": "ad3685e132454fd64e4ca3e5089f0d812fb53958e95c14913a22e3193e9e9ed8"
+    },
+    {
+      "source": "google-deepmind/mujoco_menagerie",
+      "revision": "98a70c569c4c1b6da467a20012f766ee1f8dc521",
+      "path": "unitree_go1/assets/thigh.stl",
+      "sha256": "bbf7c0a441323088c59276dbec8a32e708a1c61f42d30a6f6775176366ea23f8"
+    },
+    {
+      "source": "google-deepmind/mujoco_menagerie",
+      "revision": "98a70c569c4c1b6da467a20012f766ee1f8dc521",
+      "path": "unitree_go1/LICENSE",
+      "sha256": "2b794acf1e250f5545ae5a47d81e5685ea5488ce077d1087ed8be5f81e9ba5c0"
+    }
+  ],
+  "files": {
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "NOTICE": "59f417d3c2088f4a7da197d233b1c0206ca37108b8efc6452fd69d4ee4ddfdf0",
+    "assets/mujobots/packs/LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "assets/mujobots/packs/go1.json": "a7dcc8fcd1c81036fdb7e5cd21bea1757a46ef20b5e762c777d6462853bae5a1",
+    "assets/mujobots/robots/unitree_go1/LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "assets/mujobots/robots/unitree_go1/MODEL-LICENSE": "2b794acf1e250f5545ae5a47d81e5685ea5488ce077d1087ed8be5f81e9ba5c0",
+    "assets/mujobots/robots/unitree_go1/MODEL-NOTICE": "1a1801d02cf71640772cee2fa0eb43b9dfa5f3254d13858906f2d18b8959b63b",
+    "assets/mujobots/robots/unitree_go1/PLAYGROUND-LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "assets/mujobots/robots/unitree_go1/meshes/calf.stl": "ad3685e132454fd64e4ca3e5089f0d812fb53958e95c14913a22e3193e9e9ed8",
+    "assets/mujobots/robots/unitree_go1/meshes/hip.stl": "b6599b9dd2751ebd87449203223f5683a6c235268b76fcc443e00e0d974a06c0",
+    "assets/mujobots/robots/unitree_go1/meshes/thigh.stl": "bbf7c0a441323088c59276dbec8a32e708a1c61f42d30a6f6775176366ea23f8",
+    "assets/mujobots/robots/unitree_go1/meshes/thigh_mirror.stl": "1a90b89de47a57cb12a2d703f6b008a6ace8a1890a381c27723296fd0d00b9d8",
+    "assets/mujobots/robots/unitree_go1/meshes/trunk.stl": "051a57995dc6f892fc9bc53cd94e9a894f3dc209fd646e94d55d764150013970",
+    "assets/mujobots/robots/unitree_go1/model.xml": "dba3c3dc711739d8477c826abcff925680302183cb673924023c57dd3c23811f",
+    "assets/mujobots/robots/unitree_go1/policy.json": "c95bd676e5b263ed520a3941e12e9156a803817cfa3af79c26ddf09799fe34a6",
+    "assets/mujobots/robots/unitree_go1/policy.onnx": "386cde6a1eac679e2f2a313ade2b395d9f26905b151ee3b019c2c4163d49b6f2",
+    "assets/mujobots/robots/unitree_go1/robot.json": "67c5f0703d7ab97dea9e9d515f8d8ef4203acf1fdb202adc667c6c7271799498",
+    "assets/mujobots/robots/unitree_go1/visuals.json": "15044d64e1e66a08546b9e574a131095ab706af7a8355117eb93a31bc61448ae",
+    "assets/mujobots/robots/unitree_go1/visuals/00_trunk.rvmesh": "92c998f10247996f8e3a0b152e30c517e43b9b492b102e95590528a09dd09e53",
+    "assets/mujobots/robots/unitree_go1/visuals/01_FR_hip.rvmesh": "3e847b6d95eb2d295cf8934479b41f8b05f94c2b5b738524e746e3b9ccbcb7e8",
+    "assets/mujobots/robots/unitree_go1/visuals/02_FR_thigh.rvmesh": "190fc927573cad875dc704ecf19927a31f617267364e0ea64460f0a108636095",
+    "assets/mujobots/robots/unitree_go1/visuals/03_FR_calf.rvmesh": "31e94fa40a71d65a77afe67bdcb8f18eacda3c8cbfbfdf0cc6ce89be0b4e19ea",
+    "assets/mujobots/robots/unitree_go1/visuals/04_FL_hip.rvmesh": "3e847b6d95eb2d295cf8934479b41f8b05f94c2b5b738524e746e3b9ccbcb7e8",
+    "assets/mujobots/robots/unitree_go1/visuals/05_FL_thigh.rvmesh": "c799cb5b0740be8c7e22654b7e45d72ed4d45a8e3f8af06cfdc7c02e638d630c",
+    "assets/mujobots/robots/unitree_go1/visuals/06_FL_calf.rvmesh": "31e94fa40a71d65a77afe67bdcb8f18eacda3c8cbfbfdf0cc6ce89be0b4e19ea",
+    "assets/mujobots/robots/unitree_go1/visuals/07_RR_hip.rvmesh": "3ca6dda74b03a1ebd87410916b7978fa3b4f07212f13a6ee4c56471e69999080",
+    "assets/mujobots/robots/unitree_go1/visuals/08_RR_thigh.rvmesh": "190fc927573cad875dc704ecf19927a31f617267364e0ea64460f0a108636095",
+    "assets/mujobots/robots/unitree_go1/visuals/09_RR_calf.rvmesh": "31e94fa40a71d65a77afe67bdcb8f18eacda3c8cbfbfdf0cc6ce89be0b4e19ea",
+    "assets/mujobots/robots/unitree_go1/visuals/10_RL_hip.rvmesh": "945c3880ac5877cc04d2cc288d8df8029b47236f50a2938702cb0e0da3493120",
+    "assets/mujobots/robots/unitree_go1/visuals/11_RL_thigh.rvmesh": "c799cb5b0740be8c7e22654b7e45d72ed4d45a8e3f8af06cfdc7c02e638d630c",
+    "assets/mujobots/robots/unitree_go1/visuals/12_RL_calf.rvmesh": "31e94fa40a71d65a77afe67bdcb8f18eacda3c8cbfbfdf0cc6ce89be0b4e19ea"
+  }
+}

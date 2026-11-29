@@ -1,0 +1,2 @@
+G1 mesh sources: unitreerobotics/unitree_mujoco @ 1eb6642e3f3fdfb7fb13a9794fd6a2dd93ea0e7d, unitree_robots/g1/meshes. Derived meshes were simplified and re-encoded by MujoVerse. Models and names do not imply endorsement.
+SONIC model_encoder.onnx and model_decoder.onnx: Licensed by NVIDIA Corporation under the NVIDIA Open Model License. Full license: assets/mujobots/robots/g1/SONIC-WEIGHTS-LICENSE. GEAR-SONIC revision 6733128a3d8a523b1418b06bca3cdf61c8b0987f. Motion references: ARDY outputs and MujoVerse transformations; see motions-provenance.json.

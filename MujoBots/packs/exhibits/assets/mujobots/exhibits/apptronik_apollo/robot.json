@@ -1,0 +1,468 @@
+{
+ "format": "mujobots-exhibit",
+ "version": 1,
+ "id": "apptronik_apollo",
+ "name": "Apptronik Apollo",
+ "nameZh": "Apptronik Apollo 人形机器人",
+ "maker": "Apptronik",
+ "year": 2023,
+ "category": "humanoid",
+ "dof": 32,
+ "heightMetres": 1.735,
+ "blurb": "A full-size general-purpose humanoid robot designed for work in warehouses and factories.",
+ "blurbZh": "一款面向仓储和工厂作业的全尺寸通用人形机器人。",
+ "licenseSpdx": "Apache-2.0",
+ "licenseFile": "LICENSE",
+ "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/apptronik_apollo",
+ "sourceCommit": "98a70c569c4c1b6da467a20012f766ee1f8dc521",
+ "sourceModel": "mujoco_menagerie/apptronik_apollo/apptronik_apollo.xml",
+ "sourceModelSha256": "135c101cc64cdd03b9d6738def30250a06b615411b8f0cca7159a99375f4b952",
+ "coordinateTransform": "MuJoCo (x,y,z) -> Minecraft (x,z,-y); link poses relative to root",
+ "bodies": [
+  "base_link",
+  "torso_roll_link",
+  "torso_pitch_link",
+  "torso_link",
+  "neck_yaw_link",
+  "neck_pitch_link",
+  "l_shoulder_aa_link",
+  "l_shoulder_ie_link",
+  "l_shoulder_fe_link",
+  "l_elbow_fe_link",
+  "l_wrist_roll_link",
+  "l_wrist_yaw_link",
+  "l_wrist_pitch_link",
+  "r_shoulder_aa_link",
+  "r_shoulder_ie_link",
+  "r_shoulder_fe_link",
+  "r_elbow_fe_link",
+  "r_wrist_roll_link",
+  "r_wrist_yaw_link",
+  "r_wrist_pitch_link",
+  "l_hip_ie_link",
+  "l_hip_aa_link",
+  "l_hip_fe_link",
+  "l_knee_fe_link",
+  "l_ankle_ie_link",
+  "l_foot_link",
+  "r_hip_ie_link",
+  "r_hip_aa_link",
+  "r_hip_fe_link",
+  "r_knee_fe_link",
+  "r_ankle_ie_link",
+  "r_foot_link"
+ ],
+ "meshes": [
+  {
+   "body": "base_link",
+   "resource": "meshes/00_base_link.rvmesh",
+   "color": [
+    0.961,
+    0.961,
+    0.953,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "torso_roll_link",
+   "resource": "meshes/01_torso_roll_link.rvmesh",
+   "color": [
+    0.098,
+    0.098,
+    0.098,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "torso_pitch_link",
+   "resource": "meshes/02_torso_pitch_link.rvmesh",
+   "color": [
+    0.098,
+    0.098,
+    0.098,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "torso_link",
+   "resource": "meshes/03_torso_link.rvmesh",
+   "color": [
+    0.961,
+    0.961,
+    0.953,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "torso_link",
+   "resource": "meshes/04_torso_link.rvmesh",
+   "color": [
+    0.098,
+    0.098,
+    0.098,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "neck_yaw_link",
+   "resource": "meshes/05_neck_yaw_link.rvmesh",
+   "color": [
+    0.098,
+    0.098,
+    0.098,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "neck_pitch_link",
+   "resource": "meshes/06_neck_pitch_link.rvmesh",
+   "color": [
+    0.961,
+    0.961,
+    0.953,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "l_shoulder_aa_link",
+   "resource": "meshes/07_l_shoulder_aa_link.rvmesh",
+   "color": [
+    0.098,
+    0.098,
+    0.098,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "l_shoulder_ie_link",
+   "resource": "meshes/08_l_shoulder_ie_link.rvmesh",
+   "color": [
+    0.098,
+    0.098,
+    0.098,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "l_shoulder_fe_link",
+   "resource": "meshes/09_l_shoulder_fe_link.rvmesh",
+   "color": [
+    0.961,
+    0.961,
+    0.953,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "l_elbow_fe_link",
+   "resource": "meshes/10_l_elbow_fe_link.rvmesh",
+   "color": [
+    0.098,
+    0.098,
+    0.098,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "l_wrist_roll_link",
+   "resource": "meshes/11_l_wrist_roll_link.rvmesh",
+   "color": [
+    0.961,
+    0.961,
+    0.953,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "l_wrist_yaw_link",
+   "resource": "meshes/12_l_wrist_yaw_link.rvmesh",
+   "color": [
+    0.098,
+    0.098,
+    0.098,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "l_wrist_pitch_link",
+   "resource": "meshes/13_l_wrist_pitch_link.rvmesh",
+   "color": [
+    0.098,
+    0.098,
+    0.098,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "r_shoulder_aa_link",
+   "resource": "meshes/14_r_shoulder_aa_link.rvmesh",
+   "color": [
+    0.098,
+    0.098,
+    0.098,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "r_shoulder_ie_link",
+   "resource": "meshes/15_r_shoulder_ie_link.rvmesh",
+   "color": [
+    0.098,
+    0.098,
+    0.098,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "r_shoulder_fe_link",
+   "resource": "meshes/16_r_shoulder_fe_link.rvmesh",
+   "color": [
+    0.961,
+    0.961,
+    0.953,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "r_elbow_fe_link",
+   "resource": "meshes/17_r_elbow_fe_link.rvmesh",
+   "color": [
+    0.098,
+    0.098,
+    0.098,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "r_wrist_roll_link",
+   "resource": "meshes/18_r_wrist_roll_link.rvmesh",
+   "color": [
+    0.961,
+    0.961,
+    0.953,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "r_wrist_yaw_link",
+   "resource": "meshes/19_r_wrist_yaw_link.rvmesh",
+   "color": [
+    0.098,
+    0.098,
+    0.098,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "r_wrist_pitch_link",
+   "resource": "meshes/20_r_wrist_pitch_link.rvmesh",
+   "color": [
+    0.098,
+    0.098,
+    0.098,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "l_hip_ie_link",
+   "resource": "meshes/21_l_hip_ie_link.rvmesh",
+   "color": [
+    0.098,
+    0.098,
+    0.098,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "l_hip_aa_link",
+   "resource": "meshes/22_l_hip_aa_link.rvmesh",
+   "color": [
+    0.098,
+    0.098,
+    0.098,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "l_hip_fe_link",
+   "resource": "meshes/23_l_hip_fe_link.rvmesh",
+   "color": [
+    0.961,
+    0.961,
+    0.953,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "l_knee_fe_link",
+   "resource": "meshes/24_l_knee_fe_link.rvmesh",
+   "color": [
+    0.961,
+    0.961,
+    0.953,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "l_ankle_ie_link",
+   "resource": "meshes/25_l_ankle_ie_link.rvmesh",
+   "color": [
+    0.098,
+    0.098,
+    0.098,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "l_foot_link",
+   "resource": "meshes/26_l_foot_link.rvmesh",
+   "color": [
+    0.098,
+    0.098,
+    0.098,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "r_hip_ie_link",
+   "resource": "meshes/27_r_hip_ie_link.rvmesh",
+   "color": [
+    0.098,
+    0.098,
+    0.098,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "r_hip_aa_link",
+   "resource": "meshes/28_r_hip_aa_link.rvmesh",
+   "color": [
+    0.098,
+    0.098,
+    0.098,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "r_hip_fe_link",
+   "resource": "meshes/29_r_hip_fe_link.rvmesh",
+   "color": [
+    0.961,
+    0.961,
+    0.953,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "r_knee_fe_link",
+   "resource": "meshes/30_r_knee_fe_link.rvmesh",
+   "color": [
+    0.961,
+    0.961,
+    0.953,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "r_ankle_ie_link",
+   "resource": "meshes/31_r_ankle_ie_link.rvmesh",
+   "color": [
+    0.098,
+    0.098,
+    0.098,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "r_foot_link",
+   "resource": "meshes/32_r_foot_link.rvmesh",
+   "color": [
+    0.098,
+    0.098,
+    0.098,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  }
+ ],
+ "clips": {
+  "pose": {
+   "resource": "clips/pose.rmr",
+   "kind": "pose",
+   "frames": 1,
+   "fps": 1.0,
+   "loop": true,
+   "label": "pose"
+  }
+ },
+ "defaultClip": "pose",
+ "statistics": {
+  "vertices": 84801,
+  "triangles": 41338
+ }
+}

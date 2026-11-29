@@ -1,0 +1,305 @@
+{
+ "format": "mujobots-exhibit",
+ "version": 1,
+ "id": "google_barkour_vb",
+ "name": "Google Barkour vB",
+ "nameZh": "Google Barkour vB 四足",
+ "maker": "Google DeepMind",
+ "year": 2023,
+ "category": "quadruped",
+ "dof": 12,
+ "heightMetres": 0.425,
+ "blurb": "A quadruped built by Google for the Barkour agility benchmark for legged robots.",
+ "blurbZh": "Google 为腿足机器人敏捷性基准 Barkour 打造的四足机器人。",
+ "licenseSpdx": "Apache-2.0",
+ "licenseFile": "LICENSE",
+ "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/google_barkour_vb",
+ "sourceCommit": "98a70c569c4c1b6da467a20012f766ee1f8dc521",
+ "sourceModel": "mujoco_menagerie/google_barkour_vb/barkour_vb.xml",
+ "sourceModelSha256": "19fb3912f95bb15e6b913082038ca76da90e59e759d3b007dfc17b40dfa5a8f2",
+ "coordinateTransform": "MuJoCo (x,y,z) -> Minecraft (x,z,-y); link poses relative to root",
+ "bodies": [
+  "torso",
+  "leg_front_left",
+  "upper_leg_front_left",
+  "lower_leg_front_left",
+  "leg_hind_left",
+  "upper_leg_hind_left",
+  "lower_leg_2",
+  "leg_front_right",
+  "upper_leg_front_right",
+  "lower_leg_3",
+  "leg_hind_right",
+  "upper_leg_hind_right",
+  "lower_leg_4"
+ ],
+ "meshes": [
+  {
+   "body": "torso",
+   "resource": "meshes/00_torso.rvmesh",
+   "color": [
+    0.8,
+    0.749,
+    0.914,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "leg_front_left",
+   "resource": "meshes/01_leg_front_left.rvmesh",
+   "color": [
+    0.98,
+    0.714,
+    0.004,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "upper_leg_front_left",
+   "resource": "meshes/02_upper_leg_front_left.rvmesh",
+   "color": [
+    0.616,
+    0.812,
+    0.929,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "upper_leg_front_left",
+   "resource": "meshes/03_upper_leg_front_left.rvmesh",
+   "color": [
+    0.973,
+    0.529,
+    0.004,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "lower_leg_front_left",
+   "resource": "meshes/04_lower_leg_front_left.rvmesh",
+   "color": [
+    0.231,
+    0.38,
+    0.706,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "lower_leg_front_left",
+   "resource": "meshes/05_lower_leg_front_left.rvmesh",
+   "color": [
+    0.616,
+    0.812,
+    0.929,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "leg_hind_left",
+   "resource": "meshes/06_leg_hind_left.rvmesh",
+   "color": [
+    0.98,
+    0.714,
+    0.004,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "upper_leg_hind_left",
+   "resource": "meshes/07_upper_leg_hind_left.rvmesh",
+   "color": [
+    0.616,
+    0.812,
+    0.929,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "upper_leg_hind_left",
+   "resource": "meshes/08_upper_leg_hind_left.rvmesh",
+   "color": [
+    0.973,
+    0.529,
+    0.004,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "lower_leg_2",
+   "resource": "meshes/09_lower_leg_2.rvmesh",
+   "color": [
+    0.616,
+    0.812,
+    0.929,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "lower_leg_2",
+   "resource": "meshes/10_lower_leg_2.rvmesh",
+   "color": [
+    0.231,
+    0.38,
+    0.706,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "leg_front_right",
+   "resource": "meshes/11_leg_front_right.rvmesh",
+   "color": [
+    0.98,
+    0.714,
+    0.004,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "upper_leg_front_right",
+   "resource": "meshes/12_upper_leg_front_right.rvmesh",
+   "color": [
+    0.616,
+    0.812,
+    0.929,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "upper_leg_front_right",
+   "resource": "meshes/13_upper_leg_front_right.rvmesh",
+   "color": [
+    0.514,
+    0.737,
+    0.408,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "lower_leg_3",
+   "resource": "meshes/14_lower_leg_3.rvmesh",
+   "color": [
+    0.231,
+    0.38,
+    0.706,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "lower_leg_3",
+   "resource": "meshes/15_lower_leg_3.rvmesh",
+   "color": [
+    0.616,
+    0.812,
+    0.929,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "leg_hind_right",
+   "resource": "meshes/16_leg_hind_right.rvmesh",
+   "color": [
+    0.98,
+    0.714,
+    0.004,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "upper_leg_hind_right",
+   "resource": "meshes/17_upper_leg_hind_right.rvmesh",
+   "color": [
+    0.616,
+    0.812,
+    0.929,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "upper_leg_hind_right",
+   "resource": "meshes/18_upper_leg_hind_right.rvmesh",
+   "color": [
+    0.514,
+    0.737,
+    0.408,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "lower_leg_4",
+   "resource": "meshes/19_lower_leg_4.rvmesh",
+   "color": [
+    0.616,
+    0.812,
+    0.929,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "lower_leg_4",
+   "resource": "meshes/20_lower_leg_4.rvmesh",
+   "color": [
+    0.231,
+    0.38,
+    0.706,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  }
+ ],
+ "clips": {
+  "pose": {
+   "resource": "clips/pose.rmr",
+   "kind": "pose",
+   "frames": 1,
+   "fps": 1.0,
+   "loop": true,
+   "label": "pose"
+  }
+ },
+ "defaultClip": "pose",
+ "statistics": {
+  "vertices": 37732,
+  "triangles": 29970
+ }
+}

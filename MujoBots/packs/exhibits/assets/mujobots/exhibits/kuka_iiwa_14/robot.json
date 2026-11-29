@@ -1,0 +1,236 @@
+{
+ "format": "mujobots-exhibit",
+ "version": 1,
+ "id": "kuka_iiwa_14",
+ "name": "KUKA LBR iiwa 14",
+ "nameZh": "库卡 LBR iiwa 14",
+ "maker": "KUKA",
+ "year": 2013,
+ "category": "arm",
+ "dof": 7,
+ "heightMetres": 0.726,
+ "blurb": "A 7-DoF lightweight arm with torque sensors in every joint, rated for a 14 kg payload.",
+ "blurbZh": "一款每个关节都带力矩传感器的 7 自由度轻型机械臂，额定负载 14 千克。",
+ "licenseSpdx": "BSD-3-Clause",
+ "licenseFile": "LICENSE",
+ "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/kuka_iiwa_14",
+ "sourceCommit": "98a70c569c4c1b6da467a20012f766ee1f8dc521",
+ "sourceModel": "mujoco_menagerie/kuka_iiwa_14/iiwa14.xml",
+ "sourceModelSha256": "14f76300c04ebb55765f47819a68b1243c0122903727b3de6de2317c2f62b517",
+ "coordinateTransform": "MuJoCo (x,y,z) -> Minecraft (x,z,-y); link poses relative to root",
+ "bodies": [
+  "base",
+  "link1",
+  "link2",
+  "link3",
+  "link4",
+  "link5",
+  "link6",
+  "link7"
+ ],
+ "meshes": [
+  {
+   "body": "base",
+   "resource": "meshes/00_base.rvmesh",
+   "color": [
+    0.4,
+    0.4,
+    0.4,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link1",
+   "resource": "meshes/01_link1.rvmesh",
+   "color": [
+    0.4,
+    0.4,
+    0.4,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link2",
+   "resource": "meshes/02_link2.rvmesh",
+   "color": [
+    1.0,
+    0.424,
+    0.039,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link2",
+   "resource": "meshes/03_link2.rvmesh",
+   "color": [
+    0.4,
+    0.4,
+    0.4,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link3",
+   "resource": "meshes/04_link3.rvmesh",
+   "color": [
+    0.4,
+    0.4,
+    0.4,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link3",
+   "resource": "meshes/05_link3.rvmesh",
+   "color": [
+    0.6,
+    0.6,
+    0.6,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link3",
+   "resource": "meshes/06_link3.rvmesh",
+   "color": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link4",
+   "resource": "meshes/07_link4.rvmesh",
+   "color": [
+    1.0,
+    0.424,
+    0.039,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link4",
+   "resource": "meshes/08_link4.rvmesh",
+   "color": [
+    0.4,
+    0.4,
+    0.4,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link5",
+   "resource": "meshes/09_link5.rvmesh",
+   "color": [
+    0.4,
+    0.4,
+    0.4,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link5",
+   "resource": "meshes/10_link5.rvmesh",
+   "color": [
+    0.6,
+    0.6,
+    0.6,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link5",
+   "resource": "meshes/11_link5.rvmesh",
+   "color": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link6",
+   "resource": "meshes/12_link6.rvmesh",
+   "color": [
+    1.0,
+    0.424,
+    0.039,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link6",
+   "resource": "meshes/13_link6.rvmesh",
+   "color": [
+    0.4,
+    0.4,
+    0.4,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link7",
+   "resource": "meshes/14_link7.rvmesh",
+   "color": [
+    0.4,
+    0.4,
+    0.4,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  }
+ ],
+ "clips": {
+  "sweep": {
+   "resource": "clips/sweep.rmr",
+   "kind": "sweep",
+   "frames": 160,
+   "fps": 20.0,
+   "loop": true,
+   "label": "sweep"
+  },
+  "pose": {
+   "resource": "clips/pose.rmr",
+   "kind": "pose",
+   "frames": 1,
+   "fps": 1.0,
+   "loop": true,
+   "label": "pose"
+  }
+ },
+ "defaultClip": "sweep",
+ "statistics": {
+  "vertices": 19994,
+  "triangles": 30172
+ }
+}

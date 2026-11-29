@@ -1,0 +1,1 @@
+MujoVerse: eight RMR1 pose replays generated from the ARDY and SONIC motion-control demonstrations; per-clip metadata in assets/robomuseum/replays/manifest.json. No model weights or robot mesh files in this plugin. G1 display and live control are provided by the separately licensed MujoBots G1 pack.

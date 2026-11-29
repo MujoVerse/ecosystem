@@ -1,0 +1,13 @@
+.gradle/
+build/
+.tools/
+.venv/
+.runtime/
+run/
+run-gametest/
+*.log
+.DS_Store
+__pycache__/
+museum/dist/
+museum/run/
+museum/client-check/

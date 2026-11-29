@@ -1,0 +1,23 @@
+{
+  "item.mujocraft.physics_hammer": "物理重锤",
+  "item.mujocraft.assembly_wand": "刚体装配杖",
+  "entity.mujocraft.structure": "刚体",
+  "entity.mujocraft.ragdoll": "布娃娃",
+  "message.mujocraft.ragdoll.spawned": "布娃娃已生成。试试撞它一下，或用物理重锤敲它。",
+  "message.mujocraft.ragdoll.blocked": "请在已加载的位置留出两格高的空地。",
+  "message.mujocraft.wand.first": "角点 A：%s %s %s",
+  "message.mujocraft.wand.second": "角点 B：%s %s %s",
+  "message.mujocraft.wand.size": " · 已选 %s 格（潜行+右键装配）",
+  "message.mujocraft.wand.incomplete": "先选两个角点：左键一个方块，右键另一个方块",
+  "message.mujocraft.wand.too_large": "选区过大：生存模式上限 %s 格",
+  "message.mujocraft.wand.protected": "无法装配 %s %s %s 处的方块",
+  "message.mujocraft.wand.assembled": "刚体已生成：%s 个方块，%s 千克",
+  "message.mujocraft.wand.failed": "无法装配：%s",
+  "item.mujocraft.physics_hammer.level": "%s（×%s）",
+  "message.mujocraft.hammer.strength": "重锤力度 %s/%s（×%s）",
+  "tooltip.mujocraft.physics_hammer.use": "敲击刚体或机器人，在命中点推它一下",
+  "tooltip.mujocraft.physics_hammer.adjust": "右键：加大力度 · 潜行+右键：减小 · 潜行敲击：轻敲",
+  "tooltip.mujocraft.assembly_wand.use": "左键方块：角点 A · 右键方块：角点 B",
+  "tooltip.mujocraft.assembly_wand.assemble": "潜行+右键：把选区变成一个刚体",
+  "message.mujocraft.physics.recovering": "MuJoCo 正在恢复 %s 的物理故障：%s。诊断已写入服务器日志。"
+}

@@ -1,0 +1,485 @@
+{
+  "format": 1,
+  "id": "exhibits",
+  "version": "1.0.0",
+  "name": {
+    "en": "MujoBots Exhibits Robot Pack",
+    "zh": "MujoBots Exhibits Robot Pack"
+  },
+  "robots": [],
+  "exhibits": [
+    {
+      "id": "unitree_go2",
+      "kind": "exhibit",
+      "root": "exhibits/unitree_go2/"
+    },
+    {
+      "id": "unitree_h1",
+      "kind": "exhibit",
+      "root": "exhibits/unitree_h1/"
+    },
+    {
+      "id": "franka_panda",
+      "kind": "exhibit",
+      "root": "exhibits/franka_panda/"
+    },
+    {
+      "id": "shadow_hand",
+      "kind": "exhibit",
+      "root": "exhibits/shadow_hand/"
+    },
+    {
+      "id": "agility_cassie",
+      "kind": "exhibit",
+      "root": "exhibits/agility_cassie/"
+    },
+    {
+      "id": "skydio_x2",
+      "kind": "exhibit",
+      "root": "exhibits/skydio_x2/"
+    },
+    {
+      "id": "unitree_g1",
+      "kind": "exhibit",
+      "root": "exhibits/unitree_g1/"
+    },
+    {
+      "id": "booster_t1_exhibit",
+      "kind": "exhibit",
+      "root": "exhibits/booster_t1_exhibit/"
+    },
+    {
+      "id": "booster_k1_exhibit",
+      "kind": "exhibit",
+      "root": "exhibits/booster_k1_exhibit/"
+    },
+    {
+      "id": "booster_t2",
+      "kind": "exhibit",
+      "root": "exhibits/booster_t2/"
+    },
+    {
+      "id": "apptronik_apollo",
+      "kind": "exhibit",
+      "root": "exhibits/apptronik_apollo/"
+    },
+    {
+      "id": "fourier_n1",
+      "kind": "exhibit",
+      "root": "exhibits/fourier_n1/"
+    },
+    {
+      "id": "pal_talos",
+      "kind": "exhibit",
+      "root": "exhibits/pal_talos/"
+    },
+    {
+      "id": "pndbotics_adam_lite",
+      "kind": "exhibit",
+      "root": "exhibits/pndbotics_adam_lite/"
+    },
+    {
+      "id": "robotis_op3",
+      "kind": "exhibit",
+      "root": "exhibits/robotis_op3/"
+    },
+    {
+      "id": "toddlerbot_2xc",
+      "kind": "exhibit",
+      "root": "exhibits/toddlerbot_2xc/"
+    },
+    {
+      "id": "berkeley_humanoid",
+      "kind": "exhibit",
+      "root": "exhibits/berkeley_humanoid/"
+    },
+    {
+      "id": "unitree_a1",
+      "kind": "exhibit",
+      "root": "exhibits/unitree_a1/"
+    },
+    {
+      "id": "boston_dynamics_spot",
+      "kind": "exhibit",
+      "root": "exhibits/boston_dynamics_spot/"
+    },
+    {
+      "id": "anybotics_anymal_c",
+      "kind": "exhibit",
+      "root": "exhibits/anybotics_anymal_c/"
+    },
+    {
+      "id": "google_barkour_vb",
+      "kind": "exhibit",
+      "root": "exhibits/google_barkour_vb/"
+    },
+    {
+      "id": "unitree_z1",
+      "kind": "exhibit",
+      "root": "exhibits/unitree_z1/"
+    },
+    {
+      "id": "universal_robots_ur5e",
+      "kind": "exhibit",
+      "root": "exhibits/universal_robots_ur5e/"
+    },
+    {
+      "id": "kuka_iiwa_14",
+      "kind": "exhibit",
+      "root": "exhibits/kuka_iiwa_14/"
+    },
+    {
+      "id": "aloha",
+      "kind": "exhibit",
+      "root": "exhibits/aloha/"
+    },
+    {
+      "id": "robotstudio_so101",
+      "kind": "exhibit",
+      "root": "exhibits/robotstudio_so101/"
+    },
+    {
+      "id": "wonik_allegro",
+      "kind": "exhibit",
+      "root": "exhibits/wonik_allegro/"
+    },
+    {
+      "id": "hello_robot_stretch_3",
+      "kind": "exhibit",
+      "root": "exhibits/hello_robot_stretch_3/"
+    },
+    {
+      "id": "pal_tiago",
+      "kind": "exhibit",
+      "root": "exhibits/pal_tiago/"
+    },
+    {
+      "id": "google_robot",
+      "kind": "exhibit",
+      "root": "exhibits/google_robot/"
+    },
+    {
+      "id": "stanford_tidybot",
+      "kind": "exhibit",
+      "root": "exhibits/stanford_tidybot/"
+    },
+    {
+      "id": "bitcraze_crazyflie_2",
+      "kind": "exhibit",
+      "root": "exhibits/bitcraze_crazyflie_2/"
+    },
+    {
+      "id": "robot_soccer_kit",
+      "kind": "exhibit",
+      "root": "exhibits/robot_soccer_kit/"
+    },
+    {
+      "id": "unitree_g1_sonic",
+      "kind": "exhibit",
+      "root": "exhibits/unitree_g1_sonic/"
+    }
+  ],
+  "files": [
+    {
+      "glob": "packs/**",
+      "spdx": "Apache-2.0",
+      "notice": "packs/LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://github.com/MujoVerse/MujoBots",
+      "commit": "format-1"
+    },
+    {
+      "glob": "exhibits/unitree_go2/**",
+      "spdx": "BSD-3-Clause",
+      "notice": "exhibits/unitree_go2/LICENSE",
+      "holder": "Unitree Robotics",
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/unitree_go2",
+      "commit": "98a70c569c4c1b6da467a20012f766ee1f8dc521"
+    },
+    {
+      "glob": "exhibits/unitree_h1/**",
+      "spdx": "BSD-3-Clause",
+      "notice": "exhibits/unitree_h1/LICENSE",
+      "holder": "Unitree Robotics",
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/unitree_h1",
+      "commit": "98a70c569c4c1b6da467a20012f766ee1f8dc521"
+    },
+    {
+      "glob": "exhibits/franka_panda/**",
+      "spdx": "Apache-2.0",
+      "notice": "exhibits/franka_panda/LICENSE",
+      "holder": "Franka Emika",
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/franka_emika_panda",
+      "commit": "98a70c569c4c1b6da467a20012f766ee1f8dc521"
+    },
+    {
+      "glob": "exhibits/shadow_hand/**",
+      "spdx": "Apache-2.0",
+      "notice": "exhibits/shadow_hand/LICENSE",
+      "holder": "Shadow Robot Company",
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/shadow_hand",
+      "commit": "98a70c569c4c1b6da467a20012f766ee1f8dc521"
+    },
+    {
+      "glob": "exhibits/agility_cassie/**",
+      "spdx": "MIT",
+      "notice": "exhibits/agility_cassie/LICENSE",
+      "holder": "Agility Robotics",
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/agility_cassie",
+      "commit": "98a70c569c4c1b6da467a20012f766ee1f8dc521"
+    },
+    {
+      "glob": "exhibits/skydio_x2/**",
+      "spdx": "Apache-2.0",
+      "notice": "exhibits/skydio_x2/LICENSE",
+      "holder": "Skydio",
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/skydio_x2",
+      "commit": "98a70c569c4c1b6da467a20012f766ee1f8dc521"
+    },
+    {
+      "glob": "exhibits/unitree_g1/**",
+      "spdx": "BSD-3-Clause",
+      "notice": "exhibits/unitree_g1/LICENSE",
+      "holder": "Unitree Robotics",
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/unitree_g1",
+      "commit": "98a70c569c4c1b6da467a20012f766ee1f8dc521"
+    },
+    {
+      "glob": "exhibits/booster_t1_exhibit/**",
+      "spdx": "BSD-3-Clause",
+      "notice": "exhibits/booster_t1_exhibit/LICENSE",
+      "holder": "Booster Robotics",
+      "source": "https://github.com/BoosterRobotics/booster_assets",
+      "commit": "12a97516f57469078707afb587a5f84c1cb110d1"
+    },
+    {
+      "glob": "exhibits/booster_k1_exhibit/**",
+      "spdx": "BSD-3-Clause",
+      "notice": "exhibits/booster_k1_exhibit/LICENSE",
+      "holder": "Booster Robotics",
+      "source": "https://github.com/BoosterRobotics/booster_assets",
+      "commit": "12a97516f57469078707afb587a5f84c1cb110d1"
+    },
+    {
+      "glob": "exhibits/booster_t2/**",
+      "spdx": "BSD-3-Clause",
+      "notice": "exhibits/booster_t2/LICENSE",
+      "holder": "Booster Robotics",
+      "source": "https://github.com/BoosterRobotics/booster_assets",
+      "commit": "12a97516f57469078707afb587a5f84c1cb110d1"
+    },
+    {
+      "glob": "exhibits/apptronik_apollo/**",
+      "spdx": "Apache-2.0",
+      "notice": "exhibits/apptronik_apollo/LICENSE",
+      "holder": "Apptronik",
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/apptronik_apollo",
+      "commit": "98a70c569c4c1b6da467a20012f766ee1f8dc521"
+    },
+    {
+      "glob": "exhibits/fourier_n1/**",
+      "spdx": "Apache-2.0",
+      "notice": "exhibits/fourier_n1/LICENSE",
+      "holder": "Fourier",
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/fourier_n1",
+      "commit": "98a70c569c4c1b6da467a20012f766ee1f8dc521"
+    },
+    {
+      "glob": "exhibits/pal_talos/**",
+      "spdx": "Apache-2.0",
+      "notice": "exhibits/pal_talos/LICENSE",
+      "holder": "PAL Robotics",
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/pal_talos",
+      "commit": "98a70c569c4c1b6da467a20012f766ee1f8dc521"
+    },
+    {
+      "glob": "exhibits/pndbotics_adam_lite/**",
+      "spdx": "MIT",
+      "notice": "exhibits/pndbotics_adam_lite/LICENSE",
+      "holder": "PNDbotics",
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/pndbotics_adam_lite",
+      "commit": "98a70c569c4c1b6da467a20012f766ee1f8dc521"
+    },
+    {
+      "glob": "exhibits/robotis_op3/**",
+      "spdx": "Apache-2.0",
+      "notice": "exhibits/robotis_op3/LICENSE",
+      "holder": "ROBOTIS",
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/robotis_op3",
+      "commit": "98a70c569c4c1b6da467a20012f766ee1f8dc521"
+    },
+    {
+      "glob": "exhibits/toddlerbot_2xc/**",
+      "spdx": "MIT",
+      "notice": "exhibits/toddlerbot_2xc/LICENSE",
+      "holder": "Stanford University",
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/toddlerbot_2xc",
+      "commit": "98a70c569c4c1b6da467a20012f766ee1f8dc521"
+    },
+    {
+      "glob": "exhibits/berkeley_humanoid/**",
+      "spdx": "BSD-3-Clause",
+      "notice": "exhibits/berkeley_humanoid/LICENSE",
+      "holder": "Hybrid Robotics Lab, UC Berkeley",
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/berkeley_humanoid",
+      "commit": "98a70c569c4c1b6da467a20012f766ee1f8dc521"
+    },
+    {
+      "glob": "exhibits/unitree_a1/**",
+      "spdx": "BSD-3-Clause",
+      "notice": "exhibits/unitree_a1/LICENSE",
+      "holder": "Unitree Robotics",
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/unitree_a1",
+      "commit": "98a70c569c4c1b6da467a20012f766ee1f8dc521"
+    },
+    {
+      "glob": "exhibits/boston_dynamics_spot/**",
+      "spdx": "BSD-3-Clause",
+      "notice": "exhibits/boston_dynamics_spot/LICENSE",
+      "holder": "Boston Dynamics",
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/boston_dynamics_spot",
+      "commit": "98a70c569c4c1b6da467a20012f766ee1f8dc521"
+    },
+    {
+      "glob": "exhibits/anybotics_anymal_c/**",
+      "spdx": "BSD-3-Clause",
+      "notice": "exhibits/anybotics_anymal_c/LICENSE",
+      "holder": "ANYbotics",
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/anybotics_anymal_c",
+      "commit": "98a70c569c4c1b6da467a20012f766ee1f8dc521"
+    },
+    {
+      "glob": "exhibits/google_barkour_vb/**",
+      "spdx": "Apache-2.0",
+      "notice": "exhibits/google_barkour_vb/LICENSE",
+      "holder": "Google DeepMind",
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/google_barkour_vb",
+      "commit": "98a70c569c4c1b6da467a20012f766ee1f8dc521"
+    },
+    {
+      "glob": "exhibits/unitree_z1/**",
+      "spdx": "BSD-3-Clause",
+      "notice": "exhibits/unitree_z1/LICENSE",
+      "holder": "Unitree Robotics",
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/unitree_z1",
+      "commit": "98a70c569c4c1b6da467a20012f766ee1f8dc521"
+    },
+    {
+      "glob": "exhibits/universal_robots_ur5e/**",
+      "spdx": "BSD-3-Clause",
+      "notice": "exhibits/universal_robots_ur5e/LICENSE",
+      "holder": "Universal Robots",
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/universal_robots_ur5e",
+      "commit": "98a70c569c4c1b6da467a20012f766ee1f8dc521"
+    },
+    {
+      "glob": "exhibits/kuka_iiwa_14/**",
+      "spdx": "BSD-3-Clause",
+      "notice": "exhibits/kuka_iiwa_14/LICENSE",
+      "holder": "KUKA",
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/kuka_iiwa_14",
+      "commit": "98a70c569c4c1b6da467a20012f766ee1f8dc521"
+    },
+    {
+      "glob": "exhibits/aloha/**",
+      "spdx": "BSD-3-Clause",
+      "notice": "exhibits/aloha/LICENSE",
+      "holder": "Google DeepMind & Trossen Robotics",
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/aloha",
+      "commit": "98a70c569c4c1b6da467a20012f766ee1f8dc521"
+    },
+    {
+      "glob": "exhibits/robotstudio_so101/**",
+      "spdx": "Apache-2.0",
+      "notice": "exhibits/robotstudio_so101/LICENSE",
+      "holder": "The Robot Studio",
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/robotstudio_so101",
+      "commit": "98a70c569c4c1b6da467a20012f766ee1f8dc521"
+    },
+    {
+      "glob": "exhibits/wonik_allegro/**",
+      "spdx": "BSD-2-Clause",
+      "notice": "exhibits/wonik_allegro/LICENSE",
+      "holder": "Wonik Robotics",
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/wonik_allegro",
+      "commit": "98a70c569c4c1b6da467a20012f766ee1f8dc521"
+    },
+    {
+      "glob": "exhibits/hello_robot_stretch_3/**",
+      "spdx": "Apache-2.0",
+      "notice": "exhibits/hello_robot_stretch_3/LICENSE",
+      "holder": "Hello Robot",
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/hello_robot_stretch_3",
+      "commit": "98a70c569c4c1b6da467a20012f766ee1f8dc521"
+    },
+    {
+      "glob": "exhibits/pal_tiago/**",
+      "spdx": "Apache-2.0",
+      "notice": "exhibits/pal_tiago/LICENSE",
+      "holder": "PAL Robotics",
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/pal_tiago",
+      "commit": "98a70c569c4c1b6da467a20012f766ee1f8dc521"
+    },
+    {
+      "glob": "exhibits/google_robot/**",
+      "spdx": "Apache-2.0",
+      "notice": "exhibits/google_robot/LICENSE",
+      "holder": "Google (Everyday Robots)",
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/google_robot",
+      "commit": "98a70c569c4c1b6da467a20012f766ee1f8dc521"
+    },
+    {
+      "glob": "exhibits/stanford_tidybot/**",
+      "spdx": "MIT",
+      "notice": "exhibits/stanford_tidybot/LICENSE",
+      "holder": "Stanford University",
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/stanford_tidybot",
+      "commit": "98a70c569c4c1b6da467a20012f766ee1f8dc521"
+    },
+    {
+      "glob": "exhibits/bitcraze_crazyflie_2/**",
+      "spdx": "MIT",
+      "notice": "exhibits/bitcraze_crazyflie_2/LICENSE",
+      "holder": "Bitcraze",
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/bitcraze_crazyflie_2",
+      "commit": "98a70c569c4c1b6da467a20012f766ee1f8dc521"
+    },
+    {
+      "glob": "exhibits/robot_soccer_kit/**",
+      "spdx": "MIT",
+      "notice": "exhibits/robot_soccer_kit/LICENSE",
+      "holder": "Rhoban",
+      "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/robot_soccer_kit",
+      "commit": "98a70c569c4c1b6da467a20012f766ee1f8dc521"
+    },
+    {
+      "glob": "exhibits/unitree_g1_sonic/**",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "exhibits/unitree_g1_sonic/MODEL-NOTICES",
+      "holder": "Unitree Robotics / NVIDIA",
+      "source": "https://github.com/NVlabs/GR00T-WholeBodyControl",
+      "commit": "1e1ec4f5f27e6c3e03048f693bd7c60cce04afda"
+    },
+    {
+      "glob": "exhibits/index.json",
+      "spdx": "Apache-2.0",
+      "notice": "packs/LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://github.com/MujoVerse/MujoBots",
+      "commit": "format-1"
+    }
+  ],
+  "provenance": "provenance.json",
+  "license": [
+    "Apache-2.0",
+    "BSD-2-Clause",
+    "BSD-3-Clause",
+    "MIT"
+  ],
+  "fabric": {
+    "depends": {
+      "mujobots": "=0.5.1-rc.1",
+      "fabricloader": ">=0.16.10"
+    }
+  }
+}

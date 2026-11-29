@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "mujocraft_vs",
+  "version": "${version}",
+  "name": "MuJoCraft VS2 Integration",
+  "description": "Experimental reciprocal contact bridge using real VS2 ship physics callbacks and the shared MuJoCraft native kernel, with a Physics Hammer and repeatable client demo scenes.",
+  "environment": "*",
+  "mixins": [
+    "mujocraft-vs.mixins.json"
+  ],
+  "entrypoints": {
+    "main": [
+      "dev.mujocraft.vs.MujoCraftVs"
+    ],
+    "fabric-gametest": [
+      "dev.mujocraft.vs.VsBridgeGameTests"
+    ],
+    "client": [
+      "dev.mujocraft.vs.client.MujoCraftVsClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.17.2",
+    "minecraft": "1.20.1",
+    "java": ">=17",
+    "fabric-api": "*",
+    "valkyrienskies": "2.4.11"
+  }
+}

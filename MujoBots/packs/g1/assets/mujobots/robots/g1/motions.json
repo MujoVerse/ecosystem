@@ -1,0 +1,60 @@
+{
+  "stand": {
+    "resource": "motions/stand.csv",
+    "fps": 50,
+    "loopStart": 0,
+    "loopEnd": 100,
+    "nominalSpeed": 0
+  },
+  "walk": {
+    "resource": "motions/walk.csv",
+    "fps": 50,
+    "loopStart": 0,
+    "loopEnd": 88,
+    "nominalSpeed": 0.3773991357
+  },
+  "backward": {
+    "resource": "motions/backward.csv",
+    "fps": 50,
+    "loopStart": 0,
+    "loopEnd": 68,
+    "nominalSpeed": 0.5029573160059312
+  },
+  "left": {
+    "resource": "motions/left.csv",
+    "fps": 50,
+    "loopStart": 0,
+    "loopEnd": 63,
+    "nominalSpeed": 0.5747196220216297
+  },
+  "right": {
+    "resource": "motions/right.csv",
+    "fps": 50,
+    "loopStart": 0,
+    "loopEnd": 65,
+    "nominalSpeed": 0.6003730113689716
+  },
+  "turn_left": {
+    "resource": "motions/turn_left.csv",
+    "fps": 50,
+    "loopStart": 0,
+    "loopEnd": 248,
+    "nominalSpeed": 0,
+    "nominalYawRate": 0.5764592786554471
+  },
+  "turn_right": {
+    "resource": "motions/turn_right.csv",
+    "fps": 50,
+    "loopStart": 0,
+    "loopEnd": 234,
+    "nominalSpeed": 0,
+    "nominalYawRate": -0.65808583927024
+  },
+  "dribble": {
+    "resource": "motions/dribble.csv",
+    "fps": 50,
+    "loopStart": 0,
+    "loopEnd": 88,
+    "nominalSpeed": 0.19
+  }
+}

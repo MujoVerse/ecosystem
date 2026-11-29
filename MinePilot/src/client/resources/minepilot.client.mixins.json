@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "package": "dev.minepilot.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "DriveCameraMixin",
+    "DroneInteractionMixin",
+    "DroneKeyboardMixin",
+    "DriveMouseMixin",
+    "DrivePlayerMixin",
+    "DrivePresentationMixin",
+    "DrivePlayerRenderMixin",
+    "DriveHotbarMixin",
+    "AgentLabelMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "sources": [
+    {
+      "url": "https://github.com/microsoft/onnxruntime",
+      "revision": "v1.31.1",
+      "transformations": [
+        "Wrap Maven com.microsoft.onnxruntime:onnxruntime:1.31.1 as a standalone Fabric library mod.",
+        "Keep macOS ARM64, Linux x86-64 and Windows x86-64 natives; omit macOS debug symbols and linux-aarch64.",
+        "Preserve MIT license and bundled ThirdPartyNotices.txt."
+      ]
+    }
+  ],
+  "files": {
+    "LICENSE": "2f07c72751aed99790b8a4869cf2311df85a860b22ded05fa22803587a48922c",
+    "META-INF/jars/onnxruntime-1.31.1.jar": "bf2d27694897a844703507b6c1dabf21ae66fdd343cda4c0163aecdbf8ab0cc6",
+    "NOTICE": "4ccd4cd00c5388019fa401f4477b449d8b6f1079875215ba6b2638b89b771c0e",
+    "assets/mujobots/packs/ONNX-RUNTIME-LICENSE": "2f07c72751aed99790b8a4869cf2311df85a860b22ded05fa22803587a48922c",
+    "assets/mujobots/packs/onnxruntime.json": "c2b0b7d3b8a570edfb037c472c25aa099d477c7eb3767832dfde9f98fcd7e2c6",
+    "pack-build.json": "ff31b1651dd5c625504b9036ebd4acf22ff1b80a5b72f9481266d84e00ed0ddf"
+  }
+}

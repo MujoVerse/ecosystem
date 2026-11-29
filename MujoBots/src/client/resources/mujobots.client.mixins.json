@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "dev.mujobots.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "CameraMixin",
+    "MinecraftClientMixin",
+    "RenderLayerAccessor",
+    "KeyBindingAccessor",
+    "MouseAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

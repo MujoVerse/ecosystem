@@ -1,0 +1,162 @@
+{
+  "format": "mujobots-robot",
+  "version": 1,
+  "id": "g1",
+  "kind": "builtin:g1",
+  "name": {
+    "en": "Unitree G1",
+    "zh": "Unitree G1"
+  },
+  "category": "humanoid",
+  "mjcf": "model.xml",
+  "joints": {
+    "profile": "profile.json",
+    "names": "joints",
+    "bodies": "bodies",
+    "defaults": "default_angles",
+    "kp": "kps",
+    "kd": "kds",
+    "actionScale": "g1_action_scale",
+    "policyIndices": "isaaclab_to_mujoco",
+    "inversePolicyIndices": "mujoco_to_isaaclab"
+  },
+  "width": 1.0,
+  "height": 1.4,
+  "capabilities": {
+    "walk": [
+      -0.8,
+      0.6,
+      0.9,
+      4.0
+    ],
+    "head": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "recovery": false,
+    "dribble": true,
+    "shotSpeed": [
+      1,
+      1
+    ]
+  },
+  "visual": {
+    "file": "visuals.json",
+    "headBodies": [],
+    "tintMaterials": [],
+    "repeatMaterials": []
+  },
+  "parameters": {
+    "manifest": "manifest.json",
+    "encoder": "policies/model_encoder.onnx",
+    "decoder": "policies/model_decoder.onnx",
+    "motions": "motions.json"
+  },
+  "speed_profile": "default",
+  "speed_limits": {
+    "default": {
+      "walk": [
+        -0.8,
+        0.6,
+        0.9,
+        4.0
+      ],
+      "basis": {
+        "kind": "measured",
+        "report": "docs/evidence/speed-limits-20261117.json",
+        "report_sha256": "645f4f0f137d5d25a35862b013a0791ba4921a9aec89761d0b8732a341acc3ed",
+        "protocol": "2 s stand; 2 s linear ramp; 2 s settle; 10 s measure; 2 s stop; 2 joint/tilt perturbation seeds",
+        "scope": "Single-axis flat-ground command bounds, not an absolute physical maximum or a combined-command guarantee",
+        "units": [
+          "m/s",
+          "m/s",
+          "rad/s"
+        ],
+        "seeds": [
+          317,
+          851
+        ],
+        "measurement_seconds": 10,
+        "friction": [
+          0.8,
+          0.005,
+          0.0001
+        ],
+        "directional_limits": [
+          0.6,
+          0.8,
+          0.9,
+          0.9,
+          4.0,
+          4.0
+        ],
+        "search_ceiling": [
+          0.7,
+          0.9,
+          1.0,
+          1.0,
+          4.0,
+          4.0
+        ],
+        "boundaries": [
+          {
+            "direction": 0,
+            "command": 0.6,
+            "measured_speeds": [
+              0.6230649675842547,
+              0.6231300188452202
+            ],
+            "minimum_upright": 0.9911341842403256
+          },
+          {
+            "direction": 1,
+            "command": -0.8,
+            "measured_speeds": [
+              -0.8723084873142354,
+              -0.8724804576812683
+            ],
+            "minimum_upright": 0.9935054599493054
+          },
+          {
+            "direction": 2,
+            "command": 0.9,
+            "measured_speeds": [
+              0.8168409242455678,
+              0.8177417403135072
+            ],
+            "minimum_upright": 0.9956117959025056
+          },
+          {
+            "direction": 3,
+            "command": -0.9,
+            "measured_speeds": [
+              -0.917306283243361,
+              -0.9178362024398742
+            ],
+            "minimum_upright": 0.9915737658691843
+          },
+          {
+            "direction": 4,
+            "command": 4.0,
+            "measured_speeds": [
+              3.9971838637494024,
+              4.003602182802522
+            ],
+            "minimum_upright": 0.9925473141511904
+          },
+          {
+            "direction": 5,
+            "command": -4.0,
+            "measured_speeds": [
+              -4.001244010985017,
+              -4.005962645782168
+            ],
+            "minimum_upright": 0.9831166680890993
+          }
+        ]
+      }
+    }
+  }
+}

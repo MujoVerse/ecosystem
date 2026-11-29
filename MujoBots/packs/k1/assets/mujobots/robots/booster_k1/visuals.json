@@ -1,0 +1,224 @@
+{
+  "format": "RVM1",
+  "version": 1,
+  "coordinateTransform": "MuJoCo body-local (x,y,z) -> Minecraft (x,z,-y)",
+  "materials": {
+    "K1Silver": {
+      "color": [
+        0.8,
+        0.81,
+        0.82,
+        1
+      ],
+      "metallic": 0.55,
+      "smoothness": 0.55
+    },
+    "K1Graphite": {
+      "color": [
+        0.16,
+        0.17,
+        0.18,
+        1
+      ],
+      "metallic": 0.25,
+      "smoothness": 0.4
+    },
+    "K1EarDisc": {
+      "color": [
+        0.3,
+        0.31,
+        0.33,
+        1
+      ],
+      "metallic": 0.3,
+      "smoothness": 0.45
+    },
+    "K1Visor": {
+      "color": [
+        0.03,
+        0.032,
+        0.035,
+        1
+      ],
+      "metallic": 0.05,
+      "smoothness": 0.5
+    },
+    "K1Rubber": {
+      "color": [
+        0.05,
+        0.05,
+        0.055,
+        1
+      ],
+      "metallic": 0.0,
+      "smoothness": 0.2
+    },
+    "K1Accent": {
+      "color": [
+        0.95,
+        0.55,
+        0.12,
+        1
+      ],
+      "metallic": 0.0,
+      "smoothness": 0.5
+    }
+  },
+  "meshes": [
+    {
+      "body": "trunk",
+      "resource": "visuals/00_trunk_K1Graphite.rvmesh",
+      "material": "K1Graphite"
+    },
+    {
+      "body": "trunk",
+      "resource": "visuals/00_trunk_K1Silver.rvmesh",
+      "material": "K1Silver"
+    },
+    {
+      "body": "trunk",
+      "resource": "visuals/00_trunk_K1Visor.rvmesh",
+      "material": "K1Visor"
+    },
+    {
+      "body": "aahead_yaw_link",
+      "resource": "visuals/01_aahead_yaw_link_K1Graphite.rvmesh",
+      "material": "K1Graphite"
+    },
+    {
+      "body": "aahead_pitch_link",
+      "resource": "visuals/02_aahead_pitch_link_K1Visor.rvmesh",
+      "material": "K1Visor"
+    },
+    {
+      "body": "aahead_pitch_link",
+      "resource": "visuals/02_aahead_pitch_link_K1Graphite.rvmesh",
+      "material": "K1Graphite"
+    },
+    {
+      "body": "aahead_pitch_link",
+      "resource": "visuals/02_aahead_pitch_link_K1EarDisc.rvmesh",
+      "material": "K1EarDisc"
+    },
+    {
+      "body": "aaleft_shoulder_pitch_link",
+      "resource": "visuals/03_aaleft_shoulder_pitch_link_K1Graphite.rvmesh",
+      "material": "K1Graphite"
+    },
+    {
+      "body": "left_shoulder_roll_link",
+      "resource": "visuals/04_left_shoulder_roll_link_K1Accent.rvmesh",
+      "material": "K1Accent"
+    },
+    {
+      "body": "left_shoulder_roll_link",
+      "resource": "visuals/04_left_shoulder_roll_link_K1Graphite.rvmesh",
+      "material": "K1Graphite"
+    },
+    {
+      "body": "left_elbow_pitch_link",
+      "resource": "visuals/05_left_elbow_pitch_link_K1Graphite.rvmesh",
+      "material": "K1Graphite"
+    },
+    {
+      "body": "left_elbow_yaw_link",
+      "resource": "visuals/06_left_elbow_yaw_link_K1Graphite.rvmesh",
+      "material": "K1Graphite"
+    },
+    {
+      "body": "aaright_shoulder_pitch_link",
+      "resource": "visuals/07_aaright_shoulder_pitch_link_K1Graphite.rvmesh",
+      "material": "K1Graphite"
+    },
+    {
+      "body": "right_shoulder_roll_link",
+      "resource": "visuals/08_right_shoulder_roll_link_K1Accent.rvmesh",
+      "material": "K1Accent"
+    },
+    {
+      "body": "right_shoulder_roll_link",
+      "resource": "visuals/08_right_shoulder_roll_link_K1Graphite.rvmesh",
+      "material": "K1Graphite"
+    },
+    {
+      "body": "right_elbow_pitch_link",
+      "resource": "visuals/09_right_elbow_pitch_link_K1Graphite.rvmesh",
+      "material": "K1Graphite"
+    },
+    {
+      "body": "right_elbow_yaw_link",
+      "resource": "visuals/10_right_elbow_yaw_link_K1Graphite.rvmesh",
+      "material": "K1Graphite"
+    },
+    {
+      "body": "left_hip_pitch_link",
+      "resource": "visuals/11_left_hip_pitch_link_K1Graphite.rvmesh",
+      "material": "K1Graphite"
+    },
+    {
+      "body": "left_hip_roll_link",
+      "resource": "visuals/12_left_hip_roll_link_K1Graphite.rvmesh",
+      "material": "K1Graphite"
+    },
+    {
+      "body": "left_hip_roll_link",
+      "resource": "visuals/12_left_hip_roll_link_K1Accent.rvmesh",
+      "material": "K1Accent"
+    },
+    {
+      "body": "left_hip_yaw_link",
+      "resource": "visuals/13_left_hip_yaw_link_K1Graphite.rvmesh",
+      "material": "K1Graphite"
+    },
+    {
+      "body": "left_knee_pitch_link",
+      "resource": "visuals/14_left_knee_pitch_link_K1Graphite.rvmesh",
+      "material": "K1Graphite"
+    },
+    {
+      "body": "left_ankle_pitch_link",
+      "resource": "visuals/15_left_ankle_pitch_link_K1Graphite.rvmesh",
+      "material": "K1Graphite"
+    },
+    {
+      "body": "left_ankle_roll_link",
+      "resource": "visuals/16_left_ankle_roll_link_K1Rubber.rvmesh",
+      "material": "K1Rubber"
+    },
+    {
+      "body": "right_hip_pitch_link",
+      "resource": "visuals/17_right_hip_pitch_link_K1Graphite.rvmesh",
+      "material": "K1Graphite"
+    },
+    {
+      "body": "right_hip_roll_link",
+      "resource": "visuals/18_right_hip_roll_link_K1Graphite.rvmesh",
+      "material": "K1Graphite"
+    },
+    {
+      "body": "right_hip_roll_link",
+      "resource": "visuals/18_right_hip_roll_link_K1Accent.rvmesh",
+      "material": "K1Accent"
+    },
+    {
+      "body": "right_hip_yaw_link",
+      "resource": "visuals/19_right_hip_yaw_link_K1Graphite.rvmesh",
+      "material": "K1Graphite"
+    },
+    {
+      "body": "right_knee_pitch_link",
+      "resource": "visuals/20_right_knee_pitch_link_K1Graphite.rvmesh",
+      "material": "K1Graphite"
+    },
+    {
+      "body": "right_ankle_pitch_link",
+      "resource": "visuals/21_right_ankle_pitch_link_K1Graphite.rvmesh",
+      "material": "K1Graphite"
+    },
+    {
+      "body": "right_ankle_roll_link",
+      "resource": "visuals/22_right_ankle_roll_link_K1Rubber.rvmesh",
+      "material": "K1Rubber"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+plugins { id 'fabric-loom' version '1.9.2' }
+version = project.mod_version
+group = project.maven_group
+base { archivesName = project.archives_base_name }
+evaluationDependsOn(':mujocraft')
+evaluationDependsOn(':mujobots')
+evaluationDependsOn(':minearena')
+repositories { mavenCentral() }
+repositories.configureEach { repository ->
+    if (repository instanceof MavenArtifactRepository && repository.url.host == 'maven.fabricmc.net') {
+        repository.content { includeGroupByRegex 'net\\.fabricmc.*' }
+    }
+}
+loom {
+    splitEnvironmentSourceSets()
+    mods {
+        minepilot { sourceSet sourceSets.main; sourceSet sourceSets.client }
+        mujobots {
+            sourceSet project(':mujobots').sourceSets.main
+            sourceSet project(':mujobots').sourceSets.client
+        }
+        mujocraft {
+            sourceSet project(':mujocraft').sourceSets.main
+            sourceSet project(':mujocraft').sourceSets.client
+        }
+        minearena {
+            sourceSet project(':minearena').sourceSets.main
+            sourceSet project(':minearena').sourceSets.client
+        }
+    }
+    runs {
+        gametest {
+            server()
+            name 'MinePilot GameTests'
+            vmArg '-Dfabric-api.gametest'
+            vmArg "-Dminearena.footballGametest=${System.getProperty('minearena.footballGametest', 'false')}"
+            vmArg "-Dminearena.g1FootballGametest=${System.getProperty('minearena.g1FootballGametest', 'false')}"
+            vmArg "-Dfabric-api.gametest.report-file=${layout.buildDirectory.file('reports/gametest.xml').get().asFile.absolutePath}"
+            runDir (project.findProperty('minepilot.gametestRunDir') ?: 'run-gametest')
+        }
+        bridgeE2e {
+            server()
+            name 'MinePilot headless bridge fixture'
+            vmArg '-Dminepilot.bridgeFixture=true'
+            runDir (project.findProperty('minepilot.bridgeRunDir') ?: 'run-bridge-e2e')
+        }
+        client { vmArg '-Dminepilot.development=true' }
+    }
+}
+dependencies {
+    // MIT, bundled for the opt-in localhost bridge. SLF4J is supplied by Minecraft.
+    implementation('org.java-websocket:Java-WebSocket:1.6.0') { transitive = false }
+    include('org.java-websocket:Java-WebSocket:1.6.0') { transitive = false }
+    minecraft 'com.mojang:minecraft:1.21.1'
+    mappings 'net.fabricmc:yarn:1.21.1+build.3:v2'
+    modImplementation 'net.fabricmc:fabric-loader:0.16.10'
+    modImplementation 'net.fabricmc.fabric-api:fabric-api:0.116.17+1.21.1'
+    implementation project(':mujocraft').sourceSets.main.output
+    // Source-set launches need the libraries normally nested inside MujoCraft's packaged JAR.
+    project(':mujocraft').configurations.getByName('include').allDependencies.each { dependency ->
+        runtimeOnly(dependency.copy()) { transitive = false }
+    }
+    implementation project(':mujobots').sourceSets.main.output
+    clientImplementation project(':mujocraft').sourceSets.client.output
+    clientImplementation project(':mujobots').sourceSets.client.output
+    implementation project(':minearena').sourceSets.main.output
+    clientImplementation project(':minearena').sourceSets.client.output
+    if (project.hasProperty('replayModJar')) {
+        modRuntimeOnly files(project.property('replayModJar'))
+    }
+    testImplementation platform('org.junit:junit-bom:5.11.4')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testImplementation sourceSets.client.output
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+project(':mujobots').configureRobotDevPacks(project)
+processResources {
+    inputs.property 'version', project.version
+    filesMatching('fabric.mod.json') { expand(version: project.version) }
+}
+tasks.withType(JavaCompile).configureEach { options.release = 21 }
+java { withSourcesJar() }
+jar { from('LICENSE'); from('THIRD_PARTY_NOTICES.md'); from('licenses') { into 'licenses' } }
+tasks.named('sourcesJar') {
+    from('LICENSE'); from('THIRD_PARTY_NOTICES.md'); from('licenses') { into 'licenses' }
+}
+tasks.named('build') { dependsOn ':mujocraft:remapJar', ':mujobots:remapJar', ':mujobots:packJars', ':minearena:remapJar' }
+test {
+    useJUnitPlatform()
+    dependsOn ':mujocraft:buildNative'
+    systemProperty 'mujocraft.nativeDir', file('../MujoCraft/build/generated/native-resources').absolutePath
+}
+tasks.register('prepareClientLaunch') {
+    dependsOn project.robotPackSourceSets.collect { project.tasks.named(it.classesTaskName) }
+    dependsOn 'configureClientLaunch', 'downloadAssets', 'classes', 'clientClasses',
+        ':mujocraft:classes', ':mujocraft:clientClasses', ':mujobots:classes', ':mujobots:clientClasses',
+        ':minearena:classes', ':minearena:clientClasses'
+    doLast {
+        def game = tasks.named('runClient', JavaExec).get()
+        def cfg = net.fabricmc.loom.configuration.ide.RunConfig.runConfig(project, loom.runConfigs.getByName('client'))
+        def args = new ArrayList(cfg.vmArgs)
+        if (System.getProperty('os.name').contains('Mac') && !args.contains('-XstartOnFirstThread')) args.add('-XstartOnFirstThread')
+        def command = [game.javaLauncher.get().executablePath.asFile.absolutePath] + args + ['-cp', game.classpath.asPath, cfg.mainClass] + cfg.programArgs
+        def output = file('.tools/client-launch.json')
+        output.parentFile.mkdirs()
+        output.text = groovy.json.JsonOutput.prettyPrint(groovy.json.JsonOutput.toJson([command: command, directory: file(cfg.runDir).absolutePath]))
+    }
+}
+
+// Compile an ordinary headless server launch. The match runner supplies an isolated world and opt-in fixture.
+tasks.register('prepareChampionLaunch') {
+    dependsOn project.robotPackSourceSets.collect { project.tasks.named(it.classesTaskName) }
+    dependsOn 'configureLaunch', 'classes', ':mujocraft:classes', ':mujobots:classes', ':minearena:classes'
+    doLast {
+        def game = tasks.named('runBridgeE2e', JavaExec).get()
+        def cfg = net.fabricmc.loom.configuration.ide.RunConfig.runConfig(project, loom.runConfigs.getByName('bridgeE2e'))
+        def command = [game.javaLauncher.get().executablePath.asFile.absolutePath] + cfg.vmArgs + ['-cp', game.classpath.asPath, cfg.mainClass] + cfg.programArgs
+        def output = file('.tools/champion-server-launch.json'); output.parentFile.mkdirs()
+        output.text = groovy.json.JsonOutput.prettyPrint(groovy.json.JsonOutput.toJson([command: command, directory: file(cfg.runDir).absolutePath]))
+    }
+}

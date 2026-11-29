@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "author_demo_pack",
+  "depends": {
+    "mujobots": "=0.5.1-rc.1",
+    "fabricloader": ">=0.16.10"
+  },
+  "custom": {
+    "mujobots:pack": "assets/mujobots/packs/demo.json"
+  },
+  "version": "1.0.0",
+  "name": "Author demo pack",
+  "license": "Apache-2.0",
+  "environment": "*"
+}

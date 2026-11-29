@@ -1,0 +1,1 @@
+{"schemaVersion": 1, "id": "demo_pack", "depends": {"mujobots": ">=0.5.0"}, "custom": {"mujobots:pack": "assets/mujobots/packs/demo.json"}}

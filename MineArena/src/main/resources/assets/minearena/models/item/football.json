@@ -1,0 +1,14 @@
+{
+  "parent": "minecraft:builtin/entity",
+  "gui_light": "front",
+  "textures": { "particle": "mujobots:football/ball_uv" },
+  "display": {
+    "gui": { "rotation": [12, -40, 0], "scale": [1, 1, 1] },
+    "ground": { "translation": [0, 2, 0], "scale": [0.4, 0.4, 0.4] },
+    "fixed": { "scale": [0.8, 0.8, 0.8] },
+    "thirdperson_righthand": { "translation": [0, 2, 1], "scale": [0.45, 0.45, 0.45] },
+    "thirdperson_lefthand": { "translation": [0, 2, 1], "scale": [0.45, 0.45, 0.45] },
+    "firstperson_righthand": { "translation": [0, 1, 0], "scale": [0.65, 0.65, 0.65] },
+    "firstperson_lefthand": { "translation": [0, 1, 0], "scale": [0.65, 0.65, 0.65] }
+  }
+}

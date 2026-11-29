@@ -1,0 +1,158 @@
+// Pack directories declare their inputs. All archives use minepilot's packer.
+def packRoots = file('packs').listFiles().findAll { it.isDirectory() }.sort { it.name }
+def sdkDirectory = file('../MinePilot/python')
+ext.robotPackJars = []
+ext.releasePackInputs = []
+packRoots.each { directory ->
+    def manifestFile = fileTree(new File(directory, 'assets/mujobots/packs')).matching { include '*.json' }.singleFile
+    def manifest = new groovy.json.JsonSlurper().parse(manifestFile)
+    def configFile = new File(directory, 'pack-build.json')
+    def config = configFile.isFile() ? new groovy.json.JsonSlurper().parse(configFile) : [:]
+    def assetSources = (config.assets ?: []).collect { mapping -> new File(directory, mapping.source).canonicalFile }
+    def id = manifest.id
+    def suffix = id.split('_').collect { it.capitalize() }.join('')
+    def libraryTasks = []
+    (config.libraries ?: []).eachWithIndex { library, index ->
+        def coordinate = configurations.create("pack${suffix}Library${index}") { transitive = false }
+        dependencies.add(coordinate.name, library.coordinate)
+        def metadata = layout.buildDirectory.dir("generated/pack-libraries/${id}/${index}")
+        def writeMetadata = tasks.register("write${suffix}Library${index}Metadata") {
+            inputs.property('metadata', groovy.json.JsonOutput.toJson(library.metadata))
+            outputs.dir(metadata)
+            doLast {
+                metadata.get().asFile.mkdirs()
+                new File(metadata.get().asFile, 'fabric.mod.json').text = groovy.json.JsonOutput.toJson(library.metadata)
+            }
+        }
+        def nestedJar = tasks.register("prepare${suffix}Library${index}", Jar) {
+            dependsOn writeMetadata
+            destinationDirectory = layout.buildDirectory.dir("pack-libraries/${id}")
+            archiveFileName = new File(library.file).name
+            from({ zipTree(coordinate.singleFile) }) { exclude(library.exclude ?: []) }
+            from(metadata)
+            preserveFileTimestamps = false
+            reproducibleFileOrder = true
+        }
+        libraryTasks.add([library: library, task: nestedJar])
+    }
+    def packVersion = (config.version ?: project.version).toString()
+    def output = layout.buildDirectory.file("libs/${base.archivesName.get()}-${id}-${packVersion}.jar")
+    def packJar = tasks.register("${id}PackJar", Exec) {
+        description = "Builds the ${id} pack using minepilot pack build."
+        dependsOn libraryTasks.collect { it.task }
+        inputs.dir(directory)
+        inputs.file('scripts/build-pack.py')
+        inputs.file('scripts/speed_defaults.py')
+        inputs.file('motion-speed-limits.json')
+        inputs.dir(new File(sdkDirectory, 'minepilot'))
+        inputs.files(assetSources.collect { fileTree(it) })
+        inputs.files(libraryTasks.collect { it.task.flatMap { task -> task.archiveFile } })
+        inputs.property('version', packVersion)
+        outputs.file(output)
+        doFirst {
+            def command = ['python3', 'scripts/build-pack.py', '--pack', directory.absolutePath,
+                           '--out', output.get().asFile.absolutePath, '--version', packVersion]
+            libraryTasks.each { item -> command += ['--library', item.library.file + '=' + item.task.get().archiveFile.get().asFile.absolutePath] }
+            commandLine command
+        }
+    }
+    robotPackJars.add(packJar)
+    releasePackInputs.add([id: id, directory: directory, manifest: manifest, jar: output, task: packJar])
+}
+tasks.register('packJars') { dependsOn robotPackJars }
+tasks.named('assemble') { dependsOn 'packJars' }
+ext.releaseJarFiles = { [tasks.named('remapJar').get().archiveFile.get().asFile,
+                         tasks.named('remapSourcesJar').get().archiveFile.get().asFile] + releasePackInputs.collect { it.jar.get().asFile } }
+tasks.register('verifyNestedJars', Exec) {
+    dependsOn 'remapJar', 'remapSourcesJar', robotPackJars
+    doFirst { commandLine(['python3','scripts/verify-pack-jars.py'] + releaseJarFiles()*.absolutePath) }
+}
+tasks.register('verifyReleaseJars', Exec) {
+    description = 'Checks release archives for licence coverage, provenance and restricted paths, content and hashes.'
+    dependsOn 'remapJar', 'remapSourcesJar', robotPackJars
+    doFirst { commandLine(['python3','scripts/verify-pack-jars.py','--ci'] + releaseJarFiles()*.absolutePath) }
+}
+tasks.register('verifyReleaseGuardSelfTest', Exec) {
+    description = 'Proves the release guard rejects planted paths, renamed content and nested entries.'
+    commandLine 'python3', 'scripts/verify-pack-jars.py', '--self-test'
+}
+tasks.named('build') { dependsOn 'packJars', 'verifyNestedJars', 'verifyReleaseJars', 'verifyReleaseGuardSelfTest' }
+
+// Each launcher owns its local folder. Pack identities come only from manifests.
+ext.configureRobotDevPacks = { Project launcher ->
+    def selection = (launcher.findProperty('mujobots.packs') ?: 'all').toString()
+    def selected = selection == 'none' ? [] : selection == 'all' ? releasePackInputs : releasePackInputs.findAll { it.id in selection.split(',') }
+    if (!(selection in ['all', 'none']) && selected*.id.toSet() != selection.split(',').toList().toSet())
+        throw new GradleException("Unknown pack selection: ${selection}")
+    // Include installed-set dependencies for an explicit subset as Fabric would.
+    def added = true
+    while (added) {
+        added = false
+        selected.toList().each { entry ->
+            (entry.manifest.fabric?.depends ?: [:]).keySet().each { dependency ->
+                def required = releasePackInputs.find { (it.manifest.fabric?.id ?: "mujobots_${it.id}") == dependency }
+                if (required != null && !selected.contains(required)) { selected = selected + required; added = true }
+            }
+        }
+    }
+    def folder = launcher.file(launcher.findProperty('mujobots.devPacks') ?: 'run/packs')
+    def entries = selected.collect { [manifest: it.manifest, jar: it.jar, task: it.task, repositoryPack: true] }
+    if (folder.isDirectory()) folder.listFiles().sort { it.name }.eachWithIndex { input, localIndex ->
+        if (!input.isDirectory() && !input.name.endsWith('.jar')) return
+        def manifest
+        if (input.isDirectory()) {
+            def candidates = launcher.fileTree(new File(input, 'assets/mujobots/packs')).matching { include '*.json' }
+            if (candidates.isEmpty()) return
+            manifest = new groovy.json.JsonSlurper().parse(candidates.singleFile)
+        } else {
+            def archive = new java.util.zip.ZipFile(input)
+            try {
+                def mod = new groovy.json.JsonSlurper().parse(archive.getInputStream(archive.getEntry('fabric.mod.json')))
+                manifest = new groovy.json.JsonSlurper().parse(archive.getInputStream(archive.getEntry(mod.custom['mujobots:pack'])))
+            } finally { archive.close() }
+        }
+        entries.removeAll { it.repositoryPack && it.manifest.id == manifest.id }
+        if (entries.any { it.manifest.id == manifest.id })
+            throw new GradleException("Duplicate local development pack id: ${manifest.id}")
+        // Research inputs keep all derived resources inside their source workspace.
+        def researchRoot = new File(launcher.projectDir.parentFile, 'research-packs').canonicalFile
+        def cacheRoot = input.canonicalFile.toPath().startsWith(researchRoot.toPath())
+            ? new File(researchRoot, "build/launcher-cache/${launcher.projectDir.name}") : null
+        def built = cacheRoot == null ? launcher.layout.buildDirectory.file("dev-packs/${manifest.id}.jar")
+            : launcher.layout.file(launcher.providers.provider { new File(cacheRoot, "dev-packs/${manifest.id}.jar") })
+        def task = null
+        if (input.isDirectory()) {
+            task = launcher.tasks.register("buildDevPack${localIndex}", Exec) {
+                inputs.dir(input); inputs.dir(new File(sdkDirectory, 'minepilot'))
+                outputs.file(built)
+                environment 'PYTHONPATH', sdkDirectory.absolutePath
+                commandLine 'python3', '-m', 'minepilot', 'pack', 'build', input.absolutePath, '-o', built.get().asFile.absolutePath
+            }
+        }
+        entries.add([manifest: manifest, jar: input.isDirectory() ? built : launcher.layout.file(launcher.providers.provider { input }), task: task, cacheRoot: cacheRoot])
+    }
+    launcher.ext.robotPackSourceSets = []
+    entries.eachWithIndex { entry, index ->
+        def set = launcher.sourceSets.create("devPack${index}") { java.setSrcDirs([]); resources.setSrcDirs([]) }
+        def stagedResources = entry.cacheRoot == null ? launcher.layout.buildDirectory.dir("dev-pack-resources/${index}")
+            : launcher.layout.dir(launcher.providers.provider { new File(entry.cacheRoot, "dev-pack-resources/${entry.manifest.id}") })
+        def stage = launcher.tasks.register("stageDevPack${index}", Sync) {
+            if (entry.task != null) dependsOn entry.task
+            from({ launcher.zipTree(entry.jar.get().asFile) })
+            into stagedResources
+        }
+        launcher.tasks.named(set.classesTaskName) { dependsOn stage }
+        set.output.dir([builtBy: stage], stagedResources)
+        launcher.loom.mods.create(entry.manifest.fabric?.id ?: "mujobots_${entry.manifest.id}") { sourceSet set }
+        launcher.dependencies.add('runtimeOnly', set.output)
+        launcher.dependencies.add('testRuntimeOnly', set.output)
+        (entry.manifest.jars ?: []).each { nested ->
+            def library = launcher.files(stagedResources.map { directory -> directory.file(nested.file) }).builtBy(stage)
+            launcher.dependencies.add('runtimeOnly', library)
+            launcher.dependencies.add('testRuntimeOnly', library)
+        }
+        launcher.robotPackSourceSets.add(set)
+    }
+    launcher.logger.lifecycle("${launcher.name}: ${entries.size()} development packs; local folder ${folder}")
+}
+configureRobotDevPacks(project)

@@ -1,0 +1,13 @@
+#!/bin/sh
+set -eu
+MUJOCRAFT_ROOT=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+if [ -d "$MUJOCRAFT_ROOT/.tools/jdk/Contents/Home" ]; then
+    JAVA_HOME="$MUJOCRAFT_ROOT/.tools/jdk/Contents/Home"
+    export JAVA_HOME
+fi
+if [ -n "${JAVA_HOME:-}" ]; then
+    MUJOCRAFT_JAVA="$JAVA_HOME/bin/java"
+else
+    MUJOCRAFT_JAVA=java
+fi
+exec "$MUJOCRAFT_JAVA" -classpath "$MUJOCRAFT_ROOT/gradle/wrapper/gradle-wrapper.jar" org.gradle.wrapper.GradleWrapperMain "$@"

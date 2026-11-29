@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.mujocraft.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["WorldChunkMixin", "EntityCollisionMixin", "PlayerCollisionMixin", "ServerPlayerCollisionMixin"],
+  "injectors": {"defaultRequire": 1}
+}

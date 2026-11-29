@@ -1,0 +1,36 @@
+{
+  "format": "mujobots-policy",
+  "version": 1,
+  "kind": "policy",
+  "id": "fixture",
+  "mjcf": "model.xml",
+  "model_files": ["model.xml"],
+  "joints": ["left", "right"],
+  "bodies": ["trunk"],
+  "root_body": "trunk",
+  "mass": 1,
+  "default": {"keyframe": "home", "root_pose": [0, 0, 0.35, 1, 0, 0, 0], "joint_pos": [0.1, -0.2]},
+  "control_dt": 0.02,
+  "observation": {
+    "state_dtype": "float64",
+    "history": {"length": 2, "init": "repeat"},
+    "imu": {"position": [0.1, 0.2, 0], "quaternion": [1, 0, 0, 0]},
+    "terms": [
+      {"term": "base_lin_vel"},
+      {"term": "base_ang_vel"},
+      {"term": "projected_gravity"},
+      {"term": "joint_pos_rel"},
+      {"term": "joint_vel"},
+      {"term": "last_action"},
+      {"term": "command"}
+    ]
+  },
+  "action": {"joints": ["left", "right"], "scale": 0.5, "offset": [0.1, -0.2]},
+  "actuation": {"type": "position", "actuators": ["left_motor", "right_motor"]},
+  "commands": [
+    {"name": "vx", "limits": [-1, 1]},
+    {"name": "vy", "limits": [-1, 1]},
+    {"name": "yaw", "limits": [-1, 1]}
+  ],
+  "models": [{"file": "policy.onnx", "input": "obs", "output": "actions", "input_shape": [1, 36]}]
+}

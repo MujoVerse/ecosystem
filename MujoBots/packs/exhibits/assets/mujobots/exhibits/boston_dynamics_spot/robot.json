@@ -1,0 +1,428 @@
+{
+ "format": "mujobots-exhibit",
+ "version": 1,
+ "id": "boston_dynamics_spot",
+ "name": "Boston Dynamics Spot",
+ "nameZh": "波士顿动力 Spot",
+ "maker": "Boston Dynamics",
+ "year": 2019,
+ "category": "quadruped",
+ "dof": 19,
+ "heightMetres": 0.807,
+ "blurb": "A commercial quadruped robot, shown here with its optional manipulator arm.",
+ "blurbZh": "一款商用四足机器人，此处展示的是加装可选机械臂的版本。",
+ "licenseSpdx": "BSD-3-Clause",
+ "licenseFile": "LICENSE",
+ "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/boston_dynamics_spot",
+ "sourceCommit": "98a70c569c4c1b6da467a20012f766ee1f8dc521",
+ "sourceModel": "mujoco_menagerie/boston_dynamics_spot/spot_arm.xml",
+ "sourceModelSha256": "21dc1937f9c926162020616429d4b330ace498d8d09a70a19a4082baf07378cb",
+ "coordinateTransform": "MuJoCo (x,y,z) -> Minecraft (x,z,-y); link poses relative to root",
+ "bodies": [
+  "body",
+  "fl_hip",
+  "fl_uleg",
+  "fl_lleg",
+  "fr_hip",
+  "fr_uleg",
+  "fr_lleg",
+  "hl_hip",
+  "hl_uleg",
+  "hl_lleg",
+  "hr_hip",
+  "hr_uleg",
+  "hr_lleg",
+  "arm_link_sh0",
+  "arm_link_sh1",
+  "arm_link_el0",
+  "arm_link_el1",
+  "arm_link_wr0",
+  "arm_link_wr1",
+  "arm_link_fngr"
+ ],
+ "meshes": [
+  {
+   "body": "body",
+   "resource": "meshes/00_body.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "body",
+   "resource": "meshes/01_body.rvmesh",
+   "color": [
+    0.878,
+    0.667,
+    0.227,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "fl_hip",
+   "resource": "meshes/02_fl_hip.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "fl_uleg",
+   "resource": "meshes/03_fl_uleg.rvmesh",
+   "color": [
+    0.878,
+    0.667,
+    0.227,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "fl_uleg",
+   "resource": "meshes/04_fl_uleg.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "fl_lleg",
+   "resource": "meshes/05_fl_lleg.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "fr_hip",
+   "resource": "meshes/06_fr_hip.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "fr_uleg",
+   "resource": "meshes/07_fr_uleg.rvmesh",
+   "color": [
+    0.878,
+    0.667,
+    0.227,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "fr_uleg",
+   "resource": "meshes/08_fr_uleg.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "fr_lleg",
+   "resource": "meshes/09_fr_lleg.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "hl_hip",
+   "resource": "meshes/10_hl_hip.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "hl_uleg",
+   "resource": "meshes/11_hl_uleg.rvmesh",
+   "color": [
+    0.878,
+    0.667,
+    0.227,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "hl_uleg",
+   "resource": "meshes/12_hl_uleg.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "hl_lleg",
+   "resource": "meshes/13_hl_lleg.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "hr_hip",
+   "resource": "meshes/14_hr_hip.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "hr_uleg",
+   "resource": "meshes/15_hr_uleg.rvmesh",
+   "color": [
+    0.878,
+    0.667,
+    0.227,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "hr_uleg",
+   "resource": "meshes/16_hr_uleg.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "hr_lleg",
+   "resource": "meshes/17_hr_lleg.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "arm_link_sh0",
+   "resource": "meshes/18_arm_link_sh0.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "arm_link_sh1",
+   "resource": "meshes/19_arm_link_sh1.rvmesh",
+   "color": [
+    0.878,
+    0.667,
+    0.227,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "arm_link_sh1",
+   "resource": "meshes/20_arm_link_sh1.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "arm_link_el0",
+   "resource": "meshes/21_arm_link_el0.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "arm_link_el1",
+   "resource": "meshes/22_arm_link_el1.rvmesh",
+   "color": [
+    0.878,
+    0.667,
+    0.227,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "arm_link_el1",
+   "resource": "meshes/23_arm_link_el1.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "arm_link_wr0",
+   "resource": "meshes/24_arm_link_wr0.rvmesh",
+   "color": [
+    0.878,
+    0.667,
+    0.227,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "arm_link_wr0",
+   "resource": "meshes/25_arm_link_wr0.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "arm_link_wr1",
+   "resource": "meshes/26_arm_link_wr1.rvmesh",
+   "color": [
+    0.878,
+    0.667,
+    0.227,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "arm_link_wr1",
+   "resource": "meshes/27_arm_link_wr1.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "arm_link_fngr",
+   "resource": "meshes/28_arm_link_fngr.rvmesh",
+   "color": [
+    0.878,
+    0.667,
+    0.227,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "arm_link_fngr",
+   "resource": "meshes/29_arm_link_fngr.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  }
+ ],
+ "clips": {
+  "pose": {
+   "resource": "clips/pose.rmr",
+   "kind": "pose",
+   "frames": 1,
+   "fps": 1.0,
+   "loop": true,
+   "label": "pose"
+  },
+  "sweep": {
+   "resource": "clips/sweep.rmr",
+   "kind": "sweep",
+   "frames": 200,
+   "fps": 20.0,
+   "loop": true,
+   "label": "sweep"
+  }
+ },
+ "defaultClip": "pose",
+ "statistics": {
+  "vertices": 58143,
+  "triangles": 40214
+ }
+}

@@ -1,0 +1,542 @@
+{
+  "format": "mujobots-policy",
+  "version": 1,
+  "kind": "policy",
+  "id": "booster_t1",
+  "mjcf": "model.xml",
+  "model_files": [
+    "model.xml",
+    "meshes/Trunk.STL",
+    "meshes/H1.STL",
+    "meshes/H2.STL",
+    "meshes/AL1.STL",
+    "meshes/AL2.STL",
+    "meshes/AL3.STL",
+    "meshes/left_hand_link.STL",
+    "meshes/AR1.STL",
+    "meshes/AR2.STL",
+    "meshes/AR3.STL",
+    "meshes/right_hand_link.STL",
+    "meshes/Waist.STL",
+    "meshes/Hip_Pitch_Left.STL",
+    "meshes/Hip_Roll_Left.STL",
+    "meshes/Hip_Yaw_Left.STL",
+    "meshes/Shank_Left.STL",
+    "meshes/Ankle_Cross_Left.STL",
+    "meshes/left_foot_link.STL",
+    "meshes/Hip_Pitch_Right.STL",
+    "meshes/Hip_Roll_Right.STL",
+    "meshes/Hip_Yaw_Right.STL",
+    "meshes/Shank_Right.STL",
+    "meshes/Ankle_Cross_Right.STL",
+    "meshes/right_foot_link.STL",
+    "meshes/Logo.STL"
+  ],
+  "joints": [
+    "aahead_yaw_joint",
+    "aahead_pitch_joint",
+    "left_shoulder_pitch_joint",
+    "left_shoulder_roll_joint",
+    "left_elbow_pitch_joint",
+    "left_elbow_yaw_joint",
+    "right_shoulder_pitch_joint",
+    "right_shoulder_roll_joint",
+    "right_elbow_pitch_joint",
+    "right_elbow_yaw_joint",
+    "waist_yaw_joint",
+    "left_hip_pitch_joint",
+    "left_hip_roll_joint",
+    "left_hip_yaw_joint",
+    "left_knee_pitch_joint",
+    "left_ankle_pitch_joint",
+    "left_ankle_roll_joint",
+    "right_hip_pitch_joint",
+    "right_hip_roll_joint",
+    "right_hip_yaw_joint",
+    "right_knee_pitch_joint",
+    "right_ankle_pitch_joint",
+    "right_ankle_roll_joint"
+  ],
+  "bodies": [
+    "trunk",
+    "aahead_yaw_link",
+    "aahead_pitch_link",
+    "head_realsense_rgb_link",
+    "left_shoulder_pitch_link",
+    "left_shoulder_roll_link",
+    "left_elbow_pitch_link",
+    "left_elbow_yaw_link",
+    "right_shoulder_pitch_link",
+    "right_shoulder_roll_link",
+    "right_elbow_pitch_link",
+    "right_elbow_yaw_link",
+    "waist_yaw_link",
+    "left_hip_pitch_link",
+    "left_hip_roll_link",
+    "left_hip_yaw_link",
+    "left_knee_pitch_link",
+    "left_ankle_pitch_link",
+    "left_ankle_roll_link",
+    "right_hip_pitch_link",
+    "right_hip_roll_link",
+    "right_hip_yaw_link",
+    "right_knee_pitch_link",
+    "right_ankle_pitch_link",
+    "right_ankle_roll_link"
+  ],
+  "root_body": "trunk",
+  "feet": [
+    "left_ankle_roll_link",
+    "right_ankle_roll_link"
+  ],
+  "mass": 31.739957,
+  "view": {
+    "body": "aahead_pitch_link",
+    "offset": [
+      0.06,
+      0.09,
+      0
+    ]
+  },
+  "default": {
+    "keyframe": "official_home",
+    "joint_pos": [
+      0,
+      0,
+      0.2,
+      -1.3,
+      0,
+      -0.5,
+      0.2,
+      1.3,
+      0,
+      0.5,
+      0.0,
+      -0.2,
+      0,
+      0,
+      0.4,
+      -0.2,
+      0.0,
+      -0.2,
+      0,
+      0,
+      0.4,
+      -0.2,
+      0.0
+    ],
+    "root_pose": [
+      0,
+      0,
+      0.72,
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  "control_dt": 0.02,
+  "observation": {
+    "state_dtype": "float32",
+    "history": {
+      "length": 10,
+      "init": "zeros"
+    },
+    "clip": [
+      -100.0,
+      100.0
+    ],
+    "terms": [
+      {
+        "term": "base_ang_vel"
+      },
+      {
+        "term": "projected_gravity"
+      },
+      {
+        "term": "command"
+      },
+      {
+        "term": "joint_pos_rel",
+        "joints": [
+          "left_shoulder_pitch_joint",
+          "right_shoulder_pitch_joint",
+          "waist_yaw_joint",
+          "left_shoulder_roll_joint",
+          "right_shoulder_roll_joint",
+          "left_hip_pitch_joint",
+          "right_hip_pitch_joint",
+          "left_elbow_pitch_joint",
+          "right_elbow_pitch_joint",
+          "left_hip_roll_joint",
+          "right_hip_roll_joint",
+          "left_elbow_yaw_joint",
+          "right_elbow_yaw_joint",
+          "left_hip_yaw_joint",
+          "right_hip_yaw_joint",
+          "left_knee_pitch_joint",
+          "right_knee_pitch_joint",
+          "left_ankle_pitch_joint",
+          "right_ankle_pitch_joint",
+          "left_ankle_roll_joint",
+          "right_ankle_roll_joint"
+        ]
+      },
+      {
+        "term": "joint_vel",
+        "joints": [
+          "left_shoulder_pitch_joint",
+          "right_shoulder_pitch_joint",
+          "waist_yaw_joint",
+          "left_shoulder_roll_joint",
+          "right_shoulder_roll_joint",
+          "left_hip_pitch_joint",
+          "right_hip_pitch_joint",
+          "left_elbow_pitch_joint",
+          "right_elbow_pitch_joint",
+          "left_hip_roll_joint",
+          "right_hip_roll_joint",
+          "left_elbow_yaw_joint",
+          "right_elbow_yaw_joint",
+          "left_hip_yaw_joint",
+          "right_hip_yaw_joint",
+          "left_knee_pitch_joint",
+          "right_knee_pitch_joint",
+          "left_ankle_pitch_joint",
+          "right_ankle_pitch_joint",
+          "left_ankle_roll_joint",
+          "right_ankle_roll_joint"
+        ],
+        "scale": 1.0
+      },
+      {
+        "term": "last_action"
+      }
+    ]
+  },
+  "action": {
+    "joints": [
+      "left_shoulder_pitch_joint",
+      "right_shoulder_pitch_joint",
+      "waist_yaw_joint",
+      "left_shoulder_roll_joint",
+      "right_shoulder_roll_joint",
+      "left_hip_pitch_joint",
+      "right_hip_pitch_joint",
+      "left_elbow_pitch_joint",
+      "right_elbow_pitch_joint",
+      "left_hip_roll_joint",
+      "right_hip_roll_joint",
+      "left_elbow_yaw_joint",
+      "right_elbow_yaw_joint",
+      "left_hip_yaw_joint",
+      "right_hip_yaw_joint",
+      "left_knee_pitch_joint",
+      "right_knee_pitch_joint",
+      "left_ankle_pitch_joint",
+      "right_ankle_pitch_joint",
+      "left_ankle_roll_joint",
+      "right_ankle_roll_joint"
+    ],
+    "scale": 0.25,
+    "bias": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "offset": [
+      0.2,
+      0.2,
+      0.0,
+      -1.3,
+      1.3,
+      -0.2,
+      -0.2,
+      0,
+      0,
+      0,
+      0,
+      -0.5,
+      0.5,
+      0,
+      0,
+      0.4,
+      0.4,
+      -0.2,
+      -0.2,
+      0.0,
+      0.0
+    ],
+    "dtype": "float32",
+    "clip": [
+      -100.0,
+      100.0
+    ],
+    "filter": 1.0
+  },
+  "actuation": {
+    "type": "pd",
+    "actuators": [
+      "aahead_yaw_joint",
+      "aahead_pitch_joint",
+      "left_shoulder_pitch_joint",
+      "left_shoulder_roll_joint",
+      "left_elbow_pitch_joint",
+      "left_elbow_yaw_joint",
+      "right_shoulder_pitch_joint",
+      "right_shoulder_roll_joint",
+      "right_elbow_pitch_joint",
+      "right_elbow_yaw_joint",
+      "waist_yaw_joint",
+      "left_hip_pitch_joint",
+      "left_hip_roll_joint",
+      "left_hip_yaw_joint",
+      "left_knee_pitch_joint",
+      "left_ankle_pitch_joint",
+      "left_ankle_roll_joint",
+      "right_hip_pitch_joint",
+      "right_hip_roll_joint",
+      "right_hip_yaw_joint",
+      "right_knee_pitch_joint",
+      "right_ankle_pitch_joint",
+      "right_ankle_roll_joint"
+    ],
+    "kp": [
+      4.0,
+      4.0,
+      50.0,
+      50.0,
+      50.0,
+      50.0,
+      50.0,
+      50.0,
+      50.0,
+      50.0,
+      200.0,
+      200.0,
+      200.0,
+      200.0,
+      200.0,
+      50.0,
+      50.0,
+      200.0,
+      200.0,
+      200.0,
+      200.0,
+      50.0,
+      50.0
+    ],
+    "kd": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      5.0,
+      5.0,
+      5.0,
+      5.0,
+      5.0,
+      2.0,
+      2.0,
+      5.0,
+      5.0,
+      5.0,
+      5.0,
+      2.0,
+      2.0
+    ],
+    "effort": [
+      7.0,
+      7.0,
+      38.3,
+      38.3,
+      38.3,
+      38.3,
+      38.3,
+      38.3,
+      38.3,
+      38.3,
+      68,
+      98.8,
+      68,
+      68,
+      130.5,
+      73.1,
+      17.2,
+      98.8,
+      68,
+      68,
+      130.5,
+      73.1,
+      17.2
+    ]
+  },
+  "commands": [
+    {
+      "name": "vx",
+      "limits": [
+        -1.8,
+        3.5
+      ]
+    },
+    {
+      "name": "vy",
+      "limits": [
+        -0.7,
+        0.7
+      ]
+    },
+    {
+      "name": "yaw",
+      "limits": [
+        -5.0,
+        5.0
+      ]
+    }
+  ],
+  "models": [
+    {
+      "file": "official/official-walk.onnx",
+      "input": "obs",
+      "output": "continuous_actions",
+      "input_shape": [
+        720
+      ],
+      "output_shape": [
+        21
+      ],
+      "input_dtype": "float32",
+      "output_dtype": "float32"
+    }
+  ],
+  "reference": {
+    "implementation": "booster-t1-walk-v1",
+    "physics_dt": 0.002,
+    "repository": "BoosterRobotics/booster_deploy",
+    "revision": "7bb1462e2ac742eba5c01659b815e2e99fbe617f",
+    "speed_basis": {
+      "kind": "measured",
+      "report": "docs/evidence/speed-limits-20261117.json",
+      "report_sha256": "645f4f0f137d5d25a35862b013a0791ba4921a9aec89761d0b8732a341acc3ed",
+      "protocol": "2 s stand; 2 s linear ramp; 2 s settle; 10 s measure; 2 s stop; 2 joint/tilt perturbation seeds",
+      "scope": "Single-axis flat-ground command bounds, not an absolute physical maximum or a combined-command guarantee",
+      "units": [
+        "m/s",
+        "m/s",
+        "rad/s"
+      ],
+      "seeds": [
+        317,
+        851
+      ],
+      "measurement_seconds": 10,
+      "friction": [
+        0.8,
+        0.005,
+        0.0001
+      ],
+      "directional_limits": [
+        3.5,
+        1.8,
+        0.9,
+        0.7,
+        5.0,
+        5.0
+      ],
+      "search_ceiling": [
+        6.0,
+        3.0,
+        3.0,
+        3.0,
+        6.0,
+        6.0
+      ],
+      "boundaries": [
+        {
+          "direction": 0,
+          "command": 3.5,
+          "measured_speeds": [
+            3.1734813559161568,
+            3.174126175268942
+          ],
+          "minimum_upright": 0.9620305053329378
+        },
+        {
+          "direction": 1,
+          "command": -1.8,
+          "measured_speeds": [
+            -1.4573019576774546,
+            -1.5085463053099033
+          ],
+          "minimum_upright": 0.935769477810349
+        },
+        {
+          "direction": 2,
+          "command": 0.7,
+          "measured_speeds": [
+            0.6007184852191553,
+            0.6001291875359005
+          ],
+          "minimum_upright": 0.9854074534502004
+        },
+        {
+          "direction": 3,
+          "command": -0.7,
+          "measured_speeds": [
+            -0.5101747411860729,
+            -0.5099414919728676
+          ],
+          "minimum_upright": 0.9805283957241329
+        },
+        {
+          "direction": 4,
+          "command": 5.0,
+          "measured_speeds": [
+            4.605289202776619,
+            4.6766473571811975
+          ],
+          "minimum_upright": 0.835050957114289
+        },
+        {
+          "direction": 5,
+          "command": -5.0,
+          "measured_speeds": [
+            -5.211211249789699,
+            -5.206586414684144
+          ],
+          "minimum_upright": 0.9802116707567089
+        }
+      ]
+    }
+  },
+  "initial_inference": "immediate",
+  "gait": {
+    "provider": "booster-official",
+    "revision": "7bb1462e2ac742eba5c01659b815e2e99fbe617f"
+  },
+  "parity": "official/network-parity.json"
+}

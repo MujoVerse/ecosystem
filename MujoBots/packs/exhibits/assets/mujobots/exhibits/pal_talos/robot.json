@@ -1,0 +1,673 @@
+{
+ "format": "mujobots-exhibit",
+ "version": 1,
+ "id": "pal_talos",
+ "name": "PAL Robotics TALOS",
+ "nameZh": "PAL TALOS 人形机器人",
+ "maker": "PAL Robotics",
+ "year": 2017,
+ "category": "humanoid",
+ "dof": 44,
+ "heightMetres": 1.758,
+ "blurb": "A full-size, torque-controlled humanoid research robot from PAL Robotics.",
+ "blurbZh": "PAL Robotics 推出的全尺寸力矩控制人形科研机器人。",
+ "licenseSpdx": "Apache-2.0",
+ "licenseFile": "LICENSE",
+ "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/pal_talos",
+ "sourceCommit": "98a70c569c4c1b6da467a20012f766ee1f8dc521",
+ "sourceModel": "mujoco_menagerie/pal_talos/talos.xml",
+ "sourceModelSha256": "301bdb7db45138030491b47f3c5754b81996df6f52fddc26ce67c4426146ba61",
+ "coordinateTransform": "MuJoCo (x,y,z) -> Minecraft (x,z,-y); link poses relative to root",
+ "bodies": [
+  "base_link",
+  "torso_1_link",
+  "torso_2_link",
+  "head_1_link",
+  "head_2_link",
+  "arm_left_1_link",
+  "arm_left_2_link",
+  "arm_left_3_link",
+  "arm_left_4_link",
+  "arm_left_5_link",
+  "arm_left_6_link",
+  "arm_left_7_link",
+  "gripper_left_motor_double_link",
+  "gripper_left_inner_double_link",
+  "gripper_left_fingertip_1_link",
+  "gripper_left_fingertip_2_link",
+  "gripper_left_motor_single_link",
+  "gripper_left_inner_single_link",
+  "gripper_left_fingertip_3_link",
+  "arm_right_1_link",
+  "arm_right_2_link",
+  "arm_right_3_link",
+  "arm_right_4_link",
+  "arm_right_5_link",
+  "arm_right_6_link",
+  "arm_right_7_link",
+  "gripper_right_motor_double_link",
+  "gripper_right_inner_double_link",
+  "gripper_right_fingertip_1_link",
+  "gripper_right_fingertip_2_link",
+  "gripper_right_motor_single_link",
+  "gripper_right_inner_single_link",
+  "gripper_right_fingertip_3_link",
+  "leg_left_1_link",
+  "leg_left_2_link",
+  "leg_left_3_link",
+  "leg_left_4_link",
+  "leg_left_5_link",
+  "leg_left_6_link",
+  "leg_right_1_link",
+  "leg_right_2_link",
+  "leg_right_3_link",
+  "leg_right_4_link",
+  "leg_right_5_link",
+  "leg_right_6_link"
+ ],
+ "meshes": [
+  {
+   "body": "base_link",
+   "resource": "meshes/00_base_link.rvmesh",
+   "color": [
+    0.9,
+    0.9,
+    0.9,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "torso_1_link",
+   "resource": "meshes/01_torso_1_link.rvmesh",
+   "color": [
+    0.9,
+    0.9,
+    0.9,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "torso_2_link",
+   "resource": "meshes/02_torso_2_link.rvmesh",
+   "color": [
+    0.9,
+    0.9,
+    0.9,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "torso_2_link",
+   "resource": "meshes/03_torso_2_link.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "head_1_link",
+   "resource": "meshes/04_head_1_link.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "head_2_link",
+   "resource": "meshes/05_head_2_link.rvmesh",
+   "color": [
+    0.9,
+    0.9,
+    0.9,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "head_2_link",
+   "resource": "meshes/06_head_2_link.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "arm_left_1_link",
+   "resource": "meshes/07_arm_left_1_link.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "arm_left_2_link",
+   "resource": "meshes/08_arm_left_2_link.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "arm_left_3_link",
+   "resource": "meshes/09_arm_left_3_link.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "arm_left_4_link",
+   "resource": "meshes/10_arm_left_4_link.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "arm_left_5_link",
+   "resource": "meshes/11_arm_left_5_link.rvmesh",
+   "color": [
+    0.9,
+    0.9,
+    0.9,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "arm_left_6_link",
+   "resource": "meshes/12_arm_left_6_link.rvmesh",
+   "color": [
+    0.9,
+    0.9,
+    0.9,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "arm_left_7_link",
+   "resource": "meshes/13_arm_left_7_link.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "arm_left_7_link",
+   "resource": "meshes/14_arm_left_7_link.rvmesh",
+   "color": [
+    0.9,
+    0.9,
+    0.9,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "gripper_left_motor_double_link",
+   "resource": "meshes/15_gripper_left_motor_double_link.rvmesh",
+   "color": [
+    1.0,
+    0.5,
+    0.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "gripper_left_inner_double_link",
+   "resource": "meshes/16_gripper_left_inner_double_link.rvmesh",
+   "color": [
+    1.0,
+    0.5,
+    0.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "gripper_left_fingertip_1_link",
+   "resource": "meshes/17_gripper_left_fingertip_1_link.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "gripper_left_fingertip_2_link",
+   "resource": "meshes/18_gripper_left_fingertip_2_link.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "gripper_left_motor_single_link",
+   "resource": "meshes/19_gripper_left_motor_single_link.rvmesh",
+   "color": [
+    1.0,
+    0.5,
+    0.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "gripper_left_inner_single_link",
+   "resource": "meshes/20_gripper_left_inner_single_link.rvmesh",
+   "color": [
+    1.0,
+    0.5,
+    0.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "gripper_left_fingertip_3_link",
+   "resource": "meshes/21_gripper_left_fingertip_3_link.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "arm_right_1_link",
+   "resource": "meshes/22_arm_right_1_link.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "arm_right_2_link",
+   "resource": "meshes/23_arm_right_2_link.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "arm_right_3_link",
+   "resource": "meshes/24_arm_right_3_link.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "arm_right_4_link",
+   "resource": "meshes/25_arm_right_4_link.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "arm_right_5_link",
+   "resource": "meshes/26_arm_right_5_link.rvmesh",
+   "color": [
+    0.9,
+    0.9,
+    0.9,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "arm_right_6_link",
+   "resource": "meshes/27_arm_right_6_link.rvmesh",
+   "color": [
+    0.9,
+    0.9,
+    0.9,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "arm_right_7_link",
+   "resource": "meshes/28_arm_right_7_link.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "arm_right_7_link",
+   "resource": "meshes/29_arm_right_7_link.rvmesh",
+   "color": [
+    0.9,
+    0.9,
+    0.9,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "gripper_right_motor_double_link",
+   "resource": "meshes/30_gripper_right_motor_double_link.rvmesh",
+   "color": [
+    1.0,
+    0.5,
+    0.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "gripper_right_inner_double_link",
+   "resource": "meshes/31_gripper_right_inner_double_link.rvmesh",
+   "color": [
+    1.0,
+    0.5,
+    0.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "gripper_right_fingertip_1_link",
+   "resource": "meshes/32_gripper_right_fingertip_1_link.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "gripper_right_fingertip_2_link",
+   "resource": "meshes/33_gripper_right_fingertip_2_link.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "gripper_right_motor_single_link",
+   "resource": "meshes/34_gripper_right_motor_single_link.rvmesh",
+   "color": [
+    1.0,
+    0.5,
+    0.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "gripper_right_inner_single_link",
+   "resource": "meshes/35_gripper_right_inner_single_link.rvmesh",
+   "color": [
+    1.0,
+    0.5,
+    0.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "gripper_right_fingertip_3_link",
+   "resource": "meshes/36_gripper_right_fingertip_3_link.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "leg_left_1_link",
+   "resource": "meshes/37_leg_left_1_link.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "leg_left_2_link",
+   "resource": "meshes/38_leg_left_2_link.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "leg_left_3_link",
+   "resource": "meshes/39_leg_left_3_link.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "leg_left_4_link",
+   "resource": "meshes/40_leg_left_4_link.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "leg_left_5_link",
+   "resource": "meshes/41_leg_left_5_link.rvmesh",
+   "color": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "leg_left_6_link",
+   "resource": "meshes/42_leg_left_6_link.rvmesh",
+   "color": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "leg_right_1_link",
+   "resource": "meshes/43_leg_right_1_link.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "leg_right_2_link",
+   "resource": "meshes/44_leg_right_2_link.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "leg_right_3_link",
+   "resource": "meshes/45_leg_right_3_link.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "leg_right_4_link",
+   "resource": "meshes/46_leg_right_4_link.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "leg_right_5_link",
+   "resource": "meshes/47_leg_right_5_link.rvmesh",
+   "color": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "leg_right_6_link",
+   "resource": "meshes/48_leg_right_6_link.rvmesh",
+   "color": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  }
+ ],
+ "clips": {
+  "pose": {
+   "resource": "clips/pose.rmr",
+   "kind": "pose",
+   "frames": 1,
+   "fps": 1.0,
+   "loop": true,
+   "label": "pose"
+  }
+ },
+ "defaultClip": "pose",
+ "statistics": {
+  "vertices": 64372,
+  "triangles": 41074
+ }
+}

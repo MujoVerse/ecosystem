@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "sources": [
+    {
+      "url": "https://github.com/MujoVerse/robot-packs",
+      "revision": "format-1-template",
+      "transformations": [
+        "Synthetic triangle and identity pose authored directly; no upstream robot input."
+      ]
+    }
+  ],
+  "files": {
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "NOTICE": "30b933684a3102d682e98400adea8e46a4b63781ff5ad95c56d7a6a7042ef289",
+    "assets/mujobots/exhibits/author_demo_bot/LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "assets/mujobots/exhibits/author_demo_bot/mesh.rvmesh": "8a9ba291cb16b29ca80661c44bcfa0033616b72916f002b2c0b05824e1454231",
+    "assets/mujobots/exhibits/author_demo_bot/pose.rmr": "daec0a123dabe4f2494250efe79287a17981efac1a44f5f2905f685d7cac0bed",
+    "assets/mujobots/exhibits/author_demo_bot/robot.json": "d14c70c3e8bdbc0328a59e214f20eb38b5c1f6f5fddc74e84730f59528f41458",
+    "assets/mujobots/packs/demo.json": "e953abd1dcbe49ef98292c3fd8bca203593171cccbf5795958019df88147151b",
+    "fabric.mod.json": "e7ab7d9dcdb2cfa41b1abb941a6ef1a83a0478e9d44aa3fc6bf899dfbffcf6b1"
+  }
+}

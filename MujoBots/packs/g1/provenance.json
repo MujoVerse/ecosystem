@@ -1,0 +1,139 @@
+{
+  "format": 1,
+  "sources": [
+    {
+      "url": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "revision": "14013e6094ff16f18b4a19726006f75412f9036d",
+      "transformations": [
+        "Copy pinned exported assets at unchanged paths; SHA-256 in assets.lock.json."
+      ]
+    },
+    {
+      "url": "https://github.com/NVlabs/GR00T-WholeBodyControl",
+      "revision": "1e1ec4f5f27e6c3e03048f693bd7c60cce04afda",
+      "transformations": [
+        "Original G1 plant exported by scripts/export-g1.py."
+      ]
+    },
+    {
+      "url": "https://huggingface.co/nvidia/GEAR-SONIC",
+      "revision": "6733128a3d8a523b1418b06bca3cdf61c8b0987f",
+      "transformations": [
+        "Unchanged encoder/decoder ONNX."
+      ]
+    },
+    {
+      "url": "local://MujoVerse/motion-speed-limits",
+      "revision": "20261117-v1",
+      "transformations": [
+        "WALK commands and metadata use documented training ranges or native measured limits. Policy weights, observations, joint actions and control timing are unchanged."
+      ]
+    },
+    {
+      "url": "https://github.com/unitreerobotics/unitree_mujoco",
+      "revision": "1eb6642e3f3fdfb7fb13a9794fd6a2dd93ea0e7d",
+      "transformations": [
+        "G1 mesh data and re-encoded visual meshes; Unitree copyright and BSD-3-Clause notice retained."
+      ]
+    }
+  ],
+  "files": {
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "NOTICE": "9968ab373d15da8b8354498b834ea2698fd6966e5b6dd1adb6b66de4039665bc",
+    "assets/mujobots/packs/LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "assets/mujobots/packs/g1.json": "82b33ace164ee4a8db75ec495c9c90c6c0ce64e9e43749c4240dd1da0388c46e",
+    "assets/mujobots/robots/g1/LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "assets/mujobots/robots/g1/MODEL-NOTICES": "1f8967c676c628e191282d901803a87181e5b3e7c1e195edd1d7a6515bae3ecd",
+    "assets/mujobots/robots/g1/SONIC-WEIGHTS-LICENSE": "24ab66be50d1aca4fc5e029ef76ce4ceaac6557ea21665caf4b140695a76ffee",
+    "assets/mujobots/robots/g1/UNITREE-MUJOCO-LICENSE": "a5d73fc4aca9074e3e6fe0b1a0ba763cf9514b2249b7390ed20fe8d53630bf25",
+    "assets/mujobots/robots/g1/manifest.json": "63b943d48f8299beb58bfd456ffa1f5bb97d016de6cd0d4c95e778b76f1727b8",
+    "assets/mujobots/robots/g1/meshes/head_link.STL": "d297328b3569fc85074355e76cba6c889d19de5361224bcd3c5b8ce82e13b9b6",
+    "assets/mujobots/robots/g1/meshes/left_ankle_pitch_link.STL": "d49e3abc6f5b12e532062cd575b87b5ef40cd2a3fc18f54a1ca5bba4f773d51d",
+    "assets/mujobots/robots/g1/meshes/left_ankle_roll_link.STL": "c4092af943141d4d9f74232f3cfa345afc6565f46a077793b8ae0e68b39dc33f",
+    "assets/mujobots/robots/g1/meshes/left_elbow_link.STL": "fa752198accd104d5c4c3a01382e45165b944fbbc5acce085059223324e5bed3",
+    "assets/mujobots/robots/g1/meshes/left_hip_pitch_link.STL": "4725168105ee768ee31638ef22b53f6be2d7641bfd7cfefe803488d884776fa4",
+    "assets/mujobots/robots/g1/meshes/left_hip_roll_link.STL": "91f25922ee8a7c3152790051bebad17b4d9cd243569c38fe340285ff93a97acf",
+    "assets/mujobots/robots/g1/meshes/left_hip_yaw_link.STL": "a16d88aa6ddac8083aa7ad55ed317bea44b1fa003d314fba88965b7ed0f3b55b",
+    "assets/mujobots/robots/g1/meshes/left_knee_link.STL": "8d92b9e3d3a636761150bb8025e32514c4602b91c7028d523ee42b3e632de477",
+    "assets/mujobots/robots/g1/meshes/left_rubber_hand.STL": "cff2221a690fa69303f61fce68f2d155c1517b52efb6ca9262dd56e0bc6e70fe",
+    "assets/mujobots/robots/g1/meshes/left_shoulder_pitch_link.STL": "f0d1cfd02fcf0d42f95e678eeca33da3afbcc366ffba5c052847773ec4f31d52",
+    "assets/mujobots/robots/g1/meshes/left_shoulder_roll_link.STL": "fb9df21687773522598dc384f1a2945c7519f11cbc8bd372a49170316d6eee88",
+    "assets/mujobots/robots/g1/meshes/left_shoulder_yaw_link.STL": "1aa97e9748e924336567992181f78c7cd0652fd52a4afcca3df6b2ef6f9e712e",
+    "assets/mujobots/robots/g1/meshes/left_wrist_pitch_link.STL": "b251d8e05047f695d0f536cd78c11973cfa4e78d08cfe82759336cc3471de3a9",
+    "assets/mujobots/robots/g1/meshes/left_wrist_roll_link.STL": "edc387c9a0ba8c2237e9b296d32531426fabeb6f53e58df45c76106bca74148c",
+    "assets/mujobots/robots/g1/meshes/left_wrist_yaw_link.STL": "83f8fb3a726bf9613d65dd14f0f447cb918c3c95b3938042a0c9c09749267d3b",
+    "assets/mujobots/robots/g1/meshes/logo_link.STL": "8571a0a19bc4916fa55f91449f51d5fdefd751000054865a842449429d5f155b",
+    "assets/mujobots/robots/g1/meshes/pelvis.STL": "5ba6bbc888e630550140d3c26763f10206da8c8bd30ed886b8ede41c61f57a31",
+    "assets/mujobots/robots/g1/meshes/pelvis_contour_link.STL": "5cc5c2c7a312329e3feeb2b03d3fc09fc29705bd01864f6767e51be959662420",
+    "assets/mujobots/robots/g1/meshes/right_ankle_pitch_link.STL": "15be426539ec1be70246d4d82a168806db64a41301af8b35c197a33348c787a9",
+    "assets/mujobots/robots/g1/meshes/right_ankle_roll_link.STL": "4b66222ea56653e627711b56d0a8949b4920da5df091da0ceb343f54e884e3a5",
+    "assets/mujobots/robots/g1/meshes/right_elbow_link.STL": "1be925d7aa268bb8fddf5362b9173066890c7d32092c05638608126e59d1e2ab",
+    "assets/mujobots/robots/g1/meshes/right_hip_pitch_link.STL": "e4f3c99d7f4a7d34eadbef9461fc66e3486cb5442db1ec50c86317d459f1a9c6",
+    "assets/mujobots/robots/g1/meshes/right_hip_roll_link.STL": "4c254ef66a356f492947f360dd931965477b631e3fcc841f91ccc46d945d54f6",
+    "assets/mujobots/robots/g1/meshes/right_hip_yaw_link.STL": "e479c2936ca2057e9eb2f7dff6c189b7419d7b8484dea0b298cbb36a2a6aa668",
+    "assets/mujobots/robots/g1/meshes/right_knee_link.STL": "63c4008449c9bbe701a6e2b557b7a252e90cf3a5abcf54cee46862b9a69f8ec8",
+    "assets/mujobots/robots/g1/meshes/right_rubber_hand.STL": "99533b778bca6246144fa511bb9d4e555e075c641f2a0251e04372869cd99d67",
+    "assets/mujobots/robots/g1/meshes/right_shoulder_pitch_link.STL": "24cdb387e0128dfe602770a81c56cdce3a0181d34d039a11d1aaf8819b7b8c02",
+    "assets/mujobots/robots/g1/meshes/right_shoulder_roll_link.STL": "962b97c48f9ce9e8399f45dd9522e0865d19aa9fd299406b2d475a8fc4a53e81",
+    "assets/mujobots/robots/g1/meshes/right_shoulder_yaw_link.STL": "a0b76489271da0c72461a344c9ffb0f0c6e64f019ea5014c1624886c442a2fe5",
+    "assets/mujobots/robots/g1/meshes/right_wrist_pitch_link.STL": "d22f8f3b3127f15a63e5be1ee273cd5075786c3142f1c3d9f76cbf43d2a26477",
+    "assets/mujobots/robots/g1/meshes/right_wrist_roll_link.STL": "a7ee9212ff5b94d6cb7f52bb1bbf3f352194d5b598acff74f4c77d340c5b344f",
+    "assets/mujobots/robots/g1/meshes/right_wrist_yaw_link.STL": "bc9dece2d12509707e0057ba2e48df8f3d56db0c79410212963a25e8a50f61a6",
+    "assets/mujobots/robots/g1/meshes/torso_link.STL": "e96d023f0368a4e3450b86ca5d4f10227d8141156a373e7da8cb3c93266523e0",
+    "assets/mujobots/robots/g1/meshes/waist_roll_link.STL": "34f0aa73f41131230be4d25876c944fdf6c24d62553f199ff8b980c15e8913df",
+    "assets/mujobots/robots/g1/meshes/waist_support_link.STL": "1fae9e1bb609848a1667d32eed8d6083ae443538a306843056a2a660f1b2926a",
+    "assets/mujobots/robots/g1/meshes/waist_yaw_link.STL": "2883f20e03f09b669b5b4ce10677ee6b5191c0934b584d7cbaef2d0662856ffb",
+    "assets/mujobots/robots/g1/model.xml": "bce94fd7cbe74fb076eff4e384ec856cb0f3bf38b41f93e8e3e56aa9fbba1099",
+    "assets/mujobots/robots/g1/motions-provenance.json": "11bb9f8c02fdabe6a928fa4dc98a1ec00f58576da67cddaf3ef2212d55f7c16a",
+    "assets/mujobots/robots/g1/motions.json": "d91a5660bf6bf682679ed16f136cf966dcfcddbfb49ad421e714f9dba7809048",
+    "assets/mujobots/robots/g1/motions/backward.csv": "ff75c6d2315035cb734451129b7c1dc556db5602613404bb077d51d3ca3779d5",
+    "assets/mujobots/robots/g1/motions/dribble.csv": "b3bb5ed696ce9a173f619abcfd9ef4c8a655b2360e74a1ffbcd84a8d8ce70a1f",
+    "assets/mujobots/robots/g1/motions/left.csv": "59b900b9fcfeafb2d6f70dcdf94e379fc90d7ea043d22069120d4f57bbcf4ea1",
+    "assets/mujobots/robots/g1/motions/right.csv": "dd0b0f35128ac4779ef2dd0b2eb602271153373d5bf147ada2bbbc0b78035130",
+    "assets/mujobots/robots/g1/motions/stand.csv": "64c21c8b99d5e5aaeaca3888be61c40ab27f90b61c5b8686b6b0512ebb87e8c6",
+    "assets/mujobots/robots/g1/motions/turn_left.csv": "343e95f6702fef6c7e4ca39d7c652ec47a6b979917a214f71dc7a2ea82f80e9e",
+    "assets/mujobots/robots/g1/motions/turn_right.csv": "704493c205e00ba95c73f09e705c08d4dac0c440316ec8431c9f8771331ca65c",
+    "assets/mujobots/robots/g1/motions/walk.csv": "a5d5f2414d9cc9e66be125582650d865a97319c0b4a3a485ea5e6d4d29668996",
+    "assets/mujobots/robots/g1/policies/model_decoder.onnx": "c7241a123eaa36b5d64bad19540efde93cac1ad443bd4572fd12ca99898118ed",
+    "assets/mujobots/robots/g1/policies/model_encoder.onnx": "013ab0287236aa2721e13f1e936d699db982302d0de0bfcdae76d5c3245362d3",
+    "assets/mujobots/robots/g1/profile.json": "36c9d63bfc4c8a3365948de8edc68c8b0f46c2433d776ef9affc125a1737b3a6",
+    "assets/mujobots/robots/g1/robot.json": "a721c991aaf35e0e0836a673f73ac672cf849160f2cddd9775ef1b90f1d14f40",
+    "assets/mujobots/robots/g1/visuals.json": "521ac44b2e4d294bebfbfa7b245257a88acdd2b21fbd761e1cfdc9201dc41f37",
+    "assets/mujobots/robots/g1/visuals/00_pelvis_pelvis.rvmesh": "524d9ae9dc1ca8c69438d4a8e17aff2302e797c4284658f66dc7e5ec3ba647b7",
+    "assets/mujobots/robots/g1/visuals/01_pelvis_pelvis_contour_link.rvmesh": "a0573d5bf1f564a11e2068fa3221c3585f850348b924d5a11882c02eef6abdad",
+    "assets/mujobots/robots/g1/visuals/02_left_hip_pitch_link_left_hip_pitch_link.rvmesh": "637f6a87d645dde543f3841e85697b592be85654087eb3e123a891dc41f0faa9",
+    "assets/mujobots/robots/g1/visuals/03_left_hip_roll_link_left_hip_roll_link.rvmesh": "6315f623aa50c5153307d43decc4d7afa501e5dcaf170915ca2388ec79579938",
+    "assets/mujobots/robots/g1/visuals/04_left_hip_yaw_link_left_hip_yaw_link.rvmesh": "f9ac91ef825ab9f7b655aa09c34e9ce759b9bf1cb3e8923035fc3f64ed2452fb",
+    "assets/mujobots/robots/g1/visuals/05_left_knee_link_left_knee_link.rvmesh": "815ddf7e9534fb7c4efd1f8406498bbfd3cdf944c0d6ef5f01cb62e26cded45f",
+    "assets/mujobots/robots/g1/visuals/06_left_ankle_pitch_link_left_ankle_pitch_link.rvmesh": "d565c1f6839aa6f5b510b345d3e7be3904e96067a6f4668941490ac7dbfe0c7a",
+    "assets/mujobots/robots/g1/visuals/07_left_ankle_roll_link_left_ankle_roll_link.rvmesh": "7fc12da007c0d807f4e9594fe78a2454c0469a182562d13a55611eeb0a6a0415",
+    "assets/mujobots/robots/g1/visuals/08_right_hip_pitch_link_right_hip_pitch_link.rvmesh": "02962acc36dedee22ad489c32f8516dcfdd318622715f6cd90fb8316118abf65",
+    "assets/mujobots/robots/g1/visuals/09_right_hip_roll_link_right_hip_roll_link.rvmesh": "61f0f1c9a67e397ff76dd849ba4dc15fe7ebcfa2e8dcc4993d39d1b35a818cf0",
+    "assets/mujobots/robots/g1/visuals/10_right_hip_yaw_link_right_hip_yaw_link.rvmesh": "415c8022d03cce6d76707ebc2a39ccac30225c8b43b33a43f2d24f4b4c150e77",
+    "assets/mujobots/robots/g1/visuals/11_right_knee_link_right_knee_link.rvmesh": "1f825dcd43069bce3bedb9b5274cfaf453e78eb61be188ce0b0d9dffd18574df",
+    "assets/mujobots/robots/g1/visuals/12_right_ankle_pitch_link_right_ankle_pitch_link.rvmesh": "75fb4ee925805b7018cc88e2d50ea0f50a455c0e027021cced6ab70e83e39d4d",
+    "assets/mujobots/robots/g1/visuals/13_right_ankle_roll_link_right_ankle_roll_link.rvmesh": "9c6f203addb60b43a50812eac476cd1807b0ffc5df136f376fb67f1c5aa31cb0",
+    "assets/mujobots/robots/g1/visuals/14_waist_yaw_link_waist_yaw_link.rvmesh": "e06b8d4b1b6e0a518e8553c3bc2bf00d99e2422d5d8196770416f05817429f40",
+    "assets/mujobots/robots/g1/visuals/15_waist_roll_link_waist_roll_link.rvmesh": "253254c792e149c2462d83851738f7816b4fca34c47d2f1e3c5a1c1ee99c0ad0",
+    "assets/mujobots/robots/g1/visuals/16_torso_link_torso_link.rvmesh": "52e7e0db7a5214cfe182d3dd7f81d5e4f4af438e782927215d3f2782733e2d46",
+    "assets/mujobots/robots/g1/visuals/17_torso_link_logo_link.rvmesh": "0e68a9b4b173b3c44ec47290ae8f56fe43b64cf73146f9b07d76016092930f65",
+    "assets/mujobots/robots/g1/visuals/18_torso_link_head_link.rvmesh": "802c7cfc51a066a8b0253cbd6b7e513a2282a803e4a75546fd4b6b6cb24b2812",
+    "assets/mujobots/robots/g1/visuals/19_torso_link_waist_support_link.rvmesh": "df5f4da3b6ba33f8fbc323ffdc952b098f8f78ac7a2cb71b4ca56d4b20d17484",
+    "assets/mujobots/robots/g1/visuals/20_left_shoulder_pitch_link_left_shoulder_pitch_link.rvmesh": "4daa56181c3a0960dc93488d31351c9302ec51a75509a87de9a287633dae6a07",
+    "assets/mujobots/robots/g1/visuals/21_left_shoulder_roll_link_left_shoulder_roll_link.rvmesh": "81f9837146ebecac14382cf732cbfac0302ac4c15b34b1bce993d549a7693356",
+    "assets/mujobots/robots/g1/visuals/22_left_shoulder_yaw_link_left_shoulder_yaw_link.rvmesh": "5a3d821d167c1780b159bf8861373f27b00cf28e1df29dcd7283a5404be388d3",
+    "assets/mujobots/robots/g1/visuals/23_left_elbow_link_left_elbow_link.rvmesh": "3bb66df8c4a54b9ab55dd7f8f43d9b683b0964425fdc78d8db8c234d63bc7d34",
+    "assets/mujobots/robots/g1/visuals/24_left_wrist_roll_link_left_wrist_roll_link.rvmesh": "d8b8c950b9ecb8557ef4d2c6db2421a6c147503047e41dd7b9058d7f3ebcbc4c",
+    "assets/mujobots/robots/g1/visuals/25_left_wrist_pitch_link_left_wrist_pitch_link.rvmesh": "1a65512c7dafabfde3e9b779c0b278327000e96ab6c6c89ea0bb6d47a403b786",
+    "assets/mujobots/robots/g1/visuals/26_left_wrist_yaw_link_left_wrist_yaw_link.rvmesh": "d931eb51fdf5178aef7742d44c1fb60466746d1a08b2928aa888910972096b4b",
+    "assets/mujobots/robots/g1/visuals/27_left_wrist_yaw_link_left_rubber_hand.rvmesh": "1250c0f7708ae4d21c62304d63a3537a8e552bd631abb9047790f7db32856acd",
+    "assets/mujobots/robots/g1/visuals/28_right_shoulder_pitch_link_right_shoulder_pitch_link.rvmesh": "89da902d9b4adf025ca46a8f1d0861217135380fcdcfa71dc78ad8d412220acb",
+    "assets/mujobots/robots/g1/visuals/29_right_shoulder_roll_link_right_shoulder_roll_link.rvmesh": "33286c493589bcea28b07373fc6bb6d8604823db49e98dda8f0ddd4475b38303",
+    "assets/mujobots/robots/g1/visuals/30_right_shoulder_yaw_link_right_shoulder_yaw_link.rvmesh": "4a2cf0742327179cdd3e822c0b310a0ba5198224f4938ed1e2fbcc135ff471da",
+    "assets/mujobots/robots/g1/visuals/31_right_elbow_link_right_elbow_link.rvmesh": "e7be0f6200e39206e42dd6c33db5587ea7422bd1cb5227796a198a640669490b",
+    "assets/mujobots/robots/g1/visuals/32_right_wrist_roll_link_right_wrist_roll_link.rvmesh": "aa6a877a5ca46b64d02413f7396d9d6a03e77f90790e4367269a139f149bdf3a",
+    "assets/mujobots/robots/g1/visuals/33_right_wrist_pitch_link_right_wrist_pitch_link.rvmesh": "5fa14f36b12ae1dfa33b298b906060bc819275e88060c3e77aea8475462a97d1",
+    "assets/mujobots/robots/g1/visuals/34_right_wrist_yaw_link_right_wrist_yaw_link.rvmesh": "2c56d1d1530106487bc0a2eec52d5cff18b87fe351cfe2523cf6ef30cd341309",
+    "assets/mujobots/robots/g1/visuals/35_right_wrist_yaw_link_right_rubber_hand.rvmesh": "3378e4ed7f5c84924c057bbd1d3b337e31004cddaa24de7367b5e84d92635f97"
+  }
+}

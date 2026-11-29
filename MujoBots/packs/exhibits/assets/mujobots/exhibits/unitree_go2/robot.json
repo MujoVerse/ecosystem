@@ -1,0 +1,377 @@
+{
+ "format": "mujobots-exhibit",
+ "version": 1,
+ "id": "unitree_go2",
+ "name": "Unitree Go2",
+ "nameZh": "宇树 Go2",
+ "maker": "Unitree Robotics",
+ "year": 2023,
+ "category": "quadruped",
+ "dof": 12,
+ "heightMetres": 0.381,
+ "blurb": "A consumer and research quadruped robot from Unitree, successor to the Go1.",
+ "blurbZh": "宇树推出的消费级与科研用四足机器人，是 Go1 的后继型号。",
+ "licenseSpdx": "BSD-3-Clause",
+ "licenseFile": "LICENSE",
+ "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/unitree_go2",
+ "sourceCommit": "98a70c569c4c1b6da467a20012f766ee1f8dc521",
+ "sourceModel": "mujoco_menagerie/unitree_go2/go2.xml",
+ "sourceModelSha256": "50adb09a4365293e2acdaf2010ae35a82b0f09fea18ae51806fef91e310ed04a",
+ "coordinateTransform": "MuJoCo (x,y,z) -> Minecraft (x,z,-y); link poses relative to root",
+ "bodies": [
+  "base",
+  "FL_hip",
+  "FL_thigh",
+  "FL_calf",
+  "FR_hip",
+  "FR_thigh",
+  "FR_calf",
+  "RL_hip",
+  "RL_thigh",
+  "RL_calf",
+  "RR_hip",
+  "RR_thigh",
+  "RR_calf"
+ ],
+ "meshes": [
+  {
+   "body": "base",
+   "resource": "meshes/00_base.rvmesh",
+   "color": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "base",
+   "resource": "meshes/01_base.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "base",
+   "resource": "meshes/02_base.rvmesh",
+   "color": [
+    0.672,
+    0.692,
+    0.774,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "FL_hip",
+   "resource": "meshes/03_fl_hip.rvmesh",
+   "color": [
+    0.9,
+    0.95,
+    0.95,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "FL_hip",
+   "resource": "meshes/04_fl_hip.rvmesh",
+   "color": [
+    0.672,
+    0.692,
+    0.774,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "FL_thigh",
+   "resource": "meshes/05_fl_thigh.rvmesh",
+   "color": [
+    0.9,
+    0.95,
+    0.95,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "FL_thigh",
+   "resource": "meshes/06_fl_thigh.rvmesh",
+   "color": [
+    0.672,
+    0.692,
+    0.774,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "FL_calf",
+   "resource": "meshes/07_fl_calf.rvmesh",
+   "color": [
+    0.672,
+    0.692,
+    0.774,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "FL_calf",
+   "resource": "meshes/08_fl_calf.rvmesh",
+   "color": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "FR_hip",
+   "resource": "meshes/09_fr_hip.rvmesh",
+   "color": [
+    0.9,
+    0.95,
+    0.95,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "FR_hip",
+   "resource": "meshes/10_fr_hip.rvmesh",
+   "color": [
+    0.672,
+    0.692,
+    0.774,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "FR_thigh",
+   "resource": "meshes/11_fr_thigh.rvmesh",
+   "color": [
+    0.9,
+    0.95,
+    0.95,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "FR_thigh",
+   "resource": "meshes/12_fr_thigh.rvmesh",
+   "color": [
+    0.672,
+    0.692,
+    0.774,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "FR_calf",
+   "resource": "meshes/13_fr_calf.rvmesh",
+   "color": [
+    0.672,
+    0.692,
+    0.774,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "FR_calf",
+   "resource": "meshes/14_fr_calf.rvmesh",
+   "color": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "RL_hip",
+   "resource": "meshes/15_rl_hip.rvmesh",
+   "color": [
+    0.9,
+    0.95,
+    0.95,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "RL_hip",
+   "resource": "meshes/16_rl_hip.rvmesh",
+   "color": [
+    0.672,
+    0.692,
+    0.774,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "RL_thigh",
+   "resource": "meshes/17_rl_thigh.rvmesh",
+   "color": [
+    0.9,
+    0.95,
+    0.95,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "RL_thigh",
+   "resource": "meshes/18_rl_thigh.rvmesh",
+   "color": [
+    0.672,
+    0.692,
+    0.774,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "RL_calf",
+   "resource": "meshes/19_rl_calf.rvmesh",
+   "color": [
+    0.672,
+    0.692,
+    0.774,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "RL_calf",
+   "resource": "meshes/20_rl_calf.rvmesh",
+   "color": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "RR_hip",
+   "resource": "meshes/21_rr_hip.rvmesh",
+   "color": [
+    0.9,
+    0.95,
+    0.95,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "RR_hip",
+   "resource": "meshes/22_rr_hip.rvmesh",
+   "color": [
+    0.672,
+    0.692,
+    0.774,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "RR_thigh",
+   "resource": "meshes/23_rr_thigh.rvmesh",
+   "color": [
+    0.9,
+    0.95,
+    0.95,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "RR_thigh",
+   "resource": "meshes/24_rr_thigh.rvmesh",
+   "color": [
+    0.672,
+    0.692,
+    0.774,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "RR_calf",
+   "resource": "meshes/25_rr_calf.rvmesh",
+   "color": [
+    0.672,
+    0.692,
+    0.774,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "RR_calf",
+   "resource": "meshes/26_rr_calf.rvmesh",
+   "color": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  }
+ ],
+ "clips": {
+  "pose": {
+   "resource": "clips/pose.rmr",
+   "kind": "pose",
+   "frames": 1,
+   "fps": 1.0,
+   "loop": true,
+   "label": "pose"
+  }
+ },
+ "defaultClip": "pose",
+ "statistics": {
+  "vertices": 41238,
+  "triangles": 35972
+ }
+}

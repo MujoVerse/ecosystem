@@ -1,0 +1,153 @@
+{
+  "stand": {
+    "source": "SONIC default_angles, static reference"
+  },
+  "walk": {
+    "source": "ARDY-G1 unchanged text-conditioned generation",
+    "prompt": "A person walks slowly forward.",
+    "seed": 1,
+    "source_fps": 25,
+    "resampled_fps": 50,
+    "selected_frames_50hz": [
+      268,
+      356
+    ],
+    "nominal_speed": 0.3773991357
+  },
+  "backward": {
+    "source": "ARDY-G1 unchanged model",
+    "source_clip": "backward_seed1.npz",
+    "selected_frames_50hz": [
+      220,
+      288
+    ],
+    "transforms": "rootxy origin removed; root yaw removed framewise to retain fixed body heading; joint angles unchanged",
+    "physical_probe": {
+      "valid": true,
+      "minimum_upright": 0.9939767336606382,
+      "final_root": [
+        -4.490841856711771,
+        0.08244458095615506,
+        0.7474232824739215
+      ],
+      "duration": 10.56,
+      "numerical_warning_counts": {
+        "BADQPOS": 0,
+        "BADQVEL": 0,
+        "BADQACC": 0,
+        "BADCTRL": 0
+      }
+    }
+  },
+  "left": {
+    "source": "ARDY-G1 unchanged model",
+    "source_clip": "left_seed1.npz",
+    "selected_frames_50hz": [
+      173,
+      236
+    ],
+    "transforms": "rootxy origin removed; root yaw removed framewise to retain fixed body heading; joint angles unchanged",
+    "physical_probe": {
+      "valid": true,
+      "minimum_upright": 0.9960075575107437,
+      "final_root": [
+        -1.222351618472876,
+        3.9988723113201616,
+        0.7544005281795849
+      ],
+      "duration": 9.96,
+      "numerical_warning_counts": {
+        "BADQPOS": 0,
+        "BADQVEL": 0,
+        "BADQACC": 0,
+        "BADCTRL": 0
+      }
+    }
+  },
+  "right": {
+    "source": "ARDY-G1 unchanged model",
+    "source_clip": "right_seed1.npz",
+    "selected_frames_50hz": [
+      159,
+      224
+    ],
+    "transforms": "rootxy origin removed; root yaw removed framewise to retain fixed body heading; joint angles unchanged",
+    "physical_probe": {
+      "valid": true,
+      "minimum_upright": 0.9956358496881426,
+      "final_root": [
+        -0.5392743923996501,
+        -4.95375846184842,
+        0.7365489297086509
+      ],
+      "duration": 10.200000000000001,
+      "numerical_warning_counts": {
+        "BADQPOS": 0,
+        "BADQVEL": 0,
+        "BADQACC": 0,
+        "BADCTRL": 0
+      }
+    }
+  },
+  "turn_left": {
+    "source": "ARDY-G1 unchanged model",
+    "source_clip": "turn_seed1.npz",
+    "selected_frames_50hz": [
+      0,
+      248
+    ],
+    "transforms": "rootxy origin removed; root yaw removed framewise; body joints unchanged; requested heading integrated at runtime",
+    "physical_probe": {
+      "valid": true,
+      "minimum_upright": 0.996000509217412,
+      "final_root": [
+        0.05997531594962488,
+        0.03221871651552222,
+        0.7771781056484055
+      ],
+      "duration": 12.0,
+      "numerical_warning_counts": {
+        "BADQPOS": 0,
+        "BADQVEL": 0,
+        "BADQACC": 0,
+        "BADCTRL": 0
+      }
+    },
+    "probe_limit": "Python3.3.7 upright and translation only; actual turn angle requires Java native validation"
+  },
+  "turn_right": {
+    "source": "ARDY-G1 unchanged model",
+    "source_clip": "turn_seed0.npz",
+    "selected_frames_50hz": [
+      0,
+      234
+    ],
+    "transforms": "rootxy origin removed; root yaw removed framewise; body joints unchanged; requested heading integrated at runtime",
+    "physical_probe": {
+      "valid": true,
+      "minimum_upright": 0.9921245034169273,
+      "final_root": [
+        0.2064725508686507,
+        -0.08779238932563233,
+        0.7772198193472468
+      ],
+      "duration": 12.0,
+      "numerical_warning_counts": {
+        "BADQPOS": 0,
+        "BADQVEL": 0,
+        "BADQACC": 0,
+        "BADCTRL": 0
+      }
+    },
+    "probe_limit": "Python3.3.7 upright and translation only; actual turn angle requires Java native validation"
+  },
+  "dribble": {
+    "source": "derived from the selected ARDY-G1 walk, not a newly trained model",
+    "source_walk_sha256": "a5d5f2414d9cc9e66be125582650d865a97319c0b4a3a485ea5e6d4d29668996",
+    "transform": "q_joints = cycle_mean + 0.5 * (walk_joints-cycle_mean); root XYZ retained; root yaw removed framewise with tilt retained; 88-frame cadence retained",
+    "alpha": 0.5,
+    "nominalSpeed": 0.19,
+    "candidate_probe": "SuperMimic/g1-generalist-baseline/reports/20261109_shortstride_probe",
+    "probe_scope": "20s stand-to-walk Python MuJoCo3.3.7, two ball offsets, numerically valid and upright; open-loop probe does not pass complete dribble acceptance"
+  }
+}

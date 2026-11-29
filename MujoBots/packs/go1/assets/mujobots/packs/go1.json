@@ -1,0 +1,135 @@
+{
+  "format": 1,
+  "id": "go1",
+  "version": "1.0.0",
+  "name": {
+    "en": "MujoBots Unitree Go1 Robot Pack",
+    "zh": "宇树 Go1 机器狗"
+  },
+  "robots": [
+    {
+      "id": "unitree_go1",
+      "kind": "policy",
+      "root": "robots/unitree_go1/"
+    }
+  ],
+  "exhibits": [],
+  "files": [
+    {
+      "glob": "robots/unitree_go1/meshes/trunk.stl",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/unitree_go1/MODEL-LICENSE",
+      "holder": "Unitree Robotics",
+      "source": "https://github.com/google-deepmind/mujoco_menagerie",
+      "commit": "98a70c569c4c1b6da467a20012f766ee1f8dc521"
+    },
+    {
+      "glob": "robots/unitree_go1/meshes/hip.stl",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/unitree_go1/MODEL-LICENSE",
+      "holder": "Unitree Robotics",
+      "source": "https://github.com/google-deepmind/mujoco_menagerie",
+      "commit": "98a70c569c4c1b6da467a20012f766ee1f8dc521"
+    },
+    {
+      "glob": "robots/unitree_go1/meshes/thigh_mirror.stl",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/unitree_go1/MODEL-LICENSE",
+      "holder": "Unitree Robotics",
+      "source": "https://github.com/google-deepmind/mujoco_menagerie",
+      "commit": "98a70c569c4c1b6da467a20012f766ee1f8dc521"
+    },
+    {
+      "glob": "robots/unitree_go1/meshes/calf.stl",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/unitree_go1/MODEL-LICENSE",
+      "holder": "Unitree Robotics",
+      "source": "https://github.com/google-deepmind/mujoco_menagerie",
+      "commit": "98a70c569c4c1b6da467a20012f766ee1f8dc521"
+    },
+    {
+      "glob": "robots/unitree_go1/meshes/thigh.stl",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/unitree_go1/MODEL-LICENSE",
+      "holder": "Unitree Robotics",
+      "source": "https://github.com/google-deepmind/mujoco_menagerie",
+      "commit": "98a70c569c4c1b6da467a20012f766ee1f8dc521"
+    },
+    {
+      "glob": "robots/unitree_go1/visuals/**",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/unitree_go1/MODEL-LICENSE",
+      "holder": "Unitree Robotics"
+    },
+    {
+      "glob": "robots/unitree_go1/MODEL-LICENSE",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/unitree_go1/MODEL-LICENSE",
+      "holder": "Unitree Robotics"
+    },
+    {
+      "glob": "robots/unitree_go1/model.xml",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/unitree_go1/MODEL-NOTICE",
+      "holder": "Unitree Robotics / Google LLC / MujoVerse contributors"
+    },
+    {
+      "glob": "robots/unitree_go1/MODEL-NOTICE",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/unitree_go1/MODEL-NOTICE",
+      "holder": "Unitree Robotics / Google LLC / MujoVerse contributors"
+    },
+    {
+      "glob": "robots/unitree_go1/LICENSE",
+      "spdx": "Apache-2.0",
+      "notice": "robots/unitree_go1/LICENSE",
+      "holder": "Google LLC / MujoVerse contributors"
+    },
+    {
+      "glob": "robots/unitree_go1/PLAYGROUND-LICENSE",
+      "spdx": "Apache-2.0",
+      "notice": "robots/unitree_go1/LICENSE",
+      "holder": "Google LLC / MujoVerse contributors"
+    },
+    {
+      "glob": "robots/unitree_go1/policy.json",
+      "spdx": "Apache-2.0",
+      "notice": "robots/unitree_go1/LICENSE",
+      "holder": "Google LLC / MujoVerse contributors"
+    },
+    {
+      "glob": "robots/unitree_go1/policy.onnx",
+      "spdx": "Apache-2.0",
+      "notice": "robots/unitree_go1/LICENSE",
+      "holder": "Google LLC / MujoVerse contributors"
+    },
+    {
+      "glob": "robots/unitree_go1/robot.json",
+      "spdx": "Apache-2.0",
+      "notice": "robots/unitree_go1/LICENSE",
+      "holder": "Google LLC / MujoVerse contributors"
+    },
+    {
+      "glob": "robots/unitree_go1/visuals.json",
+      "spdx": "Apache-2.0",
+      "notice": "robots/unitree_go1/LICENSE",
+      "holder": "Google LLC / MujoVerse contributors"
+    },
+    {
+      "glob": "packs/**",
+      "spdx": "Apache-2.0",
+      "notice": "packs/LICENSE",
+      "holder": "MujoVerse contributors"
+    }
+  ],
+  "provenance": "provenance.json",
+  "license": "Apache-2.0",
+  "fabric": {
+    "id": "mujobots_go1",
+    "depends": {
+      "mujobots": "=0.5.1-rc.1",
+      "mujobots_onnxruntime": "=1.31.1-mvrc.1",
+      "fabricloader": ">=0.16.10"
+    }
+  }
+}

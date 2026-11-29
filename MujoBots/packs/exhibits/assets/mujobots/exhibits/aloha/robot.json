@@ -1,0 +1,282 @@
+{
+ "format": "mujobots-exhibit",
+ "version": 1,
+ "id": "aloha",
+ "name": "ALOHA 2",
+ "nameZh": "ALOHA 2 双臂平台",
+ "maker": "Google DeepMind & Trossen Robotics",
+ "year": 2024,
+ "category": "arm",
+ "dof": 16,
+ "heightMetres": 0.41,
+ "blurb": "A low-cost bimanual teleoperation platform built from two ViperX 300 arms for robot-learning research.",
+ "blurbZh": "由两台 ViperX 300 机械臂组成的低成本双臂遥操作平台，用于机器人学习研究。",
+ "licenseSpdx": "BSD-3-Clause",
+ "licenseFile": "LICENSE",
+ "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/aloha",
+ "sourceCommit": "98a70c569c4c1b6da467a20012f766ee1f8dc521",
+ "sourceModel": "mujoco_menagerie/aloha/aloha.xml",
+ "sourceModelSha256": "e4810a8ada3aeb7c245d524327e803657e9c8c980386041a6fef2c2ed99fe5bf",
+ "coordinateTransform": "MuJoCo (x,y,z) -> Minecraft (x,z,-y); link poses relative to root",
+ "bodies": [
+  "left/base_link",
+  "left/shoulder_link",
+  "left/upper_arm_link",
+  "left/upper_forearm_link",
+  "left/lower_forearm_link",
+  "left/wrist_link",
+  "left/gripper_base",
+  "left/left_finger_link",
+  "left/right_finger_link",
+  "right/base_link",
+  "right/shoulder_link",
+  "right/upper_arm_link",
+  "right/upper_forearm_link",
+  "right/lower_forearm_link",
+  "right/wrist_link",
+  "right/gripper_base",
+  "right/left_finger_link",
+  "right/right_finger_link"
+ ],
+ "meshes": [
+  {
+   "body": "left/base_link",
+   "resource": "meshes/00_left_base_link.rvmesh",
+   "color": [
+    0.15,
+    0.15,
+    0.15,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "left/shoulder_link",
+   "resource": "meshes/01_left_shoulder_link.rvmesh",
+   "color": [
+    0.15,
+    0.15,
+    0.15,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "left/upper_arm_link",
+   "resource": "meshes/02_left_upper_arm_link.rvmesh",
+   "color": [
+    0.15,
+    0.15,
+    0.15,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "left/upper_forearm_link",
+   "resource": "meshes/03_left_upper_forearm_link.rvmesh",
+   "color": [
+    0.15,
+    0.15,
+    0.15,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "left/lower_forearm_link",
+   "resource": "meshes/04_left_lower_forearm_link.rvmesh",
+   "color": [
+    0.15,
+    0.15,
+    0.15,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "left/wrist_link",
+   "resource": "meshes/05_left_wrist_link.rvmesh",
+   "color": [
+    0.15,
+    0.15,
+    0.15,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "left/gripper_base",
+   "resource": "meshes/06_left_gripper_base.rvmesh",
+   "color": [
+    0.15,
+    0.15,
+    0.15,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "left/left_finger_link",
+   "resource": "meshes/07_left_left_finger_link.rvmesh",
+   "color": [
+    0.15,
+    0.15,
+    0.15,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "left/right_finger_link",
+   "resource": "meshes/08_left_right_finger_link.rvmesh",
+   "color": [
+    0.15,
+    0.15,
+    0.15,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "right/base_link",
+   "resource": "meshes/09_right_base_link.rvmesh",
+   "color": [
+    0.15,
+    0.15,
+    0.15,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "right/shoulder_link",
+   "resource": "meshes/10_right_shoulder_link.rvmesh",
+   "color": [
+    0.15,
+    0.15,
+    0.15,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "right/upper_arm_link",
+   "resource": "meshes/11_right_upper_arm_link.rvmesh",
+   "color": [
+    0.15,
+    0.15,
+    0.15,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "right/upper_forearm_link",
+   "resource": "meshes/12_right_upper_forearm_link.rvmesh",
+   "color": [
+    0.15,
+    0.15,
+    0.15,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "right/lower_forearm_link",
+   "resource": "meshes/13_right_lower_forearm_link.rvmesh",
+   "color": [
+    0.15,
+    0.15,
+    0.15,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "right/wrist_link",
+   "resource": "meshes/14_right_wrist_link.rvmesh",
+   "color": [
+    0.15,
+    0.15,
+    0.15,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "right/gripper_base",
+   "resource": "meshes/15_right_gripper_base.rvmesh",
+   "color": [
+    0.15,
+    0.15,
+    0.15,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "right/left_finger_link",
+   "resource": "meshes/16_right_left_finger_link.rvmesh",
+   "color": [
+    0.15,
+    0.15,
+    0.15,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "right/right_finger_link",
+   "resource": "meshes/17_right_right_finger_link.rvmesh",
+   "color": [
+    0.15,
+    0.15,
+    0.15,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  }
+ ],
+ "clips": {
+  "sweep": {
+   "resource": "clips/sweep.rmr",
+   "kind": "sweep",
+   "frames": 160,
+   "fps": 20.0,
+   "loop": true,
+   "label": "sweep"
+  },
+  "pose": {
+   "resource": "clips/pose.rmr",
+   "kind": "pose",
+   "frames": 1,
+   "fps": 1.0,
+   "loop": true,
+   "label": "pose"
+  }
+ },
+ "defaultClip": "sweep",
+ "statistics": {
+  "vertices": 45770,
+  "triangles": 39140
+ }
+}

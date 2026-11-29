@@ -1,0 +1,481 @@
+{
+  "format": 1,
+  "coordinates": "MuJoCo body-local metres, before RVM1 (x,z,-y) conversion; +X front, +Y left, +Z up at zero joint pose",
+  "selection": "Ordered, first match wins. Plane interiors use dot(normal, position) >= offset. Normal tests use the original triangle normal. Cylinders are 64-sided inscribed polygons; radius is [inner, outer]. Triangles are clipped on their original surface, with no added geometry. Rounded rectangles are inscribed arc polygons extruded along the perpendicular axis; size is [width,height] in the supplied orthonormal axes.",
+  "excludeMeshes": [
+    "K1logo"
+  ],
+  "defaultMaterial": "K1Graphite",
+  "materials": {
+    "K1Silver": {
+      "color": [
+        0.8,
+        0.81,
+        0.82,
+        1
+      ],
+      "metallic": 0.55,
+      "smoothness": 0.55
+    },
+    "K1Graphite": {
+      "color": [
+        0.16,
+        0.17,
+        0.18,
+        1
+      ],
+      "metallic": 0.25,
+      "smoothness": 0.4
+    },
+    "K1EarDisc": {
+      "color": [
+        0.3,
+        0.31,
+        0.33,
+        1
+      ],
+      "metallic": 0.3,
+      "smoothness": 0.45
+    },
+    "K1Visor": {
+      "color": [
+        0.03,
+        0.032,
+        0.035,
+        1
+      ],
+      "metallic": 0.05,
+      "smoothness": 0.5
+    },
+    "K1Rubber": {
+      "color": [
+        0.05,
+        0.05,
+        0.055,
+        1
+      ],
+      "metallic": 0.0,
+      "smoothness": 0.2
+    },
+    "K1Accent": {
+      "color": [
+        0.95,
+        0.55,
+        0.12,
+        1
+      ],
+      "metallic": 0.0,
+      "smoothness": 0.5
+    }
+  },
+  "bodies": {
+    "trunk": {
+      "material": "K1Silver",
+      "rules": [
+        {
+          "name": "pelvis below shell",
+          "material": "K1Graphite",
+          "planes": [
+            {
+              "normal": [
+                0,
+                0,
+                -1
+              ],
+              "offset": 0.008
+            }
+          ]
+        },
+        {
+          "name": "neck collar on torso top",
+          "material": "K1Visor",
+          "planes": [
+            {
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "offset": 0.205
+            }
+          ],
+          "cylinder": {
+            "axis": [
+              0,
+              0,
+              1
+            ],
+            "center": [
+              0.0056,
+              0,
+              0
+            ],
+            "radius": [
+              0,
+              0.045
+            ]
+          }
+        }
+      ]
+    },
+    "aahead_yaw_link": {
+      "material": "K1Graphite"
+    },
+    "aahead_pitch_link": {
+      "material": "K1Graphite",
+      "rules": [
+        {
+          "name": "left ear disc",
+          "material": "K1EarDisc",
+          "normal": {
+            "direction": [
+              0,
+              1,
+              0
+            ],
+            "minDot": 0.65
+          },
+          "planes": [
+            {
+              "normal": [
+                0,
+                1,
+                0
+              ],
+              "offset": 0.07
+            }
+          ],
+          "cylinder": {
+            "axis": [
+              0,
+              1,
+              0
+            ],
+            "center": [
+              -0.003,
+              0,
+              0.081
+            ],
+            "radius": [
+              0,
+              0.028
+            ]
+          }
+        },
+        {
+          "name": "right ear disc",
+          "material": "K1EarDisc",
+          "normal": {
+            "direction": [
+              0,
+              -1,
+              0
+            ],
+            "minDot": 0.65
+          },
+          "planes": [
+            {
+              "normal": [
+                0,
+                -1,
+                0
+              ],
+              "offset": 0.07
+            }
+          ],
+          "cylinder": {
+            "axis": [
+              0,
+              1,
+              0
+            ],
+            "center": [
+              -0.003,
+              0,
+              0.081
+            ],
+            "radius": [
+              0,
+              0.028
+            ]
+          }
+        },
+        {
+          "name": "approximate front plate; source shell has no distinct plate seam",
+          "material": "K1Visor",
+          "normal": {
+            "direction": [
+              1,
+              0,
+              0
+            ],
+            "minDot": 0.45
+          },
+          "planes": [
+            {
+              "normal": [
+                1,
+                0,
+                0
+              ],
+              "offset": 0.05
+            }
+          ],
+          "roundedRectangle": {
+            "center": [
+              0,
+              0,
+              0.085
+            ],
+            "axes": [
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ],
+            "size": [
+              0.112,
+              0.0756
+            ],
+            "radius": 0.018,
+            "segmentsPerCorner": 16
+          }
+        }
+      ]
+    },
+    "aaleft_shoulder_pitch_link": {
+      "material": "K1Graphite"
+    },
+    "aaright_shoulder_pitch_link": {
+      "material": "K1Graphite"
+    },
+    "left_shoulder_roll_link": {
+      "material": "K1Graphite",
+      "rules": [
+        {
+          "name": "visible outward shoulder cap ring",
+          "material": "K1Accent",
+          "normal": {
+            "direction": [
+              1,
+              0,
+              0
+            ],
+            "minDot": 0.2
+          },
+          "planes": [
+            {
+              "normal": [
+                1,
+                0,
+                0
+              ],
+              "offset": 0.023
+            }
+          ],
+          "cylinder": {
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "radius": [
+              0.023,
+              0.029
+            ]
+          }
+        }
+      ]
+    },
+    "right_shoulder_roll_link": {
+      "material": "K1Graphite",
+      "rules": [
+        {
+          "name": "visible outward shoulder cap ring",
+          "material": "K1Accent",
+          "normal": {
+            "direction": [
+              1,
+              0,
+              0
+            ],
+            "minDot": 0.2
+          },
+          "planes": [
+            {
+              "normal": [
+                1,
+                0,
+                0
+              ],
+              "offset": 0.023
+            }
+          ],
+          "cylinder": {
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "radius": [
+              0.023,
+              0.029
+            ]
+          }
+        }
+      ]
+    },
+    "left_elbow_pitch_link": {
+      "material": "K1Graphite"
+    },
+    "right_elbow_pitch_link": {
+      "material": "K1Graphite"
+    },
+    "left_elbow_yaw_link": {
+      "material": "K1Graphite"
+    },
+    "right_elbow_yaw_link": {
+      "material": "K1Graphite"
+    },
+    "left_hip_pitch_link": {
+      "material": "K1Graphite"
+    },
+    "right_hip_pitch_link": {
+      "material": "K1Graphite"
+    },
+    "left_hip_roll_link": {
+      "rules": [
+        {
+          "name": "front hip cap ring",
+          "material": "K1Accent",
+          "normal": {
+            "direction": [
+              1,
+              0,
+              0
+            ],
+            "minDot": 0.1
+          },
+          "planes": [
+            {
+              "normal": [
+                1,
+                0,
+                0
+              ],
+              "offset": 0.022
+            }
+          ],
+          "cylinder": {
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "center": [
+              0,
+              0,
+              -0.006
+            ],
+            "radius": [
+              0.022,
+              0.028
+            ]
+          }
+        }
+      ]
+    },
+    "right_hip_roll_link": {
+      "rules": [
+        {
+          "name": "front hip cap ring",
+          "material": "K1Accent",
+          "normal": {
+            "direction": [
+              1,
+              0,
+              0
+            ],
+            "minDot": 0.1
+          },
+          "planes": [
+            {
+              "normal": [
+                1,
+                0,
+                0
+              ],
+              "offset": 0.022
+            }
+          ],
+          "cylinder": {
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "center": [
+              0,
+              0,
+              -0.006
+            ],
+            "radius": [
+              0.022,
+              0.028
+            ]
+          }
+        }
+      ]
+    },
+    "left_hip_yaw_link": {
+      "material": "K1Graphite"
+    },
+    "right_hip_yaw_link": {
+      "material": "K1Graphite"
+    },
+    "left_knee_pitch_link": {
+      "material": "K1Graphite"
+    },
+    "right_knee_pitch_link": {
+      "material": "K1Graphite"
+    },
+    "left_ankle_pitch_link": {
+      "material": "K1Graphite"
+    },
+    "right_ankle_pitch_link": {
+      "material": "K1Graphite"
+    },
+    "left_ankle_roll_link": {
+      "material": "K1Rubber"
+    },
+    "right_ankle_roll_link": {
+      "material": "K1Rubber"
+    }
+  },
+  "meshBudget": {
+    "totalTriangles": 100000,
+    "preserveBodies": [
+      "aahead_pitch_link"
+    ]
+  },
+  "colorCalibration": {
+    "inputEncoding": "robot.fsh consumes gamma-2.2 encoded RGB (pow(base,2.2)), not linear RGB.",
+    "decision": "2026-11-11 owner review: the dark charcoal shell (first palette) reads more like the real robot than the screen-calibrated mid-grey; colours are stored as authored, not inverse-calibrated. The visor keeps smoothness 0.5 so the inset face plate does not break into scattered highlights."
+  }
+}

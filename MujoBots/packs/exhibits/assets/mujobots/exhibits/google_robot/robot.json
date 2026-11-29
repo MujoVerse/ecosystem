@@ -1,0 +1,204 @@
+{
+ "format": "mujobots-exhibit",
+ "version": 1,
+ "id": "google_robot",
+ "name": "Google Mobile Manipulator",
+ "nameZh": "Google 移动操作机器人",
+ "maker": "Google (Everyday Robots)",
+ "year": null,
+ "category": "mobile",
+ "dof": 9,
+ "heightMetres": 1.503,
+ "blurb": "The 7-DoF mobile manipulator used in Google's large-scale robot-learning work such as RT-1.",
+ "blurbZh": "Google 在 RT-1 等大规模机器人学习研究中使用的 7 自由度移动操作机器人。",
+ "licenseSpdx": "Apache-2.0",
+ "licenseFile": "LICENSE",
+ "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/google_robot",
+ "sourceCommit": "98a70c569c4c1b6da467a20012f766ee1f8dc521",
+ "sourceModel": "mujoco_menagerie/google_robot/robot.xml",
+ "sourceModelSha256": "8e8ba83d8f72578296c48451fd5ca02d3cc83cd5c0b4810f235c0b63b5a4a57e",
+ "coordinateTransform": "MuJoCo (x,y,z) -> Minecraft (x,z,-y); link poses relative to root",
+ "bodies": [
+  "base_link",
+  "link_torso",
+  "link_shoulder",
+  "link_bicep",
+  "link_elbow",
+  "link_forearm",
+  "link_wrist",
+  "link_gripper",
+  "link_finger_right",
+  "link_finger_tip_right",
+  "link_finger_left",
+  "link_finger_tip_left"
+ ],
+ "meshes": [
+  {
+   "body": "base_link",
+   "resource": "meshes/00_base_link.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_torso",
+   "resource": "meshes/01_link_torso.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_shoulder",
+   "resource": "meshes/02_link_shoulder.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_bicep",
+   "resource": "meshes/03_link_bicep.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_elbow",
+   "resource": "meshes/04_link_elbow.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_forearm",
+   "resource": "meshes/05_link_forearm.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_wrist",
+   "resource": "meshes/06_link_wrist.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_gripper",
+   "resource": "meshes/07_link_gripper.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_finger_right",
+   "resource": "meshes/08_link_finger_right.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_finger_tip_right",
+   "resource": "meshes/09_link_finger_tip_right.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_finger_left",
+   "resource": "meshes/10_link_finger_left.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link_finger_tip_left",
+   "resource": "meshes/11_link_finger_tip_left.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  }
+ ],
+ "clips": {
+  "sweep": {
+   "resource": "clips/sweep.rmr",
+   "kind": "sweep",
+   "frames": 200,
+   "fps": 20.0,
+   "loop": true,
+   "label": "sweep"
+  },
+  "pose": {
+   "resource": "clips/pose.rmr",
+   "kind": "pose",
+   "frames": 1,
+   "fps": 1.0,
+   "loop": true,
+   "label": "pose"
+  }
+ },
+ "defaultClip": "sweep",
+ "statistics": {
+  "vertices": 14630,
+  "triangles": 15208
+ }
+}

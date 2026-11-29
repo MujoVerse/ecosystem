@@ -1,0 +1,406 @@
+{
+  "format": 1,
+  "id": "t1",
+  "version": "1.0.0",
+  "name": {
+    "en": "Booster T1 Motion Profiles",
+    "zh": "Booster T1 运控配置包"
+  },
+  "robots": [
+    {
+      "id": "booster_t1",
+      "kind": "policy",
+      "root": "robots/booster_t1/"
+    }
+  ],
+  "exhibits": [],
+  "files": [
+    {
+      "glob": "robots/booster_t1/BHUMAN-LICENSE",
+      "spdx": "LicenseRef-BHuman-2026",
+      "notice": "robots/booster_t1/BHUMAN-LICENSE",
+      "holder": "B-Human"
+    },
+    {
+      "glob": "robots/booster_t1/LICENSE",
+      "spdx": "Apache-2.0",
+      "notice": "robots/booster_t1/LICENSE",
+      "holder": "MujoVerse contributors"
+    },
+    {
+      "glob": "robots/booster_t1/MODEL-LICENSE",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/NOTICE",
+      "spdx": "Apache-2.0",
+      "notice": "robots/booster_t1/LICENSE",
+      "holder": "MujoVerse contributors"
+    },
+    {
+      "glob": "robots/booster_t1/kick_inner.onnx",
+      "spdx": "LicenseRef-BHuman-2026",
+      "notice": "robots/booster_t1/BHUMAN-LICENSE",
+      "holder": "B-Human"
+    },
+    {
+      "glob": "robots/booster_t1/meshes/AL1.STL",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/meshes/AL2.STL",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/meshes/AL3.STL",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/meshes/AR1.STL",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/meshes/AR2.STL",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/meshes/AR3.STL",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/meshes/Ankle_Cross_Left.STL",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/meshes/Ankle_Cross_Right.STL",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/meshes/H1.STL",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/meshes/H2.STL",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/meshes/Hip_Pitch_Left.STL",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/meshes/Hip_Pitch_Right.STL",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/meshes/Hip_Roll_Left.STL",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/meshes/Hip_Roll_Right.STL",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/meshes/Hip_Yaw_Left.STL",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/meshes/Hip_Yaw_Right.STL",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/meshes/Logo.STL",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/meshes/Shank_Left.STL",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/meshes/Shank_Right.STL",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/meshes/Trunk.STL",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/meshes/Waist.STL",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/meshes/left_foot_link.STL",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/meshes/left_hand_link.STL",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/meshes/right_foot_link.STL",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/meshes/right_hand_link.STL",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/model.xml",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/policy.json",
+      "spdx": "Apache-2.0",
+      "notice": "robots/booster_t1/LICENSE",
+      "holder": "MujoVerse contributors"
+    },
+    {
+      "glob": "robots/booster_t1/robot.json",
+      "spdx": "Apache-2.0",
+      "notice": "robots/booster_t1/LICENSE",
+      "holder": "MujoVerse contributors"
+    },
+    {
+      "glob": "robots/booster_t1/visuals/00_trunk.rvmesh",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/visuals/01_trunk.rvmesh",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/visuals/02_aahead_yaw_link.rvmesh",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/visuals/03_aahead_pitch_link.rvmesh",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/visuals/04_left_shoulder_pitch_link.rvmesh",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/visuals/05_left_shoulder_roll_link.rvmesh",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/visuals/06_left_elbow_pitch_link.rvmesh",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/visuals/07_left_elbow_yaw_link.rvmesh",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/visuals/08_right_shoulder_pitch_link.rvmesh",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/visuals/09_right_shoulder_roll_link.rvmesh",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/visuals/10_right_elbow_pitch_link.rvmesh",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/visuals/11_right_elbow_yaw_link.rvmesh",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/visuals/12_waist_yaw_link.rvmesh",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/visuals/13_left_hip_pitch_link.rvmesh",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/visuals/14_left_hip_roll_link.rvmesh",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/visuals/15_left_hip_yaw_link.rvmesh",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/visuals/16_left_knee_pitch_link.rvmesh",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/visuals/17_left_ankle_pitch_link.rvmesh",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/visuals/18_left_ankle_roll_link.rvmesh",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/visuals/19_right_hip_pitch_link.rvmesh",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/visuals/20_right_hip_roll_link.rvmesh",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/visuals/21_right_hip_yaw_link.rvmesh",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/visuals/22_right_knee_pitch_link.rvmesh",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/visuals/23_right_ankle_pitch_link.rvmesh",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/visuals/24_right_ankle_roll_link.rvmesh",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/visuals.json",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/booster_t1/MODEL-LICENSE",
+      "holder": "Booster Robotics"
+    },
+    {
+      "glob": "robots/booster_t1/walk.onnx",
+      "spdx": "LicenseRef-BHuman-2026",
+      "notice": "robots/booster_t1/BHUMAN-LICENSE",
+      "holder": "B-Human"
+    },
+    {
+      "glob": "packs/**",
+      "spdx": "Apache-2.0",
+      "notice": "packs/LICENSE",
+      "holder": "MujoVerse contributors"
+    },
+    {
+      "glob": "robots/booster_t1/official/**",
+      "spdx": "Apache-2.0",
+      "notice": "robots/booster_t1/official/LICENSE",
+      "holder": "Booster Robotics"
+    }
+  ],
+  "provenance": "provenance.json",
+  "license": [
+    "Apache-2.0",
+    "BSD-3-Clause",
+    "LicenseRef-BHuman-2026"
+  ],
+  "fabric": {
+    "id": "mujobots_t1",
+    "depends": {
+      "mujobots": "=0.5.1-rc.1",
+      "mujobots_onnxruntime": "=1.31.1-mvrc.1",
+      "fabricloader": ">=0.16.10",
+      "mujobots_motion_profiles_v1": "*"
+    }
+  }
+}

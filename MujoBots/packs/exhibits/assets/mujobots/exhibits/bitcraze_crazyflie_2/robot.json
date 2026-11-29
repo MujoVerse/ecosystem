@@ -1,0 +1,125 @@
+{
+ "format": "mujobots-exhibit",
+ "version": 1,
+ "id": "bitcraze_crazyflie_2",
+ "name": "Bitcraze Crazyflie 2",
+ "nameZh": "Crazyflie 2 微型无人机",
+ "maker": "Bitcraze",
+ "year": null,
+ "category": "aerial",
+ "dof": 0,
+ "heightMetres": 0.031,
+ "blurb": "A palm-sized open-source quadcopter that weighs about 27 g, popular in swarm research.",
+ "blurbZh": "一款约 27 克重的掌上开源四旋翼，常用于集群研究。",
+ "licenseSpdx": "MIT",
+ "licenseFile": "LICENSE",
+ "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/bitcraze_crazyflie_2",
+ "sourceCommit": "98a70c569c4c1b6da467a20012f766ee1f8dc521",
+ "sourceModel": "mujoco_menagerie/bitcraze_crazyflie_2/cf2.xml",
+ "sourceModelSha256": "c1260dd47cded49edd5c1c02226529a5452a73f70000515f83bf223814037933",
+ "coordinateTransform": "MuJoCo (x,y,z) -> Minecraft (x,z,-y); link poses relative to root",
+ "bodies": [
+  "cf2"
+ ],
+ "meshes": [
+  {
+   "body": "cf2",
+   "resource": "meshes/00_cf2.rvmesh",
+   "color": [
+    0.792,
+    0.82,
+    0.933,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "cf2",
+   "resource": "meshes/01_cf2.rvmesh",
+   "color": [
+    0.109,
+    0.184,
+    0.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "cf2",
+   "resource": "meshes/02_cf2.rvmesh",
+   "color": [
+    0.969,
+    0.878,
+    0.6,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "cf2",
+   "resource": "meshes/03_cf2.rvmesh",
+   "color": [
+    0.631,
+    0.659,
+    0.678,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "cf2",
+   "resource": "meshes/04_cf2.rvmesh",
+   "color": [
+    0.898,
+    0.898,
+    0.898,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "cf2",
+   "resource": "meshes/05_cf2.rvmesh",
+   "color": [
+    0.102,
+    0.102,
+    0.102,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "cf2",
+   "resource": "meshes/06_cf2.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  }
+ ],
+ "clips": {
+  "pose": {
+   "resource": "clips/pose.rmr",
+   "kind": "pose",
+   "frames": 1,
+   "fps": 1.0,
+   "loop": true,
+   "label": "pose"
+  }
+ },
+ "defaultClip": "pose",
+ "statistics": {
+  "vertices": 9079,
+  "triangles": 8540
+ }
+}

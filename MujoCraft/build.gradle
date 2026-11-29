@@ -1,0 +1,225 @@
+plugins {
+    id 'fabric-loom' version '1.9.2'
+}
+
+version = project.mod_version
+group = project.maven_group
+base { archivesName = project.archives_base_name }
+
+repositories { mavenCentral() }
+configurations { thirdPartySources { transitive = false } }
+repositories.configureEach { repository ->
+    if (repository instanceof MavenArtifactRepository && repository.url.host == 'maven.fabricmc.net') {
+        repository.content {
+            includeGroupByRegex 'net\\.fabricmc.*'
+        }
+    }
+}
+
+loom {
+    splitEnvironmentSourceSets()
+    mods {
+        mujocraft {
+            sourceSet sourceSets.main
+            sourceSet sourceSets.client
+        }
+    }
+    runs {
+        gametest {
+            server()
+            name 'MujoCraft GameTests'
+            vmArg '-Dfabric-api.gametest'
+            vmArg "-Dfabric-api.gametest.report-file=${layout.buildDirectory.file('reports/gametest.xml').get().asFile.absolutePath}"
+            runDir 'run-gametest'
+        }
+        client { vmArg '-Dmujocraft.development=true' }
+    }
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    mappings "net.fabricmc:yarn:${project.yarn_mappings}:v2"
+    modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
+    // Collision queries only. MuJoCo remains the sole rigid-body dynamics solver.
+    include implementation('com.github.stephengold:jbullet:1.0.3')
+    include implementation('javax.vecmath:vecmath:1.5.2')
+    include(implementation('com.github.stephengold:stack-alloc:1.0.2') { transitive = false })
+    thirdPartySources 'javax.vecmath:vecmath:1.5.2:sources'
+    testImplementation platform('org.junit:junit-bom:5.11.4')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+def nativeBuildDir = layout.buildDirectory.dir('native').get().asFile
+def nativeResources = layout.buildDirectory.dir('generated/native-resources').get().asFile
+
+// On Windows a bare 'bash' resolves to System32\bash.exe (WSL) before PATH; use Git Bash.
+def bashExecutable = {
+    if (!System.getProperty('os.name').toLowerCase(Locale.ROOT).contains('win')) return 'bash'
+    def onPath = (System.getenv('PATH') ?: '').split(File.pathSeparator).collect { new File(it, 'bash.exe') }
+        .find { it.isFile() && !(it.path.toLowerCase(Locale.ROOT) =~ /\\windows\\|windowsapps/) }
+    def gitBash = new File(System.getenv('ProgramFiles') ?: 'C:/Program Files', 'Git/bin/bash.exe')
+    if (onPath == null && !gitBash.isFile()) throw new GradleException('Git Bash is required on Windows (bash.exe on PATH or Program Files\\Git)')
+    (onPath ?: gitBash).absolutePath
+}()
+
+tasks.register('configureNative', Exec) {
+    inputs.files(fileTree('native'), file('scripts/build-native.sh'))
+    outputs.file(new File(nativeBuildDir, 'CMakeCache.txt'))
+    commandLine bashExecutable, 'scripts/build-native.sh', 'configure'
+}
+
+tasks.register('buildNative', Exec) {
+    dependsOn 'configureNative'
+    inputs.files(fileTree('native'), fileTree('scripts'), file('requirements-build.txt'))
+    outputs.dir(nativeResources)
+    commandLine bashExecutable, 'scripts/build-native.sh', 'build'
+}
+
+sourceSets.main.resources.srcDir(nativeResources)
+
+// Natives built on other machines are staged in native/prebuilt/<os>-<arch>/
+// (see native/README.md). The jar bundles every staged platform; the platform
+// built on this machine always replaces its staged copy.
+def nativePlatform = {
+    def os = System.getProperty('os.name').toLowerCase(Locale.ROOT)
+    def arch = [aarch64: 'arm64', arm64: 'arm64', amd64: 'x86_64', x86_64: 'x86_64'][System.getProperty('os.arch')]
+    if (arch == null) throw new GradleException("Unsupported native architecture: ${System.getProperty('os.arch')}")
+    "${os.contains('mac') ? 'macos' : os.contains('win') ? 'windows' : 'linux'}-${arch}"
+}()
+def prebuiltNatives = file('native/prebuilt')
+def pinnedMujoco = file('requirements-build.txt').readLines().find { it.startsWith('mujoco==') }?.substring(8)
+def bridgeSourceHash = {
+    def digest = java.security.MessageDigest.getInstance('SHA-256')
+    digest.update(file('native/bridge.cpp').bytes)
+    digest.update(file('native/CMakeLists.txt').bytes)
+    digest.digest().encodeHex().toString()
+}
+def bridgeMatches = { dir ->
+    def manifest = new File(dir, 'manifest.properties')
+    if (!manifest.isFile()) return false
+    def props = new Properties(); manifest.withInputStream { props.load(it) }
+    props.bridgeApi == '3' && props.bridgeSourceSha256 == bridgeSourceHash()
+}
+
+tasks.register('verifyReleaseNativeCoverage') {
+    doLast {
+        ['macos-arm64', 'linux-x86_64', 'windows-x86_64'].each { platform ->
+            if (!bridgeMatches(new File(prebuiltNatives, platform)))
+                throw new GradleException("${platform}: native bridge must be rebuilt from current source before release")
+        }
+    }
+}
+
+tasks.register('verifyPrebuiltNatives') {
+    doLast {
+        (prebuiltNatives.listFiles()?.findAll { it.isDirectory() } ?: []).each { dir ->
+            def manifest = new File(dir, 'manifest.properties')
+            if (!manifest.isFile()) throw new GradleException("${dir}: missing manifest.properties")
+            def props = new Properties()
+            manifest.withInputStream { props.load(it) }
+            if (props.version != pinnedMujoco) throw new GradleException("${dir}: MuJoCo ${props.version}, expected ${pinnedMujoco}")
+            ['mujoco', 'bridge'].each { key ->
+                if (!props[key] || !new File(dir, props[key]).isFile()) throw new GradleException("${dir}: missing ${key} library")
+            }
+        }
+    }
+}
+
+// Run on each build machine, then commit/copy native/prebuilt/<os>-<arch>/ to the release machine.
+tasks.register('stageNative', Sync) {
+    dependsOn 'buildNative'
+    from(new File(nativeResources, "natives/${nativePlatform}"))
+    into(new File(prebuiltNatives, nativePlatform))
+}
+
+processResources {
+    dependsOn 'buildNative', 'verifyPrebuiltNatives'
+    from(prebuiltNatives) {
+        into 'natives'
+        exclude "${nativePlatform}/**"
+        includeEmptyDirs = false
+        eachFile { details ->
+            if (!bridgeMatches(new File(prebuiltNatives, prebuiltNatives.toPath().relativize(details.file.toPath()).getName(0).toString()))) details.exclude()
+        }
+    }
+    inputs.property 'bridgeSourceHash', provider { bridgeSourceHash() }
+    doFirst {
+        (prebuiltNatives.listFiles()?.findAll { it.isDirectory() && it.name != nativePlatform && !bridgeMatches(it) } ?: []).each { dir ->
+            logger.warn("Excluding stale native bridge for ${dir.name}; rebuild required before release")
+            delete new File(destinationDir, "natives/${dir.name}")
+        }
+    }
+    inputs.property 'version', project.version
+    filesMatching('fabric.mod.json') { expand(version: project.version) }
+}
+
+tasks.withType(JavaCompile).configureEach { options.release = 21 }
+java { withSourcesJar() }
+tasks.named('sourcesJar') {
+    dependsOn 'buildNative'
+    exclude 'natives/**'
+}
+test {
+    useJUnitPlatform()
+    dependsOn 'buildNative'
+    systemProperty 'mujocraft.nativeDir', nativeResources.absolutePath
+}
+
+tasks.register('packagedNativeSmoke', JavaExec) {
+    dependsOn 'remapJar', 'compileTestJava', 'verifyPackagedNatives'
+    classpath = files(tasks.named('remapJar').flatMap { it.archiveFile }, sourceSets.test.output.classesDirs)
+    mainClass = 'dev.mujocraft.physics.PackagedNativeSmoke'
+}
+
+tasks.named('remapJar') {
+    // Loom's in-place zip remapping can retain removed resources from an older output.
+    doFirst { java.nio.file.Files.deleteIfExists(archiveFile.get().asFile.toPath()) }
+}
+
+tasks.register('verifyPackagedNatives') {
+    dependsOn 'remapJar'
+    doLast {
+        new java.util.zip.ZipFile(tasks.named('remapJar').get().archiveFile.get().asFile).withCloseable { zip ->
+            def manifests = zip.entries().findAll { it.name ==~ /natives\/[^\/]+\/manifest\.properties/ }
+            if (!manifests.any { it.name == "natives/${nativePlatform}/manifest.properties" })
+                throw new GradleException("Packaged jar is missing ${nativePlatform}")
+            manifests.each { entry ->
+                def props = new Properties()
+                zip.getInputStream(entry).withCloseable { props.load(it) }
+                if (props.bridgeApi != '3' || props.bridgeSourceSha256 != bridgeSourceHash())
+                    throw new GradleException("Packaged stale native bridge: ${entry.name}")
+            }
+        }
+    }
+}
+tasks.named('build') { dependsOn 'verifyPackagedNatives' }
+
+tasks.register('prepareClientLaunch') {
+    dependsOn 'configureClientLaunch', 'downloadAssets', 'classes', 'clientClasses'
+    doLast {
+        def game = tasks.named('runClient', JavaExec).get()
+        def configuration = net.fabricmc.loom.configuration.ide.RunConfig.runConfig(project, loom.runConfigs.getByName('client'))
+        def arguments = new ArrayList(configuration.vmArgs)
+        if (System.getProperty('os.name').contains('Mac') && !arguments.contains('-XstartOnFirstThread')) {
+            arguments.add('-XstartOnFirstThread')
+        }
+        def command = [game.javaLauncher.get().executablePath.asFile.absolutePath] + arguments +
+            ['-cp', game.classpath.asPath, configuration.mainClass] + configuration.programArgs
+        def output = file('.tools/client-launch.json')
+        output.parentFile.mkdirs()
+        output.text = groovy.json.JsonOutput.prettyPrint(groovy.json.JsonOutput.toJson([
+            command: command,
+            directory: file(configuration.runDir).absolutePath
+        ]))
+        logger.lifecycle('Prepared isolated client launch command in .tools/client-launch.json')
+    }
+}
+
+jar {
+    from('LICENSE')
+    from('THIRD_PARTY_NOTICES.md')
+    from('licenses') { into 'META-INF/mujocraft-third-party/licenses' }
+    from(configurations.thirdPartySources) { into 'META-INF/mujocraft-third-party/sources' }
+}

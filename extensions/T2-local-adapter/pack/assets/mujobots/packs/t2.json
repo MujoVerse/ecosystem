@@ -1,0 +1,825 @@
+{
+  "format": 1,
+  "id": "t2",
+  "version": "1.0.0",
+  "name": {
+    "en": "MujoBots T2 Robot Pack",
+    "zh": "MujoBots T2 Robot Pack"
+  },
+  "robots": [
+    {
+      "id": "t2",
+      "kind": "builtin:t2",
+      "root": "robots/t2/",
+      "mjcf": "model/T2_v1p2_31dof.xml",
+      "policies": {
+        "walk": "walk.rvmlp",
+        "recovery_supine": "recovery-supine.rvmlp",
+        "recovery_prone": "recovery-prone.rvmlp"
+      }
+    }
+  ],
+  "exhibits": [],
+  "files": [
+    {
+      "glob": "robots/t2/robot.json",
+      "spdx": "Apache-2.0",
+      "notice": "packs/LICENSE",
+      "holder": "MujoVerse contributors"
+    },
+    {
+      "glob": "packs/**",
+      "spdx": "Apache-2.0",
+      "notice": "packs/LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://github.com/MujoVerse/MujoBots",
+      "commit": "format-1"
+    },
+    {
+      "glob": "robots/t2/head_pitch_link_0_SilverGraphite_SurfaceUV.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/head_pitch_link_1_SilverGraphite_SurfaceUV.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/head_pitch_link_2_SilverGraphite_SurfaceUV.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/head_yaw_link_0_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/left_ankle_pitch_link_0_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/left_ankle_roll_link_0_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/left_ankle_roll_link_1_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/left_elbow_pitch_link_0_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/left_elbow_pitch_link_1_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/left_elbow_yaw_link_0_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/left_elbow_yaw_link_1_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/left_hip_pitch_link_0_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/left_hip_pitch_link_1_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/left_hip_roll_link_0_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/left_hip_yaw_link_0_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/left_hip_yaw_link_1_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/left_knee_pitch_link_0_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/left_knee_pitch_link_1_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/left_knee_pitch_link_2_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/left_knee_pitch_link_3_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/left_shoulder_pitch_link_0_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/left_shoulder_pitch_link_1_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/left_shoulder_roll_link_0_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/left_wrist_pitch_link_0_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/left_wrist_pitch_link_1_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/left_wrist_roll_link_0_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/left_wrist_roll_link_1_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/left_wrist_roll_link_2_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/left_wrist_yaw_link_0_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/manifest.json",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/model/T2_v1p2_31dof.xml",
+      "spdx": "LicenseRef-User-Supplied",
+      "holder": "Respective rights holders",
+      "notice": "robots/t2/LOCAL-INPUTS-NOTICE"
+    },
+    {
+      "glob": "robots/t2/model/meshes/head_pitch_link.STL",
+      "spdx": "LicenseRef-User-Supplied",
+      "holder": "Respective rights holders",
+      "notice": "robots/t2/LOCAL-INPUTS-NOTICE"
+    },
+    {
+      "glob": "robots/t2/model/meshes/head_pitch_link_collision.STL",
+      "spdx": "LicenseRef-User-Supplied",
+      "holder": "Respective rights holders",
+      "notice": "robots/t2/LOCAL-INPUTS-NOTICE"
+    },
+    {
+      "glob": "robots/t2/model/meshes/head_yaw_link.STL",
+      "spdx": "LicenseRef-User-Supplied",
+      "holder": "Respective rights holders",
+      "notice": "robots/t2/LOCAL-INPUTS-NOTICE"
+    },
+    {
+      "glob": "robots/t2/model/meshes/left_ankle_pitch_link.STL",
+      "spdx": "LicenseRef-User-Supplied",
+      "holder": "Respective rights holders",
+      "notice": "robots/t2/LOCAL-INPUTS-NOTICE"
+    },
+    {
+      "glob": "robots/t2/model/meshes/left_ankle_roll_link.STL",
+      "spdx": "LicenseRef-User-Supplied",
+      "holder": "Respective rights holders",
+      "notice": "robots/t2/LOCAL-INPUTS-NOTICE"
+    },
+    {
+      "glob": "robots/t2/model/meshes/left_elbow_pitch_link.STL",
+      "spdx": "LicenseRef-User-Supplied",
+      "holder": "Respective rights holders",
+      "notice": "robots/t2/LOCAL-INPUTS-NOTICE"
+    },
+    {
+      "glob": "robots/t2/model/meshes/left_elbow_yaw_link.STL",
+      "spdx": "LicenseRef-User-Supplied",
+      "holder": "Respective rights holders",
+      "notice": "robots/t2/LOCAL-INPUTS-NOTICE"
+    },
+    {
+      "glob": "robots/t2/model/meshes/left_hip_pitch_link.STL",
+      "spdx": "LicenseRef-User-Supplied",
+      "holder": "Respective rights holders",
+      "notice": "robots/t2/LOCAL-INPUTS-NOTICE"
+    },
+    {
+      "glob": "robots/t2/model/meshes/left_hip_roll_link.STL",
+      "spdx": "LicenseRef-User-Supplied",
+      "holder": "Respective rights holders",
+      "notice": "robots/t2/LOCAL-INPUTS-NOTICE"
+    },
+    {
+      "glob": "robots/t2/model/meshes/left_hip_yaw_link.STL",
+      "spdx": "LicenseRef-User-Supplied",
+      "holder": "Respective rights holders",
+      "notice": "robots/t2/LOCAL-INPUTS-NOTICE"
+    },
+    {
+      "glob": "robots/t2/model/meshes/left_knee_pitch_link.STL",
+      "spdx": "LicenseRef-User-Supplied",
+      "holder": "Respective rights holders",
+      "notice": "robots/t2/LOCAL-INPUTS-NOTICE"
+    },
+    {
+      "glob": "robots/t2/model/meshes/left_shoulder_pitch_link.STL",
+      "spdx": "LicenseRef-User-Supplied",
+      "holder": "Respective rights holders",
+      "notice": "robots/t2/LOCAL-INPUTS-NOTICE"
+    },
+    {
+      "glob": "robots/t2/model/meshes/left_shoulder_roll_link.STL",
+      "spdx": "LicenseRef-User-Supplied",
+      "holder": "Respective rights holders",
+      "notice": "robots/t2/LOCAL-INPUTS-NOTICE"
+    },
+    {
+      "glob": "robots/t2/model/meshes/left_wrist_pitch_link.STL",
+      "spdx": "LicenseRef-User-Supplied",
+      "holder": "Respective rights holders",
+      "notice": "robots/t2/LOCAL-INPUTS-NOTICE"
+    },
+    {
+      "glob": "robots/t2/model/meshes/left_wrist_roll_link.STL",
+      "spdx": "LicenseRef-User-Supplied",
+      "holder": "Respective rights holders",
+      "notice": "robots/t2/LOCAL-INPUTS-NOTICE"
+    },
+    {
+      "glob": "robots/t2/model/meshes/left_wrist_roll_link_collision.STL",
+      "spdx": "LicenseRef-User-Supplied",
+      "holder": "Respective rights holders",
+      "notice": "robots/t2/LOCAL-INPUTS-NOTICE"
+    },
+    {
+      "glob": "robots/t2/model/meshes/left_wrist_yaw_link.STL",
+      "spdx": "LicenseRef-User-Supplied",
+      "holder": "Respective rights holders",
+      "notice": "robots/t2/LOCAL-INPUTS-NOTICE"
+    },
+    {
+      "glob": "robots/t2/model/meshes/right_ankle_pitch_link.STL",
+      "spdx": "LicenseRef-User-Supplied",
+      "holder": "Respective rights holders",
+      "notice": "robots/t2/LOCAL-INPUTS-NOTICE"
+    },
+    {
+      "glob": "robots/t2/model/meshes/right_ankle_roll_link.STL",
+      "spdx": "LicenseRef-User-Supplied",
+      "holder": "Respective rights holders",
+      "notice": "robots/t2/LOCAL-INPUTS-NOTICE"
+    },
+    {
+      "glob": "robots/t2/model/meshes/right_elbow_pitch_link.STL",
+      "spdx": "LicenseRef-User-Supplied",
+      "holder": "Respective rights holders",
+      "notice": "robots/t2/LOCAL-INPUTS-NOTICE"
+    },
+    {
+      "glob": "robots/t2/model/meshes/right_elbow_yaw_link.STL",
+      "spdx": "LicenseRef-User-Supplied",
+      "holder": "Respective rights holders",
+      "notice": "robots/t2/LOCAL-INPUTS-NOTICE"
+    },
+    {
+      "glob": "robots/t2/model/meshes/right_hip_pitch_link.STL",
+      "spdx": "LicenseRef-User-Supplied",
+      "holder": "Respective rights holders",
+      "notice": "robots/t2/LOCAL-INPUTS-NOTICE"
+    },
+    {
+      "glob": "robots/t2/model/meshes/right_hip_roll_link.STL",
+      "spdx": "LicenseRef-User-Supplied",
+      "holder": "Respective rights holders",
+      "notice": "robots/t2/LOCAL-INPUTS-NOTICE"
+    },
+    {
+      "glob": "robots/t2/model/meshes/right_hip_yaw_link.STL",
+      "spdx": "LicenseRef-User-Supplied",
+      "holder": "Respective rights holders",
+      "notice": "robots/t2/LOCAL-INPUTS-NOTICE"
+    },
+    {
+      "glob": "robots/t2/model/meshes/right_knee_pitch_link.STL",
+      "spdx": "LicenseRef-User-Supplied",
+      "holder": "Respective rights holders",
+      "notice": "robots/t2/LOCAL-INPUTS-NOTICE"
+    },
+    {
+      "glob": "robots/t2/model/meshes/right_shoulder_pitch_link.STL",
+      "spdx": "LicenseRef-User-Supplied",
+      "holder": "Respective rights holders",
+      "notice": "robots/t2/LOCAL-INPUTS-NOTICE"
+    },
+    {
+      "glob": "robots/t2/model/meshes/right_shoulder_roll_link.STL",
+      "spdx": "LicenseRef-User-Supplied",
+      "holder": "Respective rights holders",
+      "notice": "robots/t2/LOCAL-INPUTS-NOTICE"
+    },
+    {
+      "glob": "robots/t2/model/meshes/right_wrist_pitch_link.STL",
+      "spdx": "LicenseRef-User-Supplied",
+      "holder": "Respective rights holders",
+      "notice": "robots/t2/LOCAL-INPUTS-NOTICE"
+    },
+    {
+      "glob": "robots/t2/model/meshes/right_wrist_roll_link.STL",
+      "spdx": "LicenseRef-User-Supplied",
+      "holder": "Respective rights holders",
+      "notice": "robots/t2/LOCAL-INPUTS-NOTICE"
+    },
+    {
+      "glob": "robots/t2/model/meshes/right_wrist_roll_link_collision.STL",
+      "spdx": "LicenseRef-User-Supplied",
+      "holder": "Respective rights holders",
+      "notice": "robots/t2/LOCAL-INPUTS-NOTICE"
+    },
+    {
+      "glob": "robots/t2/model/meshes/right_wrist_yaw_link.STL",
+      "spdx": "LicenseRef-User-Supplied",
+      "holder": "Respective rights holders",
+      "notice": "robots/t2/LOCAL-INPUTS-NOTICE"
+    },
+    {
+      "glob": "robots/t2/model/meshes/trunk.STL",
+      "spdx": "LicenseRef-User-Supplied",
+      "holder": "Respective rights holders",
+      "notice": "robots/t2/LOCAL-INPUTS-NOTICE"
+    },
+    {
+      "glob": "robots/t2/model/meshes/waist_pitch_link.STL",
+      "spdx": "LicenseRef-User-Supplied",
+      "holder": "Respective rights holders",
+      "notice": "robots/t2/LOCAL-INPUTS-NOTICE"
+    },
+    {
+      "glob": "robots/t2/model/meshes/waist_roll_link.STL",
+      "spdx": "LicenseRef-User-Supplied",
+      "holder": "Respective rights holders",
+      "notice": "robots/t2/LOCAL-INPUTS-NOTICE"
+    },
+    {
+      "glob": "robots/t2/model/meshes/waist_yaw_link.STL",
+      "spdx": "LicenseRef-User-Supplied",
+      "holder": "Respective rights holders",
+      "notice": "robots/t2/LOCAL-INPUTS-NOTICE"
+    },
+    {
+      "glob": "robots/t2/model/meshes/waist_yaw_link_collision.STL",
+      "spdx": "LicenseRef-User-Supplied",
+      "holder": "Respective rights holders",
+      "notice": "robots/t2/LOCAL-INPUTS-NOTICE"
+    },
+    {
+      "glob": "robots/t2/profile.json",
+      "spdx": "LicenseRef-User-Supplied",
+      "holder": "Respective rights holders",
+      "notice": "robots/t2/LOCAL-INPUTS-NOTICE"
+    },
+    {
+      "glob": "robots/t2/recovery-profile.json",
+      "spdx": "LicenseRef-User-Supplied",
+      "holder": "Respective rights holders",
+      "notice": "robots/t2/LOCAL-INPUTS-NOTICE"
+    },
+    {
+      "glob": "robots/t2/recovery-prone.rvmlp",
+      "spdx": "LicenseRef-User-Supplied",
+      "holder": "Respective rights holders",
+      "notice": "robots/t2/LOCAL-INPUTS-NOTICE"
+    },
+    {
+      "glob": "robots/t2/recovery-supine.rvmlp",
+      "spdx": "LicenseRef-User-Supplied",
+      "holder": "Respective rights holders",
+      "notice": "robots/t2/LOCAL-INPUTS-NOTICE"
+    },
+    {
+      "glob": "robots/t2/right_ankle_pitch_link_0_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/right_ankle_roll_link_0_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/right_ankle_roll_link_1_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/right_elbow_pitch_link_0_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/right_elbow_pitch_link_1_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/right_elbow_yaw_link_0_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/right_elbow_yaw_link_1_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/right_hip_pitch_link_0_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/right_hip_pitch_link_1_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/right_hip_roll_link_0_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/right_hip_yaw_link_0_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/right_hip_yaw_link_1_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/right_knee_pitch_link_0_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/right_knee_pitch_link_1_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/right_knee_pitch_link_2_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/right_knee_pitch_link_3_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/right_shoulder_pitch_link_0_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/right_shoulder_pitch_link_1_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/right_shoulder_roll_link_0_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/right_wrist_pitch_link_0_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/right_wrist_pitch_link_1_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/right_wrist_roll_link_0_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/right_wrist_roll_link_1_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/right_wrist_roll_link_2_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/right_wrist_yaw_link_0_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/trunk_0_SilverGraphite_SurfaceUV.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/trunk_1_SilverGraphite_SurfaceUV.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/trunk_2_SilverGraphite_SurfaceUV.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/trunk_3_SilverGraphite_SurfaceUV.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/waist_pitch_link_0_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/waist_roll_link_0_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/waist_yaw_link_0_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/waist_yaw_link_1_SilverGraphite.rvmesh",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/t2/walk.rvmlp",
+      "spdx": "LicenseRef-User-Supplied",
+      "holder": "Respective rights holders",
+      "notice": "robots/t2/LOCAL-INPUTS-NOTICE"
+    },
+    {
+      "glob": "robots/t2/VISUALS-LICENSE",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "textures/robots/t2/**",
+      "spdx": "Apache-2.0",
+      "notice": "robots/t2/VISUALS-LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://github.com/MujoVerse/MujoBots",
+      "commit": "format-1"
+    },
+    {
+      "glob": "robots/t2/LOCAL-INPUTS-NOTICE",
+      "spdx": "Apache-2.0",
+      "notice": "packs/LICENSE",
+      "holder": "MujoVerse contributors"
+    }
+  ],
+  "provenance": "provenance.json",
+  "license": "Apache-2.0 AND LicenseRef-User-Supplied",
+  "fabric": {
+    "depends": {
+      "mujobots": "=0.5.1-rc.1",
+      "fabricloader": ">=0.16.10"
+    }
+  }
+}

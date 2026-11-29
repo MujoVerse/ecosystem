@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": ["CRC", "RSR", "CRC"],
+  "key": {
+    "C": {"item": "minecraft:copper_ingot"},
+    "R": {"item": "minecraft:redstone"},
+    "S": {"item": "minecraft:spyglass"}
+  },
+  "result": {"id": "mujobots:drone_kit"}
+}

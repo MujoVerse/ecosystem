@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "mujocraft",
+  "version": "${version}",
+  "name": "MujoCraft",
+  "icon": "assets/mujocraft/icon.png",
+  "description": "Shared native MuJoCo physics for Minecraft structures and articulated robot mods.",
+  "authors": ["MujoCraft contributors"],
+  "license": "Apache-2.0",
+  "environment": "*",
+  "mixins": ["mujocraft.mixins.json"],
+  "entrypoints": {
+    "main": ["dev.mujocraft.MujoCraft"],
+    "client": ["dev.mujocraft.client.MujoCraftClient"],
+    "fabric-gametest": ["dev.mujocraft.testing.MujoCraftGameTests", "dev.mujocraft.testing.RobotWorldGameTests", "dev.mujocraft.item.PhysicsHammerGameTests", "dev.mujocraft.physics.NativeRecoveryGameTests", "dev.mujocraft.world.TerrainCacheGameTests", "dev.mujocraft.testing.EntityCollisionGameTests", "dev.mujocraft.testing.RagdollGameTests"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

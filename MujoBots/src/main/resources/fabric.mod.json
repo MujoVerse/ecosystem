@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "id": "mujobots",
+  "version": "${version}",
+  "name": "MujoBots",
+  "icon": "assets/mujobots/icon.png",
+  "description": "Articulated robots in Minecraft, powered by MuJoCraft.",
+  "authors": [
+    "MujoBots contributors"
+  ],
+  "license": "Apache-2.0",
+  "environment": "*",
+  "provides": [
+    "mujobots_motion_profiles_v1",
+    "mujobots_drone_control_v1",
+    "mujobots_football_api_v1",
+    "mujobots_football_options_v1",
+    "mujobots_official_k1_football_v1",
+    "mujobots_official_t1_football_v1",
+    "mujobots_official_t1_fancy_v1",
+    "mujobots_official_t1_goalie_v1",
+    "mujobots_official_t1_pass_v1",
+    "mujobots_official_t1_fancy_forward_v1"
+  ],
+  "entrypoints": {
+    "main": [
+      "dev.mujobots.MujoBots"
+    ],
+    "mujobots:controller_kind": [
+      "dev.mujobots.controller.t2.T2ControllerKind",
+      "dev.mujobots.controller.g1.G1ControllerKind",
+      "dev.mujobots.controller.policy.PolicyControllerKind"
+    ],
+    "mujobots:ball_skill": [
+      "dev.mujobots.controller.policy.K1FootballProvider",
+      "dev.mujobots.controller.policy.T1FootballProvider"
+    ],
+    "client": [
+      "dev.mujobots.client.MujoBotsClient"
+    ],
+    "fabric-gametest": [
+      "dev.mujobots.testing.MujoBotsGameTests",
+      "dev.mujobots.testing.RecordingGameTests",
+      "dev.mujobots.testing.RobotPackGameTests",
+      "dev.mujobots.testing.GenericRobotGameTests",
+      "dev.mujobots.testing.RemoteGameTests",
+      "dev.mujobots.testing.PolicyGameTests",
+      "dev.mujobots.testing.CyclicBallGameTests",
+      "dev.mujobots.testing.PolicyFailureGameTests",
+      "dev.mujobots.testing.BoosterRecoveryGameTests",
+      "dev.mujobots.testing.MotionFootballGameTests",
+      "dev.mujobots.testing.SpeedLimitsGameTests",
+      "dev.mujobots.testing.OfficialFootballGameTests",
+      "dev.mujobots.drone.DroneGameTests"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "mujocraft": "=0.3.2-rc.1"
+  },
+  "mixins": [
+    {
+      "config": "mujobots.client.mixins.json",
+      "environment": "client"
+    }
+  ]
+}

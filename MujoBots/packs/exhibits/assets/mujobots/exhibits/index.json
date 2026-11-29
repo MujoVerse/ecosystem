@@ -1,0 +1,210 @@
+{
+  "robots": [
+    {
+      "id": "unitree_go2",
+      "category": "quadruped",
+      "name": "Unitree Go2",
+      "nameZh": "宇树 Go2"
+    },
+    {
+      "id": "unitree_h1",
+      "category": "humanoid",
+      "name": "Unitree H1",
+      "nameZh": "宇树 H1"
+    },
+    {
+      "id": "franka_panda",
+      "category": "arm",
+      "name": "Franka Emika Panda",
+      "nameZh": "Franka Panda 机械臂"
+    },
+    {
+      "id": "shadow_hand",
+      "category": "hand",
+      "name": "Shadow Dexterous Hand",
+      "nameZh": "Shadow 灵巧手"
+    },
+    {
+      "id": "agility_cassie",
+      "category": "biped",
+      "name": "Agility Cassie",
+      "nameZh": "Agility Cassie 双足"
+    },
+    {
+      "id": "skydio_x2",
+      "category": "aerial",
+      "name": "Skydio X2",
+      "nameZh": "Skydio X2 无人机"
+    },
+    {
+      "id": "unitree_g1",
+      "category": "humanoid",
+      "name": "Unitree G1",
+      "nameZh": "宇树 G1"
+    },
+    {
+      "id": "booster_t1_exhibit",
+      "category": "humanoid",
+      "name": "Booster T1 (exhibit)",
+      "nameZh": "Booster T1 展品"
+    },
+    {
+      "id": "booster_k1_exhibit",
+      "category": "humanoid",
+      "name": "Booster K1 (exhibit)",
+      "nameZh": "Booster K1 展品"
+    },
+    {
+      "id": "booster_t2",
+      "category": "humanoid",
+      "name": "Booster T2",
+      "nameZh": "加速进化 T2"
+    },
+    {
+      "id": "apptronik_apollo",
+      "category": "humanoid",
+      "name": "Apptronik Apollo",
+      "nameZh": "Apptronik Apollo 人形机器人"
+    },
+    {
+      "id": "fourier_n1",
+      "category": "humanoid",
+      "name": "Fourier N1",
+      "nameZh": "傅利叶 N1"
+    },
+    {
+      "id": "pal_talos",
+      "category": "humanoid",
+      "name": "PAL Robotics TALOS",
+      "nameZh": "PAL TALOS 人形机器人"
+    },
+    {
+      "id": "pndbotics_adam_lite",
+      "category": "humanoid",
+      "name": "PNDbotics Adam Lite",
+      "nameZh": "PNDbotics Adam Lite 人形机器人"
+    },
+    {
+      "id": "robotis_op3",
+      "category": "humanoid",
+      "name": "ROBOTIS OP3",
+      "nameZh": "ROBOTIS OP3 人形机器人"
+    },
+    {
+      "id": "toddlerbot_2xc",
+      "category": "humanoid",
+      "name": "ToddlerBot (2XC)",
+      "nameZh": "ToddlerBot 小型人形机器人"
+    },
+    {
+      "id": "berkeley_humanoid",
+      "category": "biped",
+      "name": "Berkeley Humanoid",
+      "nameZh": "伯克利人形机器人"
+    },
+    {
+      "id": "unitree_a1",
+      "category": "quadruped",
+      "name": "Unitree A1",
+      "nameZh": "宇树 A1"
+    },
+    {
+      "id": "boston_dynamics_spot",
+      "category": "quadruped",
+      "name": "Boston Dynamics Spot",
+      "nameZh": "波士顿动力 Spot"
+    },
+    {
+      "id": "anybotics_anymal_c",
+      "category": "quadruped",
+      "name": "ANYbotics ANYmal C",
+      "nameZh": "ANYbotics ANYmal C 四足"
+    },
+    {
+      "id": "google_barkour_vb",
+      "category": "quadruped",
+      "name": "Google Barkour vB",
+      "nameZh": "Google Barkour vB 四足"
+    },
+    {
+      "id": "unitree_z1",
+      "category": "arm",
+      "name": "Unitree Z1",
+      "nameZh": "宇树 Z1 机械臂"
+    },
+    {
+      "id": "universal_robots_ur5e",
+      "category": "arm",
+      "name": "Universal Robots UR5e",
+      "nameZh": "优傲 UR5e 机械臂"
+    },
+    {
+      "id": "kuka_iiwa_14",
+      "category": "arm",
+      "name": "KUKA LBR iiwa 14",
+      "nameZh": "库卡 LBR iiwa 14"
+    },
+    {
+      "id": "aloha",
+      "category": "arm",
+      "name": "ALOHA 2",
+      "nameZh": "ALOHA 2 双臂平台"
+    },
+    {
+      "id": "robotstudio_so101",
+      "category": "arm",
+      "name": "SO-101",
+      "nameZh": "SO-101 机械臂"
+    },
+    {
+      "id": "wonik_allegro",
+      "category": "hand",
+      "name": "Wonik Allegro Hand",
+      "nameZh": "Allegro 灵巧手"
+    },
+    {
+      "id": "hello_robot_stretch_3",
+      "category": "mobile",
+      "name": "Hello Robot Stretch 3",
+      "nameZh": "Hello Robot Stretch 3"
+    },
+    {
+      "id": "pal_tiago",
+      "category": "mobile",
+      "name": "PAL Robotics TIAGo",
+      "nameZh": "PAL TIAGo 移动操作机器人"
+    },
+    {
+      "id": "google_robot",
+      "category": "mobile",
+      "name": "Google Mobile Manipulator",
+      "nameZh": "Google 移动操作机器人"
+    },
+    {
+      "id": "stanford_tidybot",
+      "category": "mobile",
+      "name": "TidyBot++",
+      "nameZh": "TidyBot++ 移动操作机器人"
+    },
+    {
+      "id": "bitcraze_crazyflie_2",
+      "category": "aerial",
+      "name": "Bitcraze Crazyflie 2",
+      "nameZh": "Crazyflie 2 微型无人机"
+    },
+    {
+      "id": "robot_soccer_kit",
+      "category": "other",
+      "name": "Robot Soccer Kit",
+      "nameZh": "Robot Soccer Kit 足球机器人"
+    },
+    {
+      "id": "unitree_g1_sonic",
+      "category": "humanoid",
+      "name": "Unitree G1 · SONIC",
+      "nameZh": "宇树 G1 · SONIC 运控",
+      "licenseSpdx": "Apache-2.0 AND BSD-3-Clause",
+      "licenseFile": "MODEL-NOTICES"
+    }
+  ]
+}

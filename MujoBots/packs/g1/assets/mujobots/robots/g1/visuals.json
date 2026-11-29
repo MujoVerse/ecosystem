@@ -1,0 +1,1055 @@
+{
+  "format": "RVM1",
+  "version": 1,
+  "source": "https://github.com/NVlabs/GR00T-WholeBodyControl",
+  "sourceCommit": "1e1ec4f5f27e6c3e03048f693bd7c60cce04afda",
+  "sourceModelSha256": "439c1ec0806583d73b492da9484b0cb9e9eae215e0d9506e3c2fa69016733532",
+  "coordinateTransform": "MuJoCo body-local (x,y,z) -> Minecraft (x,z,-y)",
+  "materialsNote": "Original MJCF RGBA; shared MujoBots shader with approximate metal/smoothness",
+  "meshes": [
+    {
+      "body": "pelvis",
+      "sourceMesh": "pelvis",
+      "resource": "assets/mujobots/robots/g1/visuals/00_pelvis_pelvis.rvmesh",
+      "color": [
+        0.2,
+        0.2,
+        0.2,
+        1.0
+      ],
+      "metallic": 0.1,
+      "smoothness": 0.3,
+      "triangles": 21216,
+      "vertices": 60394,
+      "bounds": [
+        [
+          -0.04875030368566513,
+          -0.1474500149488449,
+          -0.06445247679948807
+        ],
+        [
+          0.048750508576631546,
+          0.0025000046007335186,
+          0.06445247679948807
+        ]
+      ],
+      "sourceSha256": "5ba6bbc888e630550140d3c26763f10206da8c8bd30ed886b8ede41c61f57a31",
+      "resourceSha256": "524d9ae9dc1ca8c69438d4a8e17aff2302e797c4284658f66dc7e5ec3ba647b7"
+    },
+    {
+      "body": "pelvis",
+      "sourceMesh": "pelvis_contour_link",
+      "resource": "assets/mujobots/robots/g1/visuals/01_pelvis_pelvis_contour_link.rvmesh",
+      "color": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ],
+      "metallic": 0.1,
+      "smoothness": 0.3,
+      "triangles": 36102,
+      "vertices": 107675,
+      "bounds": [
+        [
+          -0.058128051459789276,
+          -0.15200547873973846,
+          -0.0677763894200325
+        ],
+        [
+          0.061431244015693665,
+          -0.02776389941573143,
+          0.06776073575019836
+        ]
+      ],
+      "sourceSha256": "5cc5c2c7a312329e3feeb2b03d3fc09fc29705bd01864f6767e51be959662420",
+      "resourceSha256": "a0573d5bf1f564a11e2068fa3221c3585f850348b924d5a11882c02eef6abdad"
+    },
+    {
+      "body": "left_hip_pitch_link",
+      "sourceMesh": "left_hip_pitch_link",
+      "resource": "assets/mujobots/robots/g1/visuals/02_left_hip_pitch_link_left_hip_pitch_link.rvmesh",
+      "color": [
+        0.2,
+        0.2,
+        0.2,
+        1.0
+      ],
+      "metallic": 0.1,
+      "smoothness": 0.3,
+      "triangles": 3632,
+      "vertices": 10534,
+      "bounds": [
+        [
+          -0.04231603071093559,
+          -0.08004375547170639,
+          -0.09881081432104111
+        ],
+        [
+          0.04024069383740425,
+          0.03712092339992523,
+          -1.752833850288127e-10
+        ]
+      ],
+      "sourceSha256": "4725168105ee768ee31638ef22b53f6be2d7641bfd7cfefe803488d884776fa4",
+      "resourceSha256": "637f6a87d645dde543f3841e85697b592be85654087eb3e123a891dc41f0faa9"
+    },
+    {
+      "body": "left_hip_roll_link",
+      "sourceMesh": "left_hip_roll_link",
+      "resource": "assets/mujobots/robots/g1/visuals/03_left_hip_roll_link_left_hip_roll_link.rvmesh",
+      "color": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ],
+      "metallic": 0.1,
+      "smoothness": 0.3,
+      "triangles": 3842,
+      "vertices": 11482,
+      "bounds": [
+        [
+          -0.026318851858377457,
+          -0.12412407994270325,
+          -0.048774201422929764
+        ],
+        [
+          0.08016039431095123,
+          0.046484772115945816,
+          0.04911654815077782
+        ]
+      ],
+      "sourceSha256": "91f25922ee8a7c3152790051bebad17b4d9cd243569c38fe340285ff93a97acf",
+      "resourceSha256": "6315f623aa50c5153307d43decc4d7afa501e5dcaf170915ca2388ec79579938"
+    },
+    {
+      "body": "left_hip_yaw_link",
+      "sourceMesh": "left_hip_yaw_link",
+      "resource": "assets/mujobots/robots/g1/visuals/04_left_hip_yaw_link_left_hip_yaw_link.rvmesh",
+      "color": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ],
+      "metallic": 0.1,
+      "smoothness": 0.3,
+      "triangles": 5924,
+      "vertices": 17762,
+      "bounds": [
+        [
+          -0.1272493153810501,
+          -0.22623078525066376,
+          -0.0432993583381176
+        ],
+        [
+          0.05238468199968338,
+          7.070005914044941e-09,
+          0.045383282005786896
+        ]
+      ],
+      "sourceSha256": "a16d88aa6ddac8083aa7ad55ed317bea44b1fa003d314fba88965b7ed0f3b55b",
+      "resourceSha256": "f9ac91ef825ab9f7b655aa09c34e9ce759b9bf1cb3e8923035fc3f64ed2452fb"
+    },
+    {
+      "body": "left_knee_link",
+      "sourceMesh": "left_knee_link",
+      "resource": "assets/mujobots/robots/g1/visuals/05_left_knee_link_left_knee_link.rvmesh",
+      "color": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ],
+      "metallic": 0.1,
+      "smoothness": 0.3,
+      "triangles": 17096,
+      "vertices": 51020,
+      "bounds": [
+        [
+          -0.03989659249782562,
+          -0.3150727450847626,
+          -0.03581269457936287
+        ],
+        [
+          0.06391961872577667,
+          0.04004927724599838,
+          0.03588641807436943
+        ]
+      ],
+      "sourceSha256": "8d92b9e3d3a636761150bb8025e32514c4602b91c7028d523ee42b3e632de477",
+      "resourceSha256": "815ddf7e9534fb7c4efd1f8406498bbfd3cdf944c0d6ef5f01cb62e26cded45f"
+    },
+    {
+      "body": "left_ankle_pitch_link",
+      "sourceMesh": "left_ankle_pitch_link",
+      "resource": "assets/mujobots/robots/g1/visuals/06_left_ankle_pitch_link_left_ankle_pitch_link.rvmesh",
+      "color": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ],
+      "metallic": 0.1,
+      "smoothness": 0.3,
+      "triangles": 1422,
+      "vertices": 4057,
+      "bounds": [
+        [
+          -0.02449999935925007,
+          -0.02455790899693966,
+          -0.006557829678058624
+        ],
+        [
+          0.01150001771748066,
+          0.012889973819255829,
+          0.006442185025662184
+        ]
+      ],
+      "sourceSha256": "d49e3abc6f5b12e532062cd575b87b5ef40cd2a3fc18f54a1ca5bba4f773d51d",
+      "resourceSha256": "d565c1f6839aa6f5b510b345d3e7be3904e96067a6f4668941490ac7dbfe0c7a"
+    },
+    {
+      "body": "left_ankle_roll_link",
+      "sourceMesh": "left_ankle_roll_link",
+      "resource": "assets/mujobots/robots/g1/visuals/07_left_ankle_roll_link_left_ankle_roll_link.rvmesh",
+      "color": [
+        0.2,
+        0.2,
+        0.2,
+        1.0
+      ],
+      "metallic": 0.1,
+      "smoothness": 0.3,
+      "triangles": 13066,
+      "vertices": 39129,
+      "bounds": [
+        [
+          -0.06584136933088303,
+          -0.035409145057201385,
+          -0.03784090280532837
+        ],
+        [
+          0.14236535131931305,
+          0.023583902046084404,
+          0.03774179145693779
+        ]
+      ],
+      "sourceSha256": "c4092af943141d4d9f74232f3cfa345afc6565f46a077793b8ae0e68b39dc33f",
+      "resourceSha256": "7fc12da007c0d807f4e9594fe78a2454c0469a182562d13a55611eeb0a6a0415"
+    },
+    {
+      "body": "right_hip_pitch_link",
+      "sourceMesh": "right_hip_pitch_link",
+      "resource": "assets/mujobots/robots/g1/visuals/08_right_hip_pitch_link_right_hip_pitch_link.rvmesh",
+      "color": [
+        0.2,
+        0.2,
+        0.2,
+        1.0
+      ],
+      "metallic": 0.1,
+      "smoothness": 0.3,
+      "triangles": 3624,
+      "vertices": 10533,
+      "bounds": [
+        [
+          -0.04231603071093559,
+          -0.08004375547170639,
+          1.752833850288127e-10
+        ],
+        [
+          0.04024069383740425,
+          0.03712008520960808,
+          0.09881081432104111
+        ]
+      ],
+      "sourceSha256": "e4f3c99d7f4a7d34eadbef9461fc66e3486cb5442db1ec50c86317d459f1a9c6",
+      "resourceSha256": "02962acc36dedee22ad489c32f8516dcfdd318622715f6cd90fb8316118abf65"
+    },
+    {
+      "body": "right_hip_roll_link",
+      "sourceMesh": "right_hip_roll_link",
+      "resource": "assets/mujobots/robots/g1/visuals/09_right_hip_roll_link_right_hip_roll_link.rvmesh",
+      "color": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ],
+      "metallic": 0.1,
+      "smoothness": 0.3,
+      "triangles": 3852,
+      "vertices": 11512,
+      "bounds": [
+        [
+          -0.026318851858377457,
+          -0.12412407994270325,
+          -0.04911654815077782
+        ],
+        [
+          0.08016039431095123,
+          0.046484772115945816,
+          0.048774201422929764
+        ]
+      ],
+      "sourceSha256": "4c254ef66a356f492947f360dd931965477b631e3fcc841f91ccc46d945d54f6",
+      "resourceSha256": "61f0f1c9a67e397ff76dd849ba4dc15fe7ebcfa2e8dcc4993d39d1b35a818cf0"
+    },
+    {
+      "body": "right_hip_yaw_link",
+      "sourceMesh": "right_hip_yaw_link",
+      "resource": "assets/mujobots/robots/g1/visuals/10_right_hip_yaw_link_right_hip_yaw_link.rvmesh",
+      "color": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ],
+      "metallic": 0.1,
+      "smoothness": 0.3,
+      "triangles": 5924,
+      "vertices": 17762,
+      "bounds": [
+        [
+          -0.1272493153810501,
+          -0.22623078525066376,
+          -0.045383282005786896
+        ],
+        [
+          0.05238468199968338,
+          7.070005914044941e-09,
+          0.0432993583381176
+        ]
+      ],
+      "sourceSha256": "e479c2936ca2057e9eb2f7dff6c189b7419d7b8484dea0b298cbb36a2a6aa668",
+      "resourceSha256": "415c8022d03cce6d76707ebc2a39ccac30225c8b43b33a43f2d24f4b4c150e77"
+    },
+    {
+      "body": "right_knee_link",
+      "sourceMesh": "right_knee_link",
+      "resource": "assets/mujobots/robots/g1/visuals/11_right_knee_link_right_knee_link.rvmesh",
+      "color": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ],
+      "metallic": 0.1,
+      "smoothness": 0.3,
+      "triangles": 17044,
+      "vertices": 50872,
+      "bounds": [
+        [
+          -0.03989659249782562,
+          -0.3150727450847626,
+          -0.03588281199336052
+        ],
+        [
+          0.06391961872577667,
+          0.04004927724599838,
+          0.035813167691230774
+        ]
+      ],
+      "sourceSha256": "63c4008449c9bbe701a6e2b557b7a252e90cf3a5abcf54cee46862b9a69f8ec8",
+      "resourceSha256": "1f825dcd43069bce3bedb9b5274cfaf453e78eb61be188ce0b0d9dffd18574df"
+    },
+    {
+      "body": "right_ankle_pitch_link",
+      "sourceMesh": "right_ankle_pitch_link",
+      "resource": "assets/mujobots/robots/g1/visuals/12_right_ankle_pitch_link_right_ankle_pitch_link.rvmesh",
+      "color": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ],
+      "metallic": 0.1,
+      "smoothness": 0.3,
+      "triangles": 1422,
+      "vertices": 4049,
+      "bounds": [
+        [
+          -0.02449999935925007,
+          -0.02455790899693966,
+          -0.006442185025662184
+        ],
+        [
+          0.01150001771748066,
+          0.012889973819255829,
+          0.006557829678058624
+        ]
+      ],
+      "sourceSha256": "15be426539ec1be70246d4d82a168806db64a41301af8b35c197a33348c787a9",
+      "resourceSha256": "75fb4ee925805b7018cc88e2d50ea0f50a455c0e027021cced6ab70e83e39d4d"
+    },
+    {
+      "body": "right_ankle_roll_link",
+      "sourceMesh": "right_ankle_roll_link",
+      "resource": "assets/mujobots/robots/g1/visuals/13_right_ankle_roll_link_right_ankle_roll_link.rvmesh",
+      "color": [
+        0.2,
+        0.2,
+        0.2,
+        1.0
+      ],
+      "metallic": 0.1,
+      "smoothness": 0.3,
+      "triangles": 13074,
+      "vertices": 39151,
+      "bounds": [
+        [
+          -0.06584136933088303,
+          -0.035409145057201385,
+          -0.03774179145693779
+        ],
+        [
+          0.14236535131931305,
+          0.023583902046084404,
+          0.03784090280532837
+        ]
+      ],
+      "sourceSha256": "4b66222ea56653e627711b56d0a8949b4920da5df091da0ceb343f54e884e3a5",
+      "resourceSha256": "9c6f203addb60b43a50812eac476cd1807b0ffc5df136f376fb67f1c5aa31cb0"
+    },
+    {
+      "body": "waist_yaw_link",
+      "sourceMesh": "waist_yaw_link",
+      "resource": "assets/mujobots/robots/g1/visuals/14_waist_yaw_link_waist_yaw_link.rvmesh",
+      "color": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ],
+      "metallic": 0.1,
+      "smoothness": 0.3,
+      "triangles": 6724,
+      "vertices": 13513,
+      "bounds": [
+        [
+          -0.04249987378716469,
+          0.0003520474710967392,
+          -0.042462270706892014
+        ],
+        [
+          0.042368583381175995,
+          0.046352848410606384,
+          0.042468879371881485
+        ]
+      ],
+      "sourceSha256": "2883f20e03f09b669b5b4ce10677ee6b5191c0934b584d7cbaef2d0662856ffb",
+      "resourceSha256": "e06b8d4b1b6e0a518e8553c3bc2bf00d99e2422d5d8196770416f05817429f40"
+    },
+    {
+      "body": "waist_roll_link",
+      "sourceMesh": "waist_roll_link",
+      "resource": "assets/mujobots/robots/g1/visuals/15_waist_roll_link_waist_roll_link.rvmesh",
+      "color": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ],
+      "metallic": 0.1,
+      "smoothness": 0.3,
+      "triangles": 482,
+      "vertices": 720,
+      "bounds": [
+        [
+          -0.010002080351114273,
+          -0.010000145994126797,
+          -0.011001885868608952
+        ],
+        [
+          0.010002371855080128,
+          0.028945442289114,
+          0.01100226491689682
+        ]
+      ],
+      "sourceSha256": "34f0aa73f41131230be4d25876c944fdf6c24d62553f199ff8b980c15e8913df",
+      "resourceSha256": "253254c792e149c2462d83851738f7816b4fca34c47d2f1e3c5a1c1ee99c0ad0"
+    },
+    {
+      "body": "torso_link",
+      "sourceMesh": "torso_link",
+      "resource": "assets/mujobots/robots/g1/visuals/16_torso_link_torso_link.rvmesh",
+      "color": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ],
+      "metallic": 0.1,
+      "smoothness": 0.3,
+      "triangles": 44658,
+      "vertices": 121121,
+      "bounds": [
+        [
+          -0.06664290279150009,
+          -0.009939233772456646,
+          -0.10771457850933075
+        ],
+        [
+          0.08362693339586258,
+          0.30036330223083496,
+          0.10771293193101883
+        ]
+      ],
+      "sourceSha256": "e96d023f0368a4e3450b86ca5d4f10227d8141156a373e7da8cb3c93266523e0",
+      "resourceSha256": "52e7e0db7a5214cfe182d3dd7f81d5e4f4af438e782927215d3f2782733e2d46"
+    },
+    {
+      "body": "torso_link",
+      "sourceMesh": "logo_link",
+      "resource": "assets/mujobots/robots/g1/visuals/17_torso_link_logo_link.rvmesh",
+      "color": [
+        0.2,
+        0.2,
+        0.2,
+        1.0
+      ],
+      "metallic": 0.1,
+      "smoothness": 0.3,
+      "triangles": 4866,
+      "vertices": 14598,
+      "bounds": [
+        [
+          -0.06861061628961564,
+          0.20297878003120423,
+          -0.07480008900165558
+        ],
+        [
+          0.08078645143604278,
+          0.23217292642593385,
+          0.07450834661722183
+        ]
+      ],
+      "sourceSha256": "8571a0a19bc4916fa55f91449f51d5fdefd751000054865a842449429d5f155b",
+      "resourceSha256": "0e68a9b4b173b3c44ec47290ae8f56fe43b64cf73146f9b07d76016092930f65"
+    },
+    {
+      "body": "torso_link",
+      "sourceMesh": "head_link",
+      "resource": "assets/mujobots/robots/g1/visuals/18_torso_link_head_link.rvmesh",
+      "color": [
+        0.2,
+        0.2,
+        0.2,
+        1.0
+      ],
+      "metallic": 0.1,
+      "smoothness": 0.3,
+      "triangles": 6750,
+      "vertices": 20238,
+      "bounds": [
+        [
+          -0.062458522879123686,
+          0.27078836178779603,
+          -0.07788655906915665
+        ],
+        [
+          0.07776272270774841,
+          0.4765643677711487,
+          0.07770642638206482
+        ]
+      ],
+      "sourceSha256": "d297328b3569fc85074355e76cba6c889d19de5361224bcd3c5b8ce82e13b9b6",
+      "resourceSha256": "802c7cfc51a066a8b0253cbd6b7e513a2282a803e4a75546fd4b6b6cb24b2812"
+    },
+    {
+      "body": "torso_link",
+      "sourceMesh": "waist_support_link",
+      "resource": "assets/mujobots/robots/g1/visuals/19_torso_link_waist_support_link.rvmesh",
+      "color": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ],
+      "metallic": 0.1,
+      "smoothness": 0.3,
+      "triangles": 3008,
+      "vertices": 9024,
+      "bounds": [
+        [
+          -0.05361644949817657,
+          -0.043117962308228015,
+          -0.06749820709228516
+        ],
+        [
+          0.06301473800039291,
+          -0.0018066600859165186,
+          0.067332923412323
+        ]
+      ],
+      "sourceSha256": "1fae9e1bb609848a1667d32eed8d6083ae443538a306843056a2a660f1b2926a",
+      "resourceSha256": "df5f4da3b6ba33f8fbc323ffdc952b098f8f78ac7a2cb71b4ca56d4b20d17484"
+    },
+    {
+      "body": "left_shoulder_pitch_link",
+      "sourceMesh": "left_shoulder_pitch_link",
+      "resource": "assets/mujobots/robots/g1/visuals/20_left_shoulder_pitch_link_left_shoulder_pitch_link.rvmesh",
+      "color": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ],
+      "metallic": 0.1,
+      "smoothness": 0.3,
+      "triangles": 3534,
+      "vertices": 10373,
+      "bounds": [
+        [
+          -0.031012414023280144,
+          -0.050329867750406265,
+          -0.0744975134730339
+        ],
+        [
+          0.031035970896482468,
+          0.040049511939287186,
+          7.454270978257682e-09
+        ]
+      ],
+      "sourceSha256": "f0d1cfd02fcf0d42f95e678eeca33da3afbcc366ffba5c052847773ec4f31d52",
+      "resourceSha256": "4daa56181c3a0960dc93488d31351c9302ec51a75509a87de9a287633dae6a07"
+    },
+    {
+      "body": "left_shoulder_roll_link",
+      "sourceMesh": "left_shoulder_roll_link",
+      "resource": "assets/mujobots/robots/g1/visuals/21_left_shoulder_roll_link_left_shoulder_roll_link.rvmesh",
+      "color": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ],
+      "metallic": 0.1,
+      "smoothness": 0.3,
+      "triangles": 8004,
+      "vertices": 23112,
+      "bounds": [
+        [
+          -0.040152646601200104,
+          -0.10319999605417252,
+          -0.03994247317314148
+        ],
+        [
+          0.04103577136993408,
+          0.03342677280306816,
+          0.03291530907154083
+        ]
+      ],
+      "sourceSha256": "fb9df21687773522598dc384f1a2945c7519f11cbc8bd372a49170316d6eee88",
+      "resourceSha256": "81f9837146ebecac14382cf732cbfac0302ac4c15b34b1bce993d549a7693356"
+    },
+    {
+      "body": "left_shoulder_yaw_link",
+      "sourceMesh": "left_shoulder_yaw_link",
+      "resource": "assets/mujobots/robots/g1/visuals/22_left_shoulder_yaw_link_left_shoulder_yaw_link.rvmesh",
+      "color": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ],
+      "metallic": 0.1,
+      "smoothness": 0.3,
+      "triangles": 4982,
+      "vertices": 14477,
+      "bounds": [
+        [
+          -0.032810695469379425,
+          -0.11369692534208298,
+          -0.03310637176036835
+        ],
+        [
+          0.048374809324741364,
+          0.031574152410030365,
+          0.04141250625252724
+        ]
+      ],
+      "sourceSha256": "1aa97e9748e924336567992181f78c7cd0652fd52a4afcca3df6b2ef6f9e712e",
+      "resourceSha256": "5a3d821d167c1780b159bf8861373f27b00cf28e1df29dcd7283a5404be388d3"
+    },
+    {
+      "body": "left_elbow_link",
+      "sourceMesh": "left_elbow_link",
+      "resource": "assets/mujobots/robots/g1/visuals/23_left_elbow_link_left_elbow_link.rvmesh",
+      "color": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ],
+      "metallic": 0.1,
+      "smoothness": 0.3,
+      "triangles": 1774,
+      "vertices": 5284,
+      "bounds": [
+        [
+          -0.029775112867355347,
+          -0.04543027654290199,
+          -0.03477716073393822
+        ],
+        [
+          0.10000001639127731,
+          0.029775114730000496,
+          0.03125531226396561
+        ]
+      ],
+      "sourceSha256": "fa752198accd104d5c4c3a01382e45165b944fbbc5acce085059223324e5bed3",
+      "resourceSha256": "3bb66df8c4a54b9ab55dd7f8f43d9b683b0964425fdc78d8db8c234d63bc7d34"
+    },
+    {
+      "body": "left_wrist_roll_link",
+      "sourceMesh": "left_wrist_roll_link",
+      "resource": "assets/mujobots/robots/g1/visuals/24_left_wrist_roll_link_left_wrist_roll_link.rvmesh",
+      "color": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ],
+      "metallic": 0.1,
+      "smoothness": 0.3,
+      "triangles": 7122,
+      "vertices": 20488,
+      "bounds": [
+        [
+          -4.373005372393509e-15,
+          -0.02999999187886715,
+          -0.029999999329447746
+        ],
+        [
+          0.05599305406212807,
+          0.02999999187886715,
+          0.030494267120957375
+        ]
+      ],
+      "sourceSha256": "edc387c9a0ba8c2237e9b296d32531426fabeb6f53e58df45c76106bca74148c",
+      "resourceSha256": "d8b8c950b9ecb8557ef4d2c6db2421a6c147503047e41dd7b9058d7f3ebcbc4c"
+    },
+    {
+      "body": "left_wrist_pitch_link",
+      "sourceMesh": "left_wrist_pitch_link",
+      "resource": "assets/mujobots/robots/g1/visuals/25_left_wrist_pitch_link_left_wrist_pitch_link.rvmesh",
+      "color": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ],
+      "metallic": 0.1,
+      "smoothness": 0.3,
+      "triangles": 1718,
+      "vertices": 4887,
+      "bounds": [
+        [
+          -0.02850000001490116,
+          -0.028490660712122917,
+          -0.028490660712122917
+        ],
+        [
+          0.07450000196695328,
+          0.028490660712122917,
+          0.028490660712122917
+        ]
+      ],
+      "sourceSha256": "b251d8e05047f695d0f536cd78c11973cfa4e78d08cfe82759336cc3471de3a9",
+      "resourceSha256": "1a65512c7dafabfde3e9b779c0b278327000e96ab6c6c89ea0bb6d47a403b786"
+    },
+    {
+      "body": "left_wrist_yaw_link",
+      "sourceMesh": "left_wrist_yaw_link",
+      "resource": "assets/mujobots/robots/g1/visuals/26_left_wrist_yaw_link_left_wrist_yaw_link.rvmesh",
+      "color": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ],
+      "metallic": 0.1,
+      "smoothness": 0.3,
+      "triangles": 6372,
+      "vertices": 18376,
+      "bounds": [
+        [
+          -0.0179926548153162,
+          -0.030494192615151405,
+          -0.030000001192092896
+        ],
+        [
+          0.04150019958615303,
+          0.029999999329447746,
+          0.023864509537816048
+        ]
+      ],
+      "sourceSha256": "83f8fb3a726bf9613d65dd14f0f447cb918c3c95b3938042a0c9c09749267d3b",
+      "resourceSha256": "d931eb51fdf5178aef7742d44c1fb60466746d1a08b2928aa888910972096b4b"
+    },
+    {
+      "body": "left_wrist_yaw_link",
+      "sourceMesh": "left_rubber_hand",
+      "resource": "assets/mujobots/robots/g1/visuals/27_left_wrist_yaw_link_left_rubber_hand.rvmesh",
+      "color": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ],
+      "metallic": 0.1,
+      "smoothness": 0.3,
+      "triangles": 45748,
+      "vertices": 137016,
+      "bounds": [
+        [
+          0.04149997219118697,
+          -0.043028898537158966,
+          -0.021651477992534637
+        ],
+        [
+          0.17332935118675233,
+          0.06344989687204361,
+          0.044906063497066495
+        ]
+      ],
+      "sourceSha256": "cff2221a690fa69303f61fce68f2d155c1517b52efb6ca9262dd56e0bc6e70fe",
+      "resourceSha256": "1250c0f7708ae4d21c62304d63a3537a8e552bd631abb9047790f7db32856acd"
+    },
+    {
+      "body": "right_shoulder_pitch_link",
+      "sourceMesh": "right_shoulder_pitch_link",
+      "resource": "assets/mujobots/robots/g1/visuals/28_right_shoulder_pitch_link_right_shoulder_pitch_link.rvmesh",
+      "color": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ],
+      "metallic": 0.1,
+      "smoothness": 0.3,
+      "triangles": 3534,
+      "vertices": 10373,
+      "bounds": [
+        [
+          -0.031012414023280144,
+          -0.050329867750406265,
+          -7.454257655581387e-09
+        ],
+        [
+          0.031035970896482468,
+          0.040049511939287186,
+          0.0744975134730339
+        ]
+      ],
+      "sourceSha256": "24cdb387e0128dfe602770a81c56cdce3a0181d34d039a11d1aaf8819b7b8c02",
+      "resourceSha256": "89da902d9b4adf025ca46a8f1d0861217135380fcdcfa71dc78ad8d412220acb"
+    },
+    {
+      "body": "right_shoulder_roll_link",
+      "sourceMesh": "right_shoulder_roll_link",
+      "resource": "assets/mujobots/robots/g1/visuals/29_right_shoulder_roll_link_right_shoulder_roll_link.rvmesh",
+      "color": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ],
+      "metallic": 0.1,
+      "smoothness": 0.3,
+      "triangles": 8036,
+      "vertices": 23306,
+      "bounds": [
+        [
+          -0.04015251621603966,
+          -0.10319999605417252,
+          -0.03291530907154083
+        ],
+        [
+          0.04103577136993408,
+          0.03342677280306816,
+          0.03994247317314148
+        ]
+      ],
+      "sourceSha256": "962b97c48f9ce9e8399f45dd9522e0865d19aa9fd299406b2d475a8fc4a53e81",
+      "resourceSha256": "33286c493589bcea28b07373fc6bb6d8604823db49e98dda8f0ddd4475b38303"
+    },
+    {
+      "body": "right_shoulder_yaw_link",
+      "sourceMesh": "right_shoulder_yaw_link",
+      "resource": "assets/mujobots/robots/g1/visuals/30_right_shoulder_yaw_link_right_shoulder_yaw_link.rvmesh",
+      "color": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ],
+      "metallic": 0.1,
+      "smoothness": 0.3,
+      "triangles": 4998,
+      "vertices": 14567,
+      "bounds": [
+        [
+          -0.032810695469379425,
+          -0.11369692534208298,
+          -0.04141250625252724
+        ],
+        [
+          0.048374809324741364,
+          0.031574152410030365,
+          0.03310637176036835
+        ]
+      ],
+      "sourceSha256": "a0b76489271da0c72461a344c9ffb0f0c6e64f019ea5014c1624886c442a2fe5",
+      "resourceSha256": "4a2cf0742327179cdd3e822c0b310a0ba5198224f4938ed1e2fbcc135ff471da"
+    },
+    {
+      "body": "right_elbow_link",
+      "sourceMesh": "right_elbow_link",
+      "resource": "assets/mujobots/robots/g1/visuals/31_right_elbow_link_right_elbow_link.rvmesh",
+      "color": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ],
+      "metallic": 0.1,
+      "smoothness": 0.3,
+      "triangles": 1774,
+      "vertices": 5284,
+      "bounds": [
+        [
+          -0.029775112867355347,
+          -0.04543027654290199,
+          -0.03125531226396561
+        ],
+        [
+          0.10000001639127731,
+          0.029775114730000496,
+          0.03477716073393822
+        ]
+      ],
+      "sourceSha256": "1be925d7aa268bb8fddf5362b9173066890c7d32092c05638608126e59d1e2ab",
+      "resourceSha256": "e7be0f6200e39206e42dd6c33db5587ea7422bd1cb5227796a198a640669490b"
+    },
+    {
+      "body": "right_wrist_roll_link",
+      "sourceMesh": "right_wrist_roll_link",
+      "resource": "assets/mujobots/robots/g1/visuals/32_right_wrist_roll_link_right_wrist_roll_link.rvmesh",
+      "color": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ],
+      "metallic": 0.1,
+      "smoothness": 0.3,
+      "triangles": 7120,
+      "vertices": 20802,
+      "bounds": [
+        [
+          -4.373005372393509e-15,
+          -0.02999999187886715,
+          -0.030494267120957375
+        ],
+        [
+          0.05599305406212807,
+          0.02999999187886715,
+          0.029999999329447746
+        ]
+      ],
+      "sourceSha256": "a7ee9212ff5b94d6cb7f52bb1bbf3f352194d5b598acff74f4c77d340c5b344f",
+      "resourceSha256": "aa6a877a5ca46b64d02413f7396d9d6a03e77f90790e4367269a139f149bdf3a"
+    },
+    {
+      "body": "right_wrist_pitch_link",
+      "sourceMesh": "right_wrist_pitch_link",
+      "resource": "assets/mujobots/robots/g1/visuals/33_right_wrist_pitch_link_right_wrist_pitch_link.rvmesh",
+      "color": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ],
+      "metallic": 0.1,
+      "smoothness": 0.3,
+      "triangles": 1590,
+      "vertices": 4538,
+      "bounds": [
+        [
+          -0.02850000187754631,
+          -0.028490660712122917,
+          -0.028490660712122917
+        ],
+        [
+          0.07450000196695328,
+          0.028490660712122917,
+          0.028490660712122917
+        ]
+      ],
+      "sourceSha256": "d22f8f3b3127f15a63e5be1ee273cd5075786c3142f1c3d9f76cbf43d2a26477",
+      "resourceSha256": "5fa14f36b12ae1dfa33b298b906060bc819275e88060c3e77aea8475462a97d1"
+    },
+    {
+      "body": "right_wrist_yaw_link",
+      "sourceMesh": "right_wrist_yaw_link",
+      "resource": "assets/mujobots/robots/g1/visuals/34_right_wrist_yaw_link_right_wrist_yaw_link.rvmesh",
+      "color": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ],
+      "metallic": 0.1,
+      "smoothness": 0.3,
+      "triangles": 6828,
+      "vertices": 19526,
+      "bounds": [
+        [
+          -0.0179926548153162,
+          -0.030494192615151405,
+          -0.023864509537816048
+        ],
+        [
+          0.04150019958615303,
+          0.029999999329447746,
+          0.029999999329447746
+        ]
+      ],
+      "sourceSha256": "bc9dece2d12509707e0057ba2e48df8f3d56db0c79410212963a25e8a50f61a6",
+      "resourceSha256": "2c56d1d1530106487bc0a2eec52d5cff18b87fe351cfe2523cf6ef30cd341309"
+    },
+    {
+      "body": "right_wrist_yaw_link",
+      "sourceMesh": "right_rubber_hand",
+      "resource": "assets/mujobots/robots/g1/visuals/35_right_wrist_yaw_link_right_rubber_hand.rvmesh",
+      "color": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ],
+      "metallic": 0.1,
+      "smoothness": 0.3,
+      "triangles": 43852,
+      "vertices": 131380,
+      "bounds": [
+        [
+          0.041499971277359736,
+          -0.043028924614191055,
+          -0.044906063497066495
+        ],
+        [
+          0.17332809948921205,
+          0.06344989687204361,
+          0.021651476129889487
+        ]
+      ],
+      "sourceSha256": "99533b778bca6246144fa511bb9d4e555e075c641f2a0251e04372869cd99d67",
+      "resourceSha256": "3378e4ed7f5c84924c057bbd1d3b337e31004cddaa24de7367b5e84d92635f97"
+    }
+  ]
+}

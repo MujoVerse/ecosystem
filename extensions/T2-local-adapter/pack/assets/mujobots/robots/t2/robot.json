@@ -1,0 +1,176 @@
+{
+  "format": "mujobots-robot",
+  "version": 1,
+  "id": "t2",
+  "kind": "builtin:t2",
+  "name": {
+    "en": "Booster T2",
+    "zh": "Booster T2"
+  },
+  "category": "humanoid",
+  "mjcf": "model/T2_v1p2_31dof.xml",
+  "joints": {
+    "profile": "profile.json",
+    "names": "T2_JOINTS",
+    "bodies": "body_names",
+    "defaults": "T2_DEFAULTS",
+    "kp": "T2_KP",
+    "kd": "T2_KD",
+    "policyIndices": "T2_POLICY_INDICES"
+  },
+  "width": 1.2,
+  "height": 1.7,
+  "capabilities": {
+    "walk": [
+      -3.0,
+      5.0,
+      2.4,
+      4.4
+    ],
+    "head": [
+      -1.13446,
+      1.13446,
+      -0.349066,
+      0.436332
+    ],
+    "recovery": true,
+    "dribble": false,
+    "shotSpeed": [
+      1,
+      9
+    ]
+  },
+  "visual": {
+    "file": "manifest.json",
+    "headBodies": [
+      "head_pitch_link",
+      "head_yaw_link"
+    ],
+    "tintMaterials": [
+      "TorsoSurface",
+      "TitaniumShell"
+    ],
+    "repeatMaterials": [
+      "HeadSurface"
+    ],
+    "number": {
+      "body": "trunk",
+      "front": 0.153,
+      "back": -0.085,
+      "height": 0.15,
+      "scale": 0.004
+    }
+  },
+  "parameters": {
+    "manifest": "manifest.json",
+    "walk": "walk.rvmlp",
+    "recoveryProfile": "recovery-profile.json",
+    "supine": "recovery-supine.rvmlp",
+    "prone": "recovery-prone.rvmlp"
+  },
+  "speed_profile": "default",
+  "speed_limits": {
+    "default": {
+      "walk": [
+        -3.0,
+        5.0,
+        2.4,
+        4.4
+      ],
+      "basis": {
+        "kind": "measured",
+        "report": "docs/evidence/speed-limits-20261117.json",
+        "report_sha256": "645f4f0f137d5d25a35862b013a0791ba4921a9aec89761d0b8732a341acc3ed",
+        "protocol": "2 s stand; 2 s linear ramp; 2 s settle; 10 s measure; 2 s stop; 2 joint/tilt perturbation seeds",
+        "scope": "Single-axis flat-ground command bounds, not an absolute physical maximum or a combined-command guarantee",
+        "units": [
+          "m/s",
+          "m/s",
+          "rad/s"
+        ],
+        "seeds": [
+          317,
+          851
+        ],
+        "measurement_seconds": 10,
+        "friction": [
+          0.8,
+          0.005,
+          0.0001
+        ],
+        "directional_limits": [
+          5.0,
+          3.0,
+          2.4,
+          2.7,
+          4.6,
+          4.4
+        ],
+        "search_ceiling": [
+          6.0,
+          3.0,
+          3.0,
+          3.0,
+          6.0,
+          6.0
+        ],
+        "boundaries": [
+          {
+            "direction": 0,
+            "command": 5.0,
+            "measured_speeds": [
+              4.644412491168151,
+              4.6531578128980575
+            ],
+            "minimum_upright": 0.946335092829325
+          },
+          {
+            "direction": 1,
+            "command": -3.0,
+            "measured_speeds": [
+              -3.2769702499337954,
+              -3.274523437640486
+            ],
+            "minimum_upright": 0.8943282016895084
+          },
+          {
+            "direction": 2,
+            "command": 2.4,
+            "measured_speeds": [
+              2.5511083071046032,
+              2.5472259085528877
+            ],
+            "minimum_upright": 0.9737760664517681
+          },
+          {
+            "direction": 3,
+            "command": -2.4,
+            "measured_speeds": [
+              -2.72486375841981,
+              -2.721847479666775
+            ],
+            "minimum_upright": 0.9734621365850074
+          },
+          {
+            "direction": 4,
+            "command": 4.4,
+            "measured_speeds": [
+              4.36517007062919,
+              4.366739023376026
+            ],
+            "minimum_upright": 0.9388938321771637
+          },
+          {
+            "direction": 5,
+            "command": -4.4,
+            "measured_speeds": [
+              -4.41663619920809,
+              -4.417965310428029
+            ],
+            "minimum_upright": 0.9612592944373047
+          }
+        ]
+      }
+    }
+  }
+}

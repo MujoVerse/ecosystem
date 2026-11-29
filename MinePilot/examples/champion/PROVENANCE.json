@@ -1,0 +1,28 @@
+{
+  "repository": "https://github.com/BoosterRobotics/sim-3v3-simple-framework",
+  "commit": "b67be8dfa93d2ff0bffbbc8a438369fee63c63c2",
+  "license": "MIT",
+  "copyright": "Copyright (c) 2026 李奇",
+  "files": {
+    "LICENSE": "33a09447ccd31710eaa0b1d5117fff61bd97b712b3ec2fdd4c23fed25d1bb155",
+    "agent.toml": "832a5aba7d9a0755eb620e10c3f63ed14646b11af772309f9da3453b05dff390",
+    "src/__init__.py": "2f837a2561fbf836b5e4190774180f053c8c4fe982b57566149491222edd3533",
+    "src/framework/__init__.py": "676b679ef460f4b3b1e7f2b37bfa2f0d7120528416a098b3dc7a39dbfb997733",
+    "src/framework/agent.py": "543651291ed73474c37d7a4081391431ced39f60d85f76b7f84d0ca2863bbf28",
+    "src/framework/config.py": "d8629c4419fe46f25bdd9b6bb1ba7efbfbe1664e69cc13327cee7e5d85d52c04",
+    "src/framework/debugdraw.py": "5ca7fcfa37759cd9f2e21442cd1761c26665d0ee57e734003ca451f741c75ae2",
+    "src/framework/game_codec.py": "4ed4de2ec844c5cf9cdc2e88e194a8a22fd4bbbd26cd0eb47bddd047d8fc68f0",
+    "src/framework/log_publisher.py": "505b532d2e23a15eab24811d5fef8bc4161bc828f530c7ea888a571ef1b1cb7c",
+    "src/framework/robot_backend.py": "dc7540cf0f8c4c38390af734a13e89f0d8f61c9174b8c4c38756a1011bcb53e4",
+    "src/framework/ros_source.py": "306cebf1f8d05c83da0e34503bd5401ee89796375738269cdaec2c7b97edfd36",
+    "src/framework/runtime.py": "c048c68f77ae298a40d707bb009e57745097a0db2326b5cdd8c5ad8c9970df6a",
+    "src/framework/types.py": "84e61a77b297e2c54835b19c2a108e6320eed4786e72abb89364cf5afa6b28e0",
+    "src/main.py": "599997e9aeeeb4de37c893a2eafaef7ddb068ee027736f28314920f71fa0629e",
+    "src/param.py": "60ecda1f63fe7b651e403734b0e98d0c174d24e833922a1da37caf8e6f3b6339",
+    "src/player.py": "a7f7da8acd6bd717a6273d026739f74e116a1a895b163a3ee3f891cdbdc75061",
+    "src/utils/__init__.py": "ff33f53cef2f30fd7846e5e5c9892edc0a5965d915bb6384b31b22140ce6492c",
+    "src/utils/geom.py": "9d99b323c34a734449f3cdbe5d29fbe68594f9277215e85f7d8db49e223fb49b",
+    "src/utils/obstacles.py": "a61da04f5d0f57dcda6cc04f139deac46d4c48bc3ebd71c7ea2deef8d0cf9a75",
+    "src/utils/path_planner.py": "d6be951edba278572be772d4cff2d137df2e4406fdf7418612fa984b299120ef"
+  }
+}

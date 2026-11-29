@@ -1,0 +1,14 @@
+.gradle/
+build/
+run/
+run-gametest/
+run-bridge-e2e/
+.runtime/
+.tools/
+*.log
+__pycache__/
+python/.venv/
+python/.pytest_cache/
+python/*.egg-info/
+python/dist/
+.DS_Store

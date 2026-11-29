@@ -1,0 +1,313 @@
+{
+ "format": "mujobots-exhibit",
+ "version": 1,
+ "id": "robotis_op3",
+ "name": "ROBOTIS OP3",
+ "nameZh": "ROBOTIS OP3 人形机器人",
+ "maker": "ROBOTIS",
+ "year": null,
+ "category": "humanoid",
+ "dof": 20,
+ "heightMetres": 0.51,
+ "blurb": "A small open-platform humanoid robot built from Dynamixel servos.",
+ "blurbZh": "一款由 Dynamixel 舵机构成的小型开放平台人形机器人。",
+ "licenseSpdx": "Apache-2.0",
+ "licenseFile": "LICENSE",
+ "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/robotis_op3",
+ "sourceCommit": "98a70c569c4c1b6da467a20012f766ee1f8dc521",
+ "sourceModel": "mujoco_menagerie/robotis_op3/op3.xml",
+ "sourceModelSha256": "1dde379c581c2ad312453799ed7d588d10f5030355f061d7cbd246d8242f89ab",
+ "coordinateTransform": "MuJoCo (x,y,z) -> Minecraft (x,z,-y); link poses relative to root",
+ "bodies": [
+  "body_link",
+  "head_pan_link",
+  "head_tilt_link",
+  "l_sho_pitch_link",
+  "l_sho_roll_link",
+  "l_el_link",
+  "r_sho_pitch_link",
+  "r_sho_roll_link",
+  "r_el_link",
+  "l_hip_yaw_link",
+  "l_hip_roll_link",
+  "l_hip_pitch_link",
+  "l_knee_link",
+  "l_ank_pitch_link",
+  "l_ank_roll_link",
+  "r_hip_yaw_link",
+  "r_hip_roll_link",
+  "r_hip_pitch_link",
+  "r_knee_link",
+  "r_ank_pitch_link",
+  "r_ank_roll_link"
+ ],
+ "meshes": [
+  {
+   "body": "body_link",
+   "resource": "meshes/00_body_link.rvmesh",
+   "color": [
+    0.2,
+    0.2,
+    0.2,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "head_pan_link",
+   "resource": "meshes/01_head_pan_link.rvmesh",
+   "color": [
+    0.2,
+    0.2,
+    0.2,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "head_tilt_link",
+   "resource": "meshes/02_head_tilt_link.rvmesh",
+   "color": [
+    0.2,
+    0.2,
+    0.2,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "l_sho_pitch_link",
+   "resource": "meshes/03_l_sho_pitch_link.rvmesh",
+   "color": [
+    0.2,
+    0.2,
+    0.2,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "l_sho_roll_link",
+   "resource": "meshes/04_l_sho_roll_link.rvmesh",
+   "color": [
+    0.2,
+    0.2,
+    0.2,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "l_el_link",
+   "resource": "meshes/05_l_el_link.rvmesh",
+   "color": [
+    0.2,
+    0.2,
+    0.2,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "r_sho_pitch_link",
+   "resource": "meshes/06_r_sho_pitch_link.rvmesh",
+   "color": [
+    0.2,
+    0.2,
+    0.2,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "r_sho_roll_link",
+   "resource": "meshes/07_r_sho_roll_link.rvmesh",
+   "color": [
+    0.2,
+    0.2,
+    0.2,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "r_el_link",
+   "resource": "meshes/08_r_el_link.rvmesh",
+   "color": [
+    0.2,
+    0.2,
+    0.2,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "l_hip_yaw_link",
+   "resource": "meshes/09_l_hip_yaw_link.rvmesh",
+   "color": [
+    0.2,
+    0.2,
+    0.2,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "l_hip_roll_link",
+   "resource": "meshes/10_l_hip_roll_link.rvmesh",
+   "color": [
+    0.2,
+    0.2,
+    0.2,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "l_hip_pitch_link",
+   "resource": "meshes/11_l_hip_pitch_link.rvmesh",
+   "color": [
+    0.2,
+    0.2,
+    0.2,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "l_knee_link",
+   "resource": "meshes/12_l_knee_link.rvmesh",
+   "color": [
+    0.2,
+    0.2,
+    0.2,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "l_ank_pitch_link",
+   "resource": "meshes/13_l_ank_pitch_link.rvmesh",
+   "color": [
+    0.2,
+    0.2,
+    0.2,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "l_ank_roll_link",
+   "resource": "meshes/14_l_ank_roll_link.rvmesh",
+   "color": [
+    0.2,
+    0.2,
+    0.2,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "r_hip_yaw_link",
+   "resource": "meshes/15_r_hip_yaw_link.rvmesh",
+   "color": [
+    0.2,
+    0.2,
+    0.2,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "r_hip_roll_link",
+   "resource": "meshes/16_r_hip_roll_link.rvmesh",
+   "color": [
+    0.2,
+    0.2,
+    0.2,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "r_hip_pitch_link",
+   "resource": "meshes/17_r_hip_pitch_link.rvmesh",
+   "color": [
+    0.2,
+    0.2,
+    0.2,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "r_knee_link",
+   "resource": "meshes/18_r_knee_link.rvmesh",
+   "color": [
+    0.2,
+    0.2,
+    0.2,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "r_ank_pitch_link",
+   "resource": "meshes/19_r_ank_pitch_link.rvmesh",
+   "color": [
+    0.2,
+    0.2,
+    0.2,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "r_ank_roll_link",
+   "resource": "meshes/20_r_ank_roll_link.rvmesh",
+   "color": [
+    0.2,
+    0.2,
+    0.2,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  }
+ ],
+ "clips": {
+  "pose": {
+   "resource": "clips/pose.rmr",
+   "kind": "pose",
+   "frames": 1,
+   "fps": 1.0,
+   "loop": true,
+   "label": "pose"
+  }
+ },
+ "defaultClip": "pose",
+ "statistics": {
+  "vertices": 55851,
+  "triangles": 31355
+ }
+}

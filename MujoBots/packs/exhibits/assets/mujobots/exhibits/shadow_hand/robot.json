@@ -1,0 +1,359 @@
+{
+ "format": "mujobots-exhibit",
+ "version": 1,
+ "id": "shadow_hand",
+ "name": "Shadow Dexterous Hand",
+ "nameZh": "Shadow 灵巧手",
+ "maker": "Shadow Robot Company",
+ "year": 2005,
+ "category": "hand",
+ "dof": 24,
+ "heightMetres": 0.448,
+ "blurb": "A tendon-driven anthropomorphic robot hand with 20 actuated degrees of freedom.",
+ "blurbZh": "一款腱驱动的仿人机械手，具有 20 个主动自由度。",
+ "licenseSpdx": "Apache-2.0",
+ "licenseFile": "LICENSE",
+ "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/shadow_hand",
+ "sourceCommit": "98a70c569c4c1b6da467a20012f766ee1f8dc521",
+ "sourceModel": "mujoco_menagerie/shadow_hand/right_hand.xml",
+ "sourceModelSha256": "ac14d09dd12b62c3ca62233d0ac646101cc718146dda76e26d0b993a91abf399",
+ "coordinateTransform": "MuJoCo (x,y,z) -> Minecraft (x,z,-y); link poses relative to root",
+ "bodies": [
+  "rh_forearm",
+  "rh_wrist",
+  "rh_palm",
+  "rh_ffknuckle",
+  "rh_ffproximal",
+  "rh_ffmiddle",
+  "rh_ffdistal",
+  "rh_mfknuckle",
+  "rh_mfproximal",
+  "rh_mfmiddle",
+  "rh_mfdistal",
+  "rh_rfknuckle",
+  "rh_rfproximal",
+  "rh_rfmiddle",
+  "rh_rfdistal",
+  "rh_lfmetacarpal",
+  "rh_lfknuckle",
+  "rh_lfproximal",
+  "rh_lfmiddle",
+  "rh_lfdistal",
+  "rh_thproximal",
+  "rh_thmiddle",
+  "rh_thdistal"
+ ],
+ "meshes": [
+  {
+   "body": "rh_forearm",
+   "resource": "meshes/00_rh_forearm.rvmesh",
+   "color": [
+    0.808,
+    0.808,
+    0.808,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "rh_forearm",
+   "resource": "meshes/01_rh_forearm.rvmesh",
+   "color": [
+    0.164,
+    0.164,
+    0.164,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "rh_wrist",
+   "resource": "meshes/02_rh_wrist.rvmesh",
+   "color": [
+    0.9,
+    0.9,
+    0.9,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "rh_palm",
+   "resource": "meshes/03_rh_palm.rvmesh",
+   "color": [
+    0.164,
+    0.164,
+    0.164,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "rh_ffknuckle",
+   "resource": "meshes/04_rh_ffknuckle.rvmesh",
+   "color": [
+    0.9,
+    0.9,
+    0.9,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "rh_ffproximal",
+   "resource": "meshes/05_rh_ffproximal.rvmesh",
+   "color": [
+    0.164,
+    0.164,
+    0.164,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "rh_ffmiddle",
+   "resource": "meshes/06_rh_ffmiddle.rvmesh",
+   "color": [
+    0.164,
+    0.164,
+    0.164,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "rh_ffdistal",
+   "resource": "meshes/07_rh_ffdistal.rvmesh",
+   "color": [
+    0.164,
+    0.164,
+    0.164,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "rh_mfknuckle",
+   "resource": "meshes/08_rh_mfknuckle.rvmesh",
+   "color": [
+    0.9,
+    0.9,
+    0.9,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "rh_mfproximal",
+   "resource": "meshes/09_rh_mfproximal.rvmesh",
+   "color": [
+    0.164,
+    0.164,
+    0.164,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "rh_mfmiddle",
+   "resource": "meshes/10_rh_mfmiddle.rvmesh",
+   "color": [
+    0.164,
+    0.164,
+    0.164,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "rh_mfdistal",
+   "resource": "meshes/11_rh_mfdistal.rvmesh",
+   "color": [
+    0.164,
+    0.164,
+    0.164,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "rh_rfknuckle",
+   "resource": "meshes/12_rh_rfknuckle.rvmesh",
+   "color": [
+    0.9,
+    0.9,
+    0.9,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "rh_rfproximal",
+   "resource": "meshes/13_rh_rfproximal.rvmesh",
+   "color": [
+    0.164,
+    0.164,
+    0.164,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "rh_rfmiddle",
+   "resource": "meshes/14_rh_rfmiddle.rvmesh",
+   "color": [
+    0.164,
+    0.164,
+    0.164,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "rh_rfdistal",
+   "resource": "meshes/15_rh_rfdistal.rvmesh",
+   "color": [
+    0.164,
+    0.164,
+    0.164,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "rh_lfmetacarpal",
+   "resource": "meshes/16_rh_lfmetacarpal.rvmesh",
+   "color": [
+    0.164,
+    0.164,
+    0.164,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "rh_lfknuckle",
+   "resource": "meshes/17_rh_lfknuckle.rvmesh",
+   "color": [
+    0.9,
+    0.9,
+    0.9,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "rh_lfproximal",
+   "resource": "meshes/18_rh_lfproximal.rvmesh",
+   "color": [
+    0.164,
+    0.164,
+    0.164,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "rh_lfmiddle",
+   "resource": "meshes/19_rh_lfmiddle.rvmesh",
+   "color": [
+    0.164,
+    0.164,
+    0.164,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "rh_lfdistal",
+   "resource": "meshes/20_rh_lfdistal.rvmesh",
+   "color": [
+    0.164,
+    0.164,
+    0.164,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "rh_thproximal",
+   "resource": "meshes/21_rh_thproximal.rvmesh",
+   "color": [
+    0.164,
+    0.164,
+    0.164,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "rh_thmiddle",
+   "resource": "meshes/22_rh_thmiddle.rvmesh",
+   "color": [
+    0.164,
+    0.164,
+    0.164,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "rh_thdistal",
+   "resource": "meshes/23_rh_thdistal.rvmesh",
+   "color": [
+    0.164,
+    0.164,
+    0.164,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  }
+ ],
+ "clips": {
+  "sweep": {
+   "resource": "clips/sweep.rmr",
+   "kind": "sweep",
+   "frames": 100,
+   "fps": 20.0,
+   "loop": true,
+   "label": "sweep"
+  },
+  "pose": {
+   "resource": "clips/pose.rmr",
+   "kind": "pose",
+   "frames": 1,
+   "fps": 1.0,
+   "loop": true,
+   "label": "pose"
+  }
+ },
+ "defaultClip": "sweep",
+ "statistics": {
+  "vertices": 20743,
+  "triangles": 29986
+ }
+}

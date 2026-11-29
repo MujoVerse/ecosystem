@@ -1,0 +1,783 @@
+{
+  "format": 1,
+  "id": "g1",
+  "version": "1.0.0",
+  "name": {
+    "en": "MujoBots G1 Robot Pack",
+    "zh": "MujoBots G1 Robot Pack"
+  },
+  "robots": [
+    {
+      "id": "g1",
+      "kind": "builtin:g1",
+      "root": "robots/g1/",
+      "mjcf": "model.xml",
+      "policies": {
+        "encoder": "policies/model_encoder.onnx",
+        "decoder": "policies/model_decoder.onnx"
+      }
+    }
+  ],
+  "exhibits": [],
+  "files": [
+    {
+      "glob": "robots/g1/robot.json",
+      "spdx": "Apache-2.0",
+      "notice": "packs/LICENSE",
+      "holder": "MujoVerse contributors"
+    },
+    {
+      "glob": "packs/**",
+      "spdx": "Apache-2.0",
+      "notice": "packs/LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://github.com/MujoVerse/MujoBots",
+      "commit": "format-1"
+    },
+    {
+      "glob": "robots/g1/SONIC-WEIGHTS-LICENSE",
+      "spdx": "LicenseRef-NVIDIA-Open-Model-Agreement",
+      "notice": "robots/g1/SONIC-WEIGHTS-LICENSE",
+      "holder": "NVIDIA Corporation",
+      "source": "https://huggingface.co/nvidia/GEAR-SONIC",
+      "commit": "6733128a3d8a523b1418b06bca3cdf61c8b0987f"
+    },
+    {
+      "glob": "robots/g1/manifest.json",
+      "spdx": "Apache-2.0",
+      "notice": "robots/g1/LICENSE",
+      "holder": "NVIDIA / Unitree / MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/meshes/head_link.STL",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/meshes/left_ankle_pitch_link.STL",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/meshes/left_ankle_roll_link.STL",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/meshes/left_elbow_link.STL",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/meshes/left_hip_pitch_link.STL",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/meshes/left_hip_roll_link.STL",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/meshes/left_hip_yaw_link.STL",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/meshes/left_knee_link.STL",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/meshes/left_rubber_hand.STL",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/meshes/left_shoulder_pitch_link.STL",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/meshes/left_shoulder_roll_link.STL",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/meshes/left_shoulder_yaw_link.STL",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/meshes/left_wrist_pitch_link.STL",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/meshes/left_wrist_roll_link.STL",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/meshes/left_wrist_yaw_link.STL",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/meshes/logo_link.STL",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/meshes/pelvis.STL",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/meshes/pelvis_contour_link.STL",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/meshes/right_ankle_pitch_link.STL",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/meshes/right_ankle_roll_link.STL",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/meshes/right_elbow_link.STL",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/meshes/right_hip_pitch_link.STL",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/meshes/right_hip_roll_link.STL",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/meshes/right_hip_yaw_link.STL",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/meshes/right_knee_link.STL",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/meshes/right_rubber_hand.STL",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/meshes/right_shoulder_pitch_link.STL",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/meshes/right_shoulder_roll_link.STL",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/meshes/right_shoulder_yaw_link.STL",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/meshes/right_wrist_pitch_link.STL",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/meshes/right_wrist_roll_link.STL",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/meshes/right_wrist_yaw_link.STL",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/meshes/torso_link.STL",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/meshes/waist_roll_link.STL",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/meshes/waist_support_link.STL",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/meshes/waist_yaw_link.STL",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/model.xml",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/motions/backward.csv",
+      "spdx": "Apache-2.0",
+      "notice": "robots/g1/LICENSE",
+      "holder": "NVIDIA / Unitree / MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/motions/dribble.csv",
+      "spdx": "Apache-2.0",
+      "notice": "robots/g1/LICENSE",
+      "holder": "NVIDIA / Unitree / MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/motions/left.csv",
+      "spdx": "Apache-2.0",
+      "notice": "robots/g1/LICENSE",
+      "holder": "NVIDIA / Unitree / MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/motions/right.csv",
+      "spdx": "Apache-2.0",
+      "notice": "robots/g1/LICENSE",
+      "holder": "NVIDIA / Unitree / MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/motions/stand.csv",
+      "spdx": "Apache-2.0",
+      "notice": "robots/g1/LICENSE",
+      "holder": "NVIDIA / Unitree / MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/motions/turn_left.csv",
+      "spdx": "Apache-2.0",
+      "notice": "robots/g1/LICENSE",
+      "holder": "NVIDIA / Unitree / MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/motions/turn_right.csv",
+      "spdx": "Apache-2.0",
+      "notice": "robots/g1/LICENSE",
+      "holder": "NVIDIA / Unitree / MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/motions/walk.csv",
+      "spdx": "Apache-2.0",
+      "notice": "robots/g1/LICENSE",
+      "holder": "NVIDIA / Unitree / MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/motions-provenance.json",
+      "spdx": "Apache-2.0",
+      "notice": "robots/g1/LICENSE",
+      "holder": "NVIDIA / Unitree / MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/motions.json",
+      "spdx": "Apache-2.0",
+      "notice": "robots/g1/LICENSE",
+      "holder": "NVIDIA / Unitree / MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/policies/model_decoder.onnx",
+      "spdx": "LicenseRef-NVIDIA-Open-Model-Agreement",
+      "notice": "robots/g1/SONIC-WEIGHTS-LICENSE",
+      "holder": "NVIDIA Corporation",
+      "source": "https://huggingface.co/nvidia/GEAR-SONIC",
+      "commit": "6733128a3d8a523b1418b06bca3cdf61c8b0987f"
+    },
+    {
+      "glob": "robots/g1/policies/model_encoder.onnx",
+      "spdx": "LicenseRef-NVIDIA-Open-Model-Agreement",
+      "notice": "robots/g1/SONIC-WEIGHTS-LICENSE",
+      "holder": "NVIDIA Corporation",
+      "source": "https://huggingface.co/nvidia/GEAR-SONIC",
+      "commit": "6733128a3d8a523b1418b06bca3cdf61c8b0987f"
+    },
+    {
+      "glob": "robots/g1/profile.json",
+      "spdx": "Apache-2.0",
+      "notice": "robots/g1/LICENSE",
+      "holder": "NVIDIA / Unitree / MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/visuals/00_pelvis_pelvis.rvmesh",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/visuals/01_pelvis_pelvis_contour_link.rvmesh",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/visuals/02_left_hip_pitch_link_left_hip_pitch_link.rvmesh",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/visuals/03_left_hip_roll_link_left_hip_roll_link.rvmesh",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/visuals/04_left_hip_yaw_link_left_hip_yaw_link.rvmesh",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/visuals/05_left_knee_link_left_knee_link.rvmesh",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/visuals/06_left_ankle_pitch_link_left_ankle_pitch_link.rvmesh",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/visuals/07_left_ankle_roll_link_left_ankle_roll_link.rvmesh",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/visuals/08_right_hip_pitch_link_right_hip_pitch_link.rvmesh",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/visuals/09_right_hip_roll_link_right_hip_roll_link.rvmesh",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/visuals/10_right_hip_yaw_link_right_hip_yaw_link.rvmesh",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/visuals/11_right_knee_link_right_knee_link.rvmesh",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/visuals/12_right_ankle_pitch_link_right_ankle_pitch_link.rvmesh",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/visuals/13_right_ankle_roll_link_right_ankle_roll_link.rvmesh",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/visuals/14_waist_yaw_link_waist_yaw_link.rvmesh",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/visuals/15_waist_roll_link_waist_roll_link.rvmesh",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/visuals/16_torso_link_torso_link.rvmesh",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/visuals/17_torso_link_logo_link.rvmesh",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/visuals/18_torso_link_head_link.rvmesh",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/visuals/19_torso_link_waist_support_link.rvmesh",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/visuals/20_left_shoulder_pitch_link_left_shoulder_pitch_link.rvmesh",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/visuals/21_left_shoulder_roll_link_left_shoulder_roll_link.rvmesh",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/visuals/22_left_shoulder_yaw_link_left_shoulder_yaw_link.rvmesh",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/visuals/23_left_elbow_link_left_elbow_link.rvmesh",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/visuals/24_left_wrist_roll_link_left_wrist_roll_link.rvmesh",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/visuals/25_left_wrist_pitch_link_left_wrist_pitch_link.rvmesh",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/visuals/26_left_wrist_yaw_link_left_wrist_yaw_link.rvmesh",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/visuals/27_left_wrist_yaw_link_left_rubber_hand.rvmesh",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/visuals/28_right_shoulder_pitch_link_right_shoulder_pitch_link.rvmesh",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/visuals/29_right_shoulder_roll_link_right_shoulder_roll_link.rvmesh",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/visuals/30_right_shoulder_yaw_link_right_shoulder_yaw_link.rvmesh",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/visuals/31_right_elbow_link_right_elbow_link.rvmesh",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/visuals/32_right_wrist_roll_link_right_wrist_roll_link.rvmesh",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/visuals/33_right_wrist_pitch_link_right_wrist_pitch_link.rvmesh",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/visuals/34_right_wrist_yaw_link_right_wrist_yaw_link.rvmesh",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/visuals/35_right_wrist_yaw_link_right_rubber_hand.rvmesh",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/visuals.json",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics, NVIDIA and MujoVerse contributors",
+      "source": "https://huggingface.co/MujoVerse/mujobots-assets",
+      "commit": "14013e6094ff16f18b4a19726006f75412f9036d"
+    },
+    {
+      "glob": "robots/g1/LICENSE",
+      "spdx": "Apache-2.0",
+      "notice": "robots/g1/LICENSE",
+      "holder": "MujoVerse contributors",
+      "source": "https://github.com/MujoVerse/MujoBots",
+      "commit": "format-1"
+    },
+    {
+      "glob": "robots/g1/UNITREE-MUJOCO-LICENSE",
+      "spdx": "BSD-3-Clause",
+      "notice": "robots/g1/UNITREE-MUJOCO-LICENSE",
+      "holder": "Unitree Robotics and NVIDIA"
+    },
+    {
+      "glob": "robots/g1/MODEL-NOTICES",
+      "spdx": "Apache-2.0 AND BSD-3-Clause",
+      "notice": "robots/g1/MODEL-NOTICES",
+      "holder": "Unitree Robotics and NVIDIA"
+    }
+  ],
+  "provenance": "provenance.json",
+  "license": [
+    "Apache-2.0",
+    "BSD-3-Clause",
+    "LicenseRef-NVIDIA-Open-Model-Agreement"
+  ],
+  "fabric": {
+    "depends": {
+      "mujobots": "=0.5.1-rc.1",
+      "mujobots_onnxruntime": "=1.31.1-mvrc.1",
+      "fabricloader": ">=0.16.10"
+    }
+  }
+}

@@ -1,0 +1,209 @@
+{
+ "format": "mujobots-exhibit",
+ "version": 1,
+ "id": "unitree_a1",
+ "name": "Unitree A1",
+ "nameZh": "宇树 A1",
+ "maker": "Unitree Robotics",
+ "year": 2020,
+ "category": "quadruped",
+ "dof": 12,
+ "heightMetres": 0.327,
+ "blurb": "A quadruped robot from Unitree that became a common platform in legged-locomotion research.",
+ "blurbZh": "宇树推出的四足机器人，曾是腿足运动研究中的常用平台。",
+ "licenseSpdx": "BSD-3-Clause",
+ "licenseFile": "LICENSE",
+ "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/unitree_a1",
+ "sourceCommit": "98a70c569c4c1b6da467a20012f766ee1f8dc521",
+ "sourceModel": "mujoco_menagerie/unitree_a1/a1.xml",
+ "sourceModelSha256": "cd8468fdd5e77bf7393f74c4bf399606a0c52a82dc2cf08d2dcfa163c5da607b",
+ "coordinateTransform": "MuJoCo (x,y,z) -> Minecraft (x,z,-y); link poses relative to root",
+ "bodies": [
+  "trunk",
+  "FR_hip",
+  "FR_thigh",
+  "FR_calf",
+  "FL_hip",
+  "FL_thigh",
+  "FL_calf",
+  "RR_hip",
+  "RR_thigh",
+  "RR_calf",
+  "RL_hip",
+  "RL_thigh",
+  "RL_calf"
+ ],
+ "meshes": [
+  {
+   "body": "trunk",
+   "resource": "meshes/00_trunk.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "FR_hip",
+   "resource": "meshes/01_fr_hip.rvmesh",
+   "color": [
+    0.2,
+    0.2,
+    0.2,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "FR_thigh",
+   "resource": "meshes/02_fr_thigh.rvmesh",
+   "color": [
+    0.2,
+    0.2,
+    0.2,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "FR_calf",
+   "resource": "meshes/03_fr_calf.rvmesh",
+   "color": [
+    0.2,
+    0.2,
+    0.2,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "FL_hip",
+   "resource": "meshes/04_fl_hip.rvmesh",
+   "color": [
+    0.2,
+    0.2,
+    0.2,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "FL_thigh",
+   "resource": "meshes/05_fl_thigh.rvmesh",
+   "color": [
+    0.2,
+    0.2,
+    0.2,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "FL_calf",
+   "resource": "meshes/06_fl_calf.rvmesh",
+   "color": [
+    0.2,
+    0.2,
+    0.2,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "RR_hip",
+   "resource": "meshes/07_rr_hip.rvmesh",
+   "color": [
+    0.2,
+    0.2,
+    0.2,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "RR_thigh",
+   "resource": "meshes/08_rr_thigh.rvmesh",
+   "color": [
+    0.2,
+    0.2,
+    0.2,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "RR_calf",
+   "resource": "meshes/09_rr_calf.rvmesh",
+   "color": [
+    0.2,
+    0.2,
+    0.2,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "RL_hip",
+   "resource": "meshes/10_rl_hip.rvmesh",
+   "color": [
+    0.2,
+    0.2,
+    0.2,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "RL_thigh",
+   "resource": "meshes/11_rl_thigh.rvmesh",
+   "color": [
+    0.2,
+    0.2,
+    0.2,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "RL_calf",
+   "resource": "meshes/12_rl_calf.rvmesh",
+   "color": [
+    0.2,
+    0.2,
+    0.2,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  }
+ ],
+ "clips": {
+  "pose": {
+   "resource": "clips/pose.rmr",
+   "kind": "pose",
+   "frames": 1,
+   "fps": 1.0,
+   "loop": true,
+   "label": "pose"
+  }
+ },
+ "defaultClip": "pose",
+ "statistics": {
+  "vertices": 24528,
+  "triangles": 30583
+ }
+}

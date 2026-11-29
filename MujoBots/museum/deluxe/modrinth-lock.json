@@ -1,0 +1,316 @@
+{
+ "minecraft": "1.21.1",
+ "fabric-loader": "0.16.10",
+ "resolved": "2026-11-10",
+ "note": "Pinned Modrinth versions for the deluxe museum pack; regenerate deliberately, never float.",
+ "files": [
+  {
+   "slug": "fabric-api",
+   "title": "Fabric API",
+   "type": "mod",
+   "project_id": "P7dR8mSH",
+   "version_id": "5SwzqWUu",
+   "version_number": "0.116.18+1.21.1",
+   "filename": "fabric-api-0.116.18+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/5SwzqWUu/fabric-api-0.116.18%2B1.21.1.jar",
+   "sha1": "584d303f646287ee6be059ecb2fc451255be9ee9",
+   "sha512": "9f721c253ae2e9823cb548e8ec132c9928f80a65184e9b8dcfc489a8d632df20cbfea1e65ff8a4333bdb295c41fbe2228b43e4d41c7355d42ed4637a785840a1",
+   "size": 2453884,
+   "license": "Apache-2.0",
+   "license_url": null,
+   "authors": [
+    "modmuss50"
+   ],
+   "team": [
+    "Player7457",
+    "modmuss50"
+   ],
+   "client_side": "optional",
+   "server_side": "optional"
+  },
+  {
+   "slug": "sodium",
+   "title": "Sodium",
+   "type": "mod",
+   "project_id": "AANobbMI",
+   "version_id": "SMxNOGZ6",
+   "version_number": "mc1.21.1-0.8.13-fabric",
+   "filename": "sodium-fabric-0.8.13+mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/AANobbMI/versions/SMxNOGZ6/sodium-fabric-0.8.13%2Bmc1.21.1.jar",
+   "sha1": "003c114c85ca88ef3362e018deb6aca0c682d6a1",
+   "sha512": "8614a374593698069a80ac74de8cd9c28f3928d16819a0e0d6320b538e823f7e54e8be06d5ea5a9c268beb0e02073209d1f831a02dede851588b972367680853",
+   "size": 1574609,
+   "license": "LicenseRef-Polyform-Shield-1.0.0",
+   "license_url": "https://github.com/CaffeineMC/sodium/blob/dev/LICENSE.md",
+   "authors": [
+    "IMS"
+   ],
+   "team": [
+    "IMS",
+    "jellysquid3",
+    "douira"
+   ],
+   "client_side": "required",
+   "server_side": "unsupported"
+  },
+  {
+   "slug": "iris",
+   "title": "Iris Shaders",
+   "type": "mod",
+   "project_id": "YL57xq9U",
+   "version_id": "bAo1Qhte",
+   "version_number": "1.8.14-beta.1+1.21.1-fabric",
+   "filename": "iris-fabric-1.8.14-beta.1+mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/bAo1Qhte/iris-fabric-1.8.14-beta.1%2Bmc1.21.1.jar",
+   "sha1": "6776c0340845887477bfa463acc736ce7fcb6de5",
+   "sha512": "a7fbb629793c52f0be8b049f787cb598879239b1ad8e1de62e103c8b9efff140e3232b93ef1f14e505d262897d8cf9505b1126396429ad4056bff969c8674e52",
+   "size": 2791343,
+   "license": "LGPL-3.0-only",
+   "license_url": null,
+   "authors": [
+    "coderbot"
+   ],
+   "team": [
+    "IMS",
+    "coderbot"
+   ],
+   "client_side": "required",
+   "server_side": "unsupported"
+  },
+  {
+   "slug": "complementary-reimagined",
+   "title": "Complementary Shaders - Reimagined",
+   "type": "shader",
+   "project_id": "HVnmMxH1",
+   "version_id": "Bqen1mJX",
+   "version_number": "r5.9.3",
+   "filename": "ComplementaryReimagined_r5.9.3.zip",
+   "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/Bqen1mJX/ComplementaryReimagined_r5.9.3.zip",
+   "sha1": "838139b54cddb56b2e83cd260d8efd960ac536d6",
+   "sha512": "45304b1d7862afdb2177b7e6226fc9c6737911d17a4ad46cc9c519ca4deb935f05072cd337cd8b19a15bb8062b57b54eceec7bdee4cd572d94858e2946d37d85",
+   "size": 553397,
+   "license": "LicenseRef-Custom",
+   "license_url": "https://github.com/ComplementaryDevelopment/ComplementaryReimagined/blob/main/License.txt",
+   "authors": [
+    "EminGT"
+   ],
+   "team": [
+    "EminGT"
+   ],
+   "client_side": "required",
+   "server_side": "unsupported"
+  },
+  {
+   "slug": "continuity",
+   "title": "Continuity",
+   "type": "mod",
+   "project_id": "1IjD5062",
+   "version_id": "kSPJ4hQv",
+   "version_number": "3.0.0+1.21",
+   "filename": "continuity-3.0.0+1.21.jar",
+   "url": "https://cdn.modrinth.com/data/1IjD5062/versions/kSPJ4hQv/continuity-3.0.0%2B1.21.jar",
+   "sha1": "c7f09b53512604c2ba6803b1247bc70e4d0f8f8c",
+   "sha512": "3601ddb50f19142c087d32525bc0afcfb5f49a2e7477b6645a98ec191218739fdf3c6ac95cd298e826eb34fc533af43bb0e78c64e51292866ecabade4d14b13a",
+   "size": 1014044,
+   "license": "LGPL-3.0-only",
+   "license_url": null,
+   "authors": [
+    "Pepper_Bell"
+   ],
+   "team": [
+    "Pepper_Bell"
+   ],
+   "client_side": "required",
+   "server_side": "unsupported"
+  },
+  {
+   "slug": "ferrite-core",
+   "title": "FerriteCore",
+   "type": "mod",
+   "project_id": "uXXizFIs",
+   "version_id": "sOzRw3CG",
+   "version_number": "7.0.3-fabric",
+   "filename": "ferritecore-7.0.3-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/sOzRw3CG/ferritecore-7.0.3-fabric.jar",
+   "sha1": "a8a6a34fcda177da2828cedef44e0e538cf78aad",
+   "sha512": "3ad31620fac4ff44327dc7dedbe162b2d978f3f246dc16255a6e400ce9592a0d326fe36a626f3c1bf30a11f813093cbb4dcc107af039cff724d0cdf648541fdf",
+   "size": 123450,
+   "license": "MIT",
+   "license_url": null,
+   "authors": [
+    "malte0811"
+   ],
+   "team": [
+    "malte0811"
+   ],
+   "client_side": "optional",
+   "server_side": "optional"
+  },
+  {
+   "slug": "macaws-furniture",
+   "title": "Macaw's Furniture",
+   "type": "mod",
+   "project_id": "dtWC90iB",
+   "version_id": "x2pXgG0s",
+   "version_number": "3.4.1",
+   "filename": "mcw-furniture-3.4.1-mc1.21.1fabric.jar",
+   "url": "https://cdn.modrinth.com/data/dtWC90iB/versions/x2pXgG0s/mcw-furniture-3.4.1-mc1.21.1fabric.jar",
+   "sha1": "4c914a4d3bb84103b34346e60c6aa981be8dfa23",
+   "sha512": "474883fff7751c570dd28135e9754a925fc4ad318cfbcd8797f50b5931d9d0819e78790f64ab659db6e3085d4266a0f799baa5049b53af31870f253401948acc",
+   "size": 2087232,
+   "license": "LicenseRef-All-Rights-Reserved",
+   "license_url": null,
+   "authors": [
+    "sketchmacaw"
+   ],
+   "team": [
+    "sketchmacaw"
+   ],
+   "client_side": "required",
+   "server_side": "required"
+  },
+  {
+   "slug": "macaws-lights-and-lamps",
+   "title": "Macaw's Lights and Lamps",
+   "type": "mod",
+   "project_id": "w4an97C2",
+   "version_id": "2tPrjftM",
+   "version_number": "1.1.5",
+   "filename": "mcw-lights-1.1.5-mc1.21.1fabric.jar",
+   "url": "https://cdn.modrinth.com/data/w4an97C2/versions/2tPrjftM/mcw-lights-1.1.5-mc1.21.1fabric.jar",
+   "sha1": "0dacc96b850d57f9d51c232b3c123698f4bc73b3",
+   "sha512": "f87dbe8fea64b59b642ab0bf0ef6c88970a42d9bd98d370bb68884286a8abb7d5b508b13569dcf3b5d1f08f84d9ec88656e975d629bdd2d205bc47e25f60f461",
+   "size": 514085,
+   "license": "LicenseRef-All-Rights-Reserved",
+   "license_url": null,
+   "authors": [
+    "sketchmacaw"
+   ],
+   "team": [
+    "sketchmacaw"
+   ],
+   "client_side": "required",
+   "server_side": "required"
+  },
+  {
+   "slug": "macaws-windows",
+   "title": "Macaw's Windows",
+   "type": "mod",
+   "project_id": "C7I0BCni",
+   "version_id": "4mvfMpVO",
+   "version_number": "2.4.2",
+   "filename": "mcw-mcwwindows-2.4.2-mc1.21.1fabric.jar",
+   "url": "https://cdn.modrinth.com/data/C7I0BCni/versions/4mvfMpVO/mcw-mcwwindows-2.4.2-mc1.21.1fabric.jar",
+   "sha1": "0d47db265d99f75f29c93b37489b5602f37ec4af",
+   "sha512": "071f0d8f6af273bbc5ebc5a321d15269efaf1319284bc72af54c6a9247bbea6fa547e9fbce8d0864ad3b4fe3ee9601ef08ff517d138cb772b24341fe82e70eac",
+   "size": 1278810,
+   "license": "LicenseRef-All-Rights-Reserved",
+   "license_url": null,
+   "authors": [
+    "sketchmacaw"
+   ],
+   "team": [
+    "sketchmacaw"
+   ],
+   "client_side": "required",
+   "server_side": "required"
+  },
+  {
+   "slug": "macaws-paintings",
+   "title": "Macaw's Paintings",
+   "type": "mod",
+   "project_id": "okE6QVAY",
+   "version_id": "1TcCdrZ2",
+   "version_number": "1.1.0",
+   "filename": "mcw-paintings-1.1.0-mc1.21.1fabric.jar",
+   "url": "https://cdn.modrinth.com/data/okE6QVAY/versions/1TcCdrZ2/mcw-paintings-1.1.0-mc1.21.1fabric.jar",
+   "sha1": "c987bbb2aa9b01da8604f955a26f9d06876d25c3",
+   "sha512": "89d3d886abc5bd18d866cc351b8e26a13c45bd1f82afbcfb3cd7c0d265d3bfb9f237545a9993e71b1775bae8d4d20a2a7f89ef967fb11ac0864ce1be834c6595",
+   "size": 179348,
+   "license": "LicenseRef-All-Rights-Reserved",
+   "license_url": null,
+   "authors": [
+    "sketchmacaw"
+   ],
+   "team": [
+    "sketchmacaw"
+   ],
+   "client_side": "required",
+   "server_side": "required"
+  },
+  {
+   "slug": "macaws-fences-and-walls",
+   "title": "Macaw's Fences and Walls",
+   "type": "mod",
+   "project_id": "GmwLse2I",
+   "version_id": "ZGMGDbjg",
+   "version_number": "1.2.1",
+   "filename": "mcw-mcwfences-1.2.1-mc1.21.1fabric.jar",
+   "url": "https://cdn.modrinth.com/data/GmwLse2I/versions/ZGMGDbjg/mcw-mcwfences-1.2.1-mc1.21.1fabric.jar",
+   "sha1": "f9be270761e17ad131f186b2537c2ce2f305815a",
+   "sha512": "598a58415d719eec008e1ad51d55bd3a92d4dce586952197b6e4209a8d1b15a74db713a9c9954a9ef052dbfab9c4501f3ca55f1a102ed77d2b3bfd1c7ea26fe9",
+   "size": 651571,
+   "license": "MIT",
+   "license_url": null,
+   "authors": [
+    "sketchmacaw"
+   ],
+   "team": [
+    "sketchmacaw"
+   ],
+   "client_side": "required",
+   "server_side": "required"
+  },
+  {
+   "slug": "handcrafted",
+   "title": "Handcrafted",
+   "type": "mod",
+   "project_id": "pJmCFF0p",
+   "version_id": "f0pKpUWd",
+   "version_number": "4.0.3",
+   "filename": "handcrafted-fabric-1.21.1-4.0.3.jar",
+   "url": "https://cdn.modrinth.com/data/pJmCFF0p/versions/f0pKpUWd/handcrafted-fabric-1.21.1-4.0.3.jar",
+   "sha1": "a9579fecd7ed429c282be21d5c921d220197acc6",
+   "sha512": "6274aa51bec1076faf9eef9783c676ab2a12cd87eaf9beb72258c50bf0478d702d9ea6a21e8f1fa6e4ba5084698f0aa0f7edcfe631d64b683c23e4db884c187f",
+   "size": 7127377,
+   "license": "LicenseRef-Terrarium-Licence",
+   "license_url": "https://github.com/terrarium-earth/Handcrafted/blob/1.19.2/LICENSE",
+   "authors": [
+    "Kekie6"
+   ],
+   "team": [
+    "Kekie6",
+    "AlexNijjar",
+    "ThatGravyBoat",
+    "Marc-IceBlade",
+    "CodexAdrian"
+   ],
+   "client_side": "required",
+   "server_side": "required"
+  },
+  {
+   "slug": "resourceful-lib",
+   "title": "Resourceful Lib",
+   "type": "mod",
+   "project_id": "G1hIVOrD",
+   "version_id": "Hf91FuVF",
+   "version_number": "3.0.12",
+   "filename": "resourcefullib-fabric-1.21-3.0.12.jar",
+   "url": "https://cdn.modrinth.com/data/G1hIVOrD/versions/Hf91FuVF/resourcefullib-fabric-1.21-3.0.12.jar",
+   "sha1": "cb67e1302b5116953f45556cc61dbcf40d986ecd",
+   "sha512": "df8a9586eaa0e2f8e1e6a5651ba79ff6c95327b0ab89cdab4708cc6ed51c3da6829d00e8f176e7e7b7b37d4af8c5bd9e3df047f3a8a04fd1af925d80c774185b",
+   "size": 485586,
+   "license": "MIT",
+   "license_url": null,
+   "authors": [
+    "ThatGravyBoat"
+   ],
+   "team": [
+    "ThatGravyBoat",
+    "epic_oreo"
+   ],
+   "client_side": "required",
+   "server_side": "required"
+  }
+ ]
+}

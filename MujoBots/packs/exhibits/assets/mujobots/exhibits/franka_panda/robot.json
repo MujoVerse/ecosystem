@@ -1,0 +1,359 @@
+{
+ "format": "mujobots-exhibit",
+ "version": 1,
+ "id": "franka_panda",
+ "name": "Franka Emika Panda",
+ "nameZh": "Franka Panda 机械臂",
+ "maker": "Franka Emika",
+ "year": 2017,
+ "category": "arm",
+ "dof": 9,
+ "heightMetres": 0.813,
+ "blurb": "A 7-DoF torque-controlled collaborative arm that is widely used in robot-learning research.",
+ "blurbZh": "一款 7 自由度力矩控制协作机械臂，在机器人学习研究中被广泛使用。",
+ "licenseSpdx": "Apache-2.0",
+ "licenseFile": "LICENSE",
+ "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/franka_emika_panda",
+ "sourceCommit": "98a70c569c4c1b6da467a20012f766ee1f8dc521",
+ "sourceModel": "mujoco_menagerie/franka_emika_panda/panda.xml",
+ "sourceModelSha256": "c047a49f3c770ff2393e2a74f7e0fbd9d99080a305407254f8ff53ac053cde3b",
+ "coordinateTransform": "MuJoCo (x,y,z) -> Minecraft (x,z,-y); link poses relative to root",
+ "bodies": [
+  "link0",
+  "link1",
+  "link2",
+  "link3",
+  "link4",
+  "link5",
+  "link6",
+  "link7",
+  "hand",
+  "left_finger",
+  "right_finger"
+ ],
+ "meshes": [
+  {
+   "body": "link0",
+   "resource": "meshes/00_link0.rvmesh",
+   "color": [
+    0.902,
+    0.922,
+    0.929,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link0",
+   "resource": "meshes/01_link0.rvmesh",
+   "color": [
+    0.25,
+    0.25,
+    0.25,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link0",
+   "resource": "meshes/02_link0.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link1",
+   "resource": "meshes/03_link1.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link2",
+   "resource": "meshes/04_link2.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link3",
+   "resource": "meshes/05_link3.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link3",
+   "resource": "meshes/06_link3.rvmesh",
+   "color": [
+    0.25,
+    0.25,
+    0.25,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link4",
+   "resource": "meshes/07_link4.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link4",
+   "resource": "meshes/08_link4.rvmesh",
+   "color": [
+    0.25,
+    0.25,
+    0.25,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link5",
+   "resource": "meshes/09_link5.rvmesh",
+   "color": [
+    0.25,
+    0.25,
+    0.25,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link5",
+   "resource": "meshes/10_link5.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link6",
+   "resource": "meshes/11_link6.rvmesh",
+   "color": [
+    0.902,
+    0.922,
+    0.929,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link6",
+   "resource": "meshes/12_link6.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link6",
+   "resource": "meshes/13_link6.rvmesh",
+   "color": [
+    0.25,
+    0.25,
+    0.25,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link6",
+   "resource": "meshes/14_link6.rvmesh",
+   "color": [
+    0.039,
+    0.541,
+    0.78,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link6",
+   "resource": "meshes/15_link6.rvmesh",
+   "color": [
+    0.0,
+    1.0,
+    0.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link7",
+   "resource": "meshes/16_link7.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "link7",
+   "resource": "meshes/17_link7.rvmesh",
+   "color": [
+    0.25,
+    0.25,
+    0.25,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "hand",
+   "resource": "meshes/18_hand.rvmesh",
+   "color": [
+    0.902,
+    0.922,
+    0.929,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "hand",
+   "resource": "meshes/19_hand.rvmesh",
+   "color": [
+    0.25,
+    0.25,
+    0.25,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "hand",
+   "resource": "meshes/20_hand.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "left_finger",
+   "resource": "meshes/21_left_finger.rvmesh",
+   "color": [
+    0.902,
+    0.922,
+    0.929,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "left_finger",
+   "resource": "meshes/22_left_finger.rvmesh",
+   "color": [
+    0.25,
+    0.25,
+    0.25,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "right_finger",
+   "resource": "meshes/23_right_finger.rvmesh",
+   "color": [
+    0.902,
+    0.922,
+    0.929,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "right_finger",
+   "resource": "meshes/24_right_finger.rvmesh",
+   "color": [
+    0.25,
+    0.25,
+    0.25,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  }
+ ],
+ "clips": {
+  "sweep": {
+   "resource": "clips/sweep.rmr",
+   "kind": "sweep",
+   "frames": 160,
+   "fps": 20.0,
+   "loop": true,
+   "label": "sweep"
+  },
+  "pose": {
+   "resource": "clips/pose.rmr",
+   "kind": "pose",
+   "frames": 1,
+   "fps": 1.0,
+   "loop": true,
+   "label": "pose"
+  }
+ },
+ "defaultClip": "sweep",
+ "statistics": {
+  "vertices": 24921,
+  "triangles": 32219
+ }
+}

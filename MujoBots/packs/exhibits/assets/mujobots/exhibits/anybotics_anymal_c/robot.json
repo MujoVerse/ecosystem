@@ -1,0 +1,269 @@
+{
+ "format": "mujobots-exhibit",
+ "version": 1,
+ "id": "anybotics_anymal_c",
+ "name": "ANYbotics ANYmal C",
+ "nameZh": "ANYbotics ANYmal C 四足",
+ "maker": "ANYbotics",
+ "year": 2019,
+ "category": "quadruped",
+ "dof": 12,
+ "heightMetres": 0.843,
+ "blurb": "An industrial quadruped robot designed for autonomous inspection.",
+ "blurbZh": "一款面向自主巡检的工业四足机器人。",
+ "licenseSpdx": "BSD-3-Clause",
+ "licenseFile": "LICENSE",
+ "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/anybotics_anymal_c",
+ "sourceCommit": "98a70c569c4c1b6da467a20012f766ee1f8dc521",
+ "sourceModel": "mujoco_menagerie/anybotics_anymal_c/anymal_c.xml",
+ "sourceModelSha256": "ff3ac0a60c8d132e57fcb2afbb5b1210e36ab1341f28e3d86f891aefe0477a64",
+ "coordinateTransform": "MuJoCo (x,y,z) -> Minecraft (x,z,-y); link poses relative to root",
+ "bodies": [
+  "base",
+  "LF_HIP",
+  "LF_THIGH",
+  "LF_SHANK",
+  "RF_HIP",
+  "RF_THIGH",
+  "RF_SHANK",
+  "LH_HIP",
+  "LH_THIGH",
+  "LH_SHANK",
+  "RH_HIP",
+  "RH_THIGH",
+  "RH_SHANK"
+ ],
+ "meshes": [
+  {
+   "body": "base",
+   "resource": "meshes/00_base.rvmesh",
+   "color": [
+    0.052,
+    0.178,
+    0.033,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "base",
+   "resource": "meshes/01_base.rvmesh",
+   "color": [
+    0.178,
+    0.119,
+    0.006,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "base",
+   "resource": "meshes/02_base.rvmesh",
+   "color": [
+    0.178,
+    0.006,
+    0.005,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "base",
+   "resource": "meshes/03_base.rvmesh",
+   "color": [
+    0.007,
+    0.007,
+    0.007,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "base",
+   "resource": "meshes/04_base.rvmesh",
+   "color": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "base",
+   "resource": "meshes/05_base.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "LF_HIP",
+   "resource": "meshes/06_lf_hip.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "LF_THIGH",
+   "resource": "meshes/07_lf_thigh.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "LF_SHANK",
+   "resource": "meshes/08_lf_shank.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "RF_HIP",
+   "resource": "meshes/09_rf_hip.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "RF_THIGH",
+   "resource": "meshes/10_rf_thigh.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "RF_SHANK",
+   "resource": "meshes/11_rf_shank.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "LH_HIP",
+   "resource": "meshes/12_lh_hip.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "LH_THIGH",
+   "resource": "meshes/13_lh_thigh.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "LH_SHANK",
+   "resource": "meshes/14_lh_shank.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "RH_HIP",
+   "resource": "meshes/15_rh_hip.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "RH_THIGH",
+   "resource": "meshes/16_rh_thigh.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "RH_SHANK",
+   "resource": "meshes/17_rh_shank.rvmesh",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  }
+ ],
+ "clips": {
+  "pose": {
+   "resource": "clips/pose.rmr",
+   "kind": "pose",
+   "frames": 1,
+   "fps": 1.0,
+   "loop": true,
+   "label": "pose"
+  }
+ },
+ "defaultClip": "pose",
+ "statistics": {
+  "vertices": 24438,
+  "triangles": 36019
+ }
+}

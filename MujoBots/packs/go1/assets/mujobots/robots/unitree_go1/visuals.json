@@ -1,0 +1,163 @@
+{
+  "format": "RVM1",
+  "version": 1,
+  "coordinateTransform": "MuJoCo body-local (x,y,z) -> Minecraft (x,z,-y)",
+  "meshes": [
+    {
+      "body": "trunk",
+      "resource": "visuals/00_trunk.rvmesh",
+      "color": [
+        0.2,
+        0.2,
+        0.2,
+        1.0
+      ],
+      "metallic": 0.15,
+      "smoothness": 0.35
+    },
+    {
+      "body": "FR_hip",
+      "resource": "visuals/01_FR_hip.rvmesh",
+      "color": [
+        0.2,
+        0.2,
+        0.2,
+        1.0
+      ],
+      "metallic": 0.15,
+      "smoothness": 0.35
+    },
+    {
+      "body": "FR_thigh",
+      "resource": "visuals/02_FR_thigh.rvmesh",
+      "color": [
+        0.2,
+        0.2,
+        0.2,
+        1.0
+      ],
+      "metallic": 0.15,
+      "smoothness": 0.35
+    },
+    {
+      "body": "FR_calf",
+      "resource": "visuals/03_FR_calf.rvmesh",
+      "color": [
+        0.2,
+        0.2,
+        0.2,
+        1.0
+      ],
+      "metallic": 0.15,
+      "smoothness": 0.35
+    },
+    {
+      "body": "FL_hip",
+      "resource": "visuals/04_FL_hip.rvmesh",
+      "color": [
+        0.2,
+        0.2,
+        0.2,
+        1.0
+      ],
+      "metallic": 0.15,
+      "smoothness": 0.35
+    },
+    {
+      "body": "FL_thigh",
+      "resource": "visuals/05_FL_thigh.rvmesh",
+      "color": [
+        0.2,
+        0.2,
+        0.2,
+        1.0
+      ],
+      "metallic": 0.15,
+      "smoothness": 0.35
+    },
+    {
+      "body": "FL_calf",
+      "resource": "visuals/06_FL_calf.rvmesh",
+      "color": [
+        0.2,
+        0.2,
+        0.2,
+        1.0
+      ],
+      "metallic": 0.15,
+      "smoothness": 0.35
+    },
+    {
+      "body": "RR_hip",
+      "resource": "visuals/07_RR_hip.rvmesh",
+      "color": [
+        0.2,
+        0.2,
+        0.2,
+        1.0
+      ],
+      "metallic": 0.15,
+      "smoothness": 0.35
+    },
+    {
+      "body": "RR_thigh",
+      "resource": "visuals/08_RR_thigh.rvmesh",
+      "color": [
+        0.2,
+        0.2,
+        0.2,
+        1.0
+      ],
+      "metallic": 0.15,
+      "smoothness": 0.35
+    },
+    {
+      "body": "RR_calf",
+      "resource": "visuals/09_RR_calf.rvmesh",
+      "color": [
+        0.2,
+        0.2,
+        0.2,
+        1.0
+      ],
+      "metallic": 0.15,
+      "smoothness": 0.35
+    },
+    {
+      "body": "RL_hip",
+      "resource": "visuals/10_RL_hip.rvmesh",
+      "color": [
+        0.2,
+        0.2,
+        0.2,
+        1.0
+      ],
+      "metallic": 0.15,
+      "smoothness": 0.35
+    },
+    {
+      "body": "RL_thigh",
+      "resource": "visuals/11_RL_thigh.rvmesh",
+      "color": [
+        0.2,
+        0.2,
+        0.2,
+        1.0
+      ],
+      "metallic": 0.15,
+      "smoothness": 0.35
+    },
+    {
+      "body": "RL_calf",
+      "resource": "visuals/12_RL_calf.rvmesh",
+      "color": [
+        0.2,
+        0.2,
+        0.2,
+        1.0
+      ],
+      "metallic": 0.15,
+      "smoothness": 0.35
+    }
+  ]
+}

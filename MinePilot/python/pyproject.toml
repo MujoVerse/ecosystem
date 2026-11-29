@@ -1,0 +1,41 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "minepilot"
+version = "0.1.1rc1"
+description = "Local semantic robot driving for the MujoVerse Minecraft mods"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0 AND MIT AND LicenseRef-BHuman-2026"
+license-files = ["LICENSE", "minepilot/champion/LICENSE-MIT", "minepilot/pack_data/BHUMAN-2026-LICENSE.md", "NOTICE"]
+dependencies = ["websockets>=15,<17", "tomli>=2; python_version < '3.11'"]
+
+[project.urls]
+Homepage = "https://mujoverse.github.io/"
+Repository = "https://github.com/MujoVerse/ecosystem"
+Documentation = "https://github.com/MujoVerse/ecosystem/tree/main/MinePilot/python"
+Issues = "https://github.com/MujoVerse/ecosystem/issues"
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.12,<2"]
+numpy = ["numpy>=1.23"]
+policy = ["numpy>=1.23", "mujoco>=3.8,<4", "onnxruntime>=1.23,<2"]
+test = ["pytest>=8", "pytest-asyncio>=0.24", "mcp>=1.12,<2", "numpy>=1.23"]
+
+[project.scripts]
+minepilot = "minepilot.packs:main"
+minepilot-mcp = "minepilot.mcp:main"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["minepilot"]
+
+[tool.hatch.build.targets.sdist]
+include = ["/minepilot", "/examples", "/LICENSE", "/NOTICE", "/README.md", "/pyproject.toml"]
+exclude = ["**/__pycache__/**", "**/*.pyc"]

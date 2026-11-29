@@ -1,0 +1,236 @@
+{
+ "format": "mujobots-exhibit",
+ "version": 1,
+ "id": "robotstudio_so101",
+ "name": "SO-101",
+ "nameZh": "SO-101 机械臂",
+ "maker": "The Robot Studio",
+ "year": 2025,
+ "category": "arm",
+ "dof": 6,
+ "heightMetres": 0.268,
+ "blurb": "A low-cost open-source 3D-printed arm designed for the Hugging Face LeRobot project.",
+ "blurbZh": "为 Hugging Face LeRobot 项目设计的低成本开源 3D 打印机械臂。",
+ "licenseSpdx": "Apache-2.0",
+ "licenseFile": "LICENSE",
+ "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/robotstudio_so101",
+ "sourceCommit": "98a70c569c4c1b6da467a20012f766ee1f8dc521",
+ "sourceModel": "mujoco_menagerie/robotstudio_so101/so101.xml",
+ "sourceModelSha256": "982c02c027ec0c62d3459d0a6eb00dfb7dc13a451992e72ce99addc71f209805",
+ "coordinateTransform": "MuJoCo (x,y,z) -> Minecraft (x,z,-y); link poses relative to root",
+ "bodies": [
+  "base",
+  "shoulder",
+  "upper_arm",
+  "lower_arm",
+  "wrist",
+  "gripper",
+  "camera_mount",
+  "moving_jaw_so101_v1"
+ ],
+ "meshes": [
+  {
+   "body": "base",
+   "resource": "meshes/00_base.rvmesh",
+   "color": [
+    1.0,
+    0.82,
+    0.12,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "base",
+   "resource": "meshes/01_base.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "shoulder",
+   "resource": "meshes/02_shoulder.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "shoulder",
+   "resource": "meshes/03_shoulder.rvmesh",
+   "color": [
+    1.0,
+    0.82,
+    0.12,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "upper_arm",
+   "resource": "meshes/04_upper_arm.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "upper_arm",
+   "resource": "meshes/05_upper_arm.rvmesh",
+   "color": [
+    1.0,
+    0.82,
+    0.12,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "lower_arm",
+   "resource": "meshes/06_lower_arm.rvmesh",
+   "color": [
+    1.0,
+    0.82,
+    0.12,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "lower_arm",
+   "resource": "meshes/07_lower_arm.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "wrist",
+   "resource": "meshes/08_wrist.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "wrist",
+   "resource": "meshes/09_wrist.rvmesh",
+   "color": [
+    1.0,
+    0.82,
+    0.12,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "gripper",
+   "resource": "meshes/10_gripper.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "gripper",
+   "resource": "meshes/11_gripper.rvmesh",
+   "color": [
+    1.0,
+    0.82,
+    0.12,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "camera_mount",
+   "resource": "meshes/12_camera_mount.rvmesh",
+   "color": [
+    1.0,
+    0.82,
+    0.12,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "camera_mount",
+   "resource": "meshes/13_camera_mount.rvmesh",
+   "color": [
+    0.1,
+    0.1,
+    0.1,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "moving_jaw_so101_v1",
+   "resource": "meshes/14_moving_jaw_so101_v1.rvmesh",
+   "color": [
+    1.0,
+    0.82,
+    0.12,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  }
+ ],
+ "clips": {
+  "sweep": {
+   "resource": "clips/sweep.rmr",
+   "kind": "sweep",
+   "frames": 160,
+   "fps": 20.0,
+   "loop": true,
+   "label": "sweep"
+  },
+  "pose": {
+   "resource": "clips/pose.rmr",
+   "kind": "pose",
+   "frames": 1,
+   "fps": 1.0,
+   "loop": true,
+   "label": "pose"
+  }
+ },
+ "defaultClip": "sweep",
+ "statistics": {
+  "vertices": 32686,
+  "triangles": 27867
+ }
+}

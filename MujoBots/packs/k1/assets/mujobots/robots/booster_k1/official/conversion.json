@@ -1,0 +1,64 @@
+{
+  "robot": "k1",
+  "revision": "7bb1462e2ac742eba5c01659b815e2e99fbe617f",
+  "source_model_sha256": "2d860167ed827e8d44cd65abd4c27f474904352bcb98c0cfa97c078f63e2fea5",
+  "onnx_sha256": "6c1652e597432f8292bd921b1114619f60339affcdf50b4027eb9a2244e549a9",
+  "maximumTorchOnnxError": 5.4836273193359375e-06,
+  "policy_sha256": "1bc726f237a3b0dcdf7bda27aac08963d4490009bc06d862154c801d855285fa",
+  "inputWidth": 690,
+  "outputWidth": 20,
+  "sourceConfigSha256": "f8cab573789fcd4f014bfae946aa176b287ed4642f285456af58a6fe59be869d",
+  "policyConfig": {
+    "actor_obs_history_length": 10,
+    "action_scale": 0.25,
+    "obs_dof_vel_scale": 0.1,
+    "clip_action": 100.0,
+    "clip_observation": 100.0,
+    "history_init": "repeat",
+    "use_actor_module": true,
+    "action_filter": 0.8,
+    "arm_action_fix_offset": 0.2,
+    "arm_action_fix_joint_name": "right_elbow_pitch_joint",
+    "policy_joint_names": [
+      "aaleft_shoulder_pitch_joint",
+      "aaright_shoulder_pitch_joint",
+      "left_hip_pitch_joint",
+      "right_hip_pitch_joint",
+      "left_shoulder_roll_joint",
+      "right_shoulder_roll_joint",
+      "left_hip_roll_joint",
+      "right_hip_roll_joint",
+      "left_elbow_pitch_joint",
+      "right_elbow_pitch_joint",
+      "left_hip_yaw_joint",
+      "right_hip_yaw_joint",
+      "left_elbow_yaw_joint",
+      "right_elbow_yaw_joint",
+      "left_knee_pitch_joint",
+      "right_knee_pitch_joint",
+      "left_ankle_pitch_joint",
+      "right_ankle_pitch_joint",
+      "left_ankle_roll_joint",
+      "right_ankle_roll_joint"
+    ]
+  },
+  "controllerTiming": {
+    "policy_dt": 0.02,
+    "vel_command": null,
+    "evaluator": null
+  },
+  "commandLimits": [
+    [
+      -0.3,
+      1.6
+    ],
+    [
+      -0.3,
+      0.3
+    ],
+    [
+      -1.8,
+      1.8
+    ]
+  ]
+}

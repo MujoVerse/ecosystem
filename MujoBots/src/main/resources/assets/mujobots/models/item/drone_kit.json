@@ -1,0 +1,42 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "minecraft:block/polished_deepslate",
+    "hull": "minecraft:block/polished_deepslate",
+    "lid": "minecraft:block/quartz_block_bottom",
+    "latch": "minecraft:block/cyan_concrete"
+  },
+  "elements": [
+    {
+      "from": [1, 3, 4], "to": [15, 9, 12],
+      "faces": {
+        "north": {"texture": "#hull"}, "south": {"texture": "#hull"},
+        "east": {"texture": "#hull"}, "west": {"texture": "#hull"},
+        "up": {"texture": "#hull"}, "down": {"texture": "#hull"}
+      }
+    },
+    {
+      "from": [1, 9, 4], "to": [15, 11, 12],
+      "faces": {
+        "north": {"texture": "#lid"}, "south": {"texture": "#lid"},
+        "east": {"texture": "#lid"}, "west": {"texture": "#lid"},
+        "up": {"texture": "#lid"}, "down": {"texture": "#lid"}
+      }
+    },
+    {
+      "from": [6, 11, 7], "to": [10, 13, 9],
+      "faces": {
+        "north": {"texture": "#hull"}, "south": {"texture": "#hull"},
+        "east": {"texture": "#hull"}, "west": {"texture": "#hull"},
+        "up": {"texture": "#hull"}
+      }
+    },
+    {
+      "from": [5, 7, 3.5], "to": [11, 9, 4],
+      "faces": {
+        "north": {"texture": "#latch"}, "east": {"texture": "#latch"},
+        "west": {"texture": "#latch"}, "up": {"texture": "#latch"}, "down": {"texture": "#latch"}
+      }
+    }
+  ]
+}

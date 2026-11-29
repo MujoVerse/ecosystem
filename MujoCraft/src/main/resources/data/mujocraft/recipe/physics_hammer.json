@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "III",
+  "ISI",
+  " S "
+ ],
+ "key": {
+  "I": {
+   "item": "minecraft:iron_block"
+  },
+  "S": {
+   "item": "minecraft:stick"
+  }
+ },
+ "result": {
+  "id": "mujocraft:physics_hammer",
+  "count": 1
+ }
+}

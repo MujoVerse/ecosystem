@@ -1,0 +1,4 @@
+Go1 model.xml derives from MuJoCo Menagerie unitree_go1, BSD-3-Clause, Unitree Robotics.
+Google DeepMind Playground modifications and MujoVerse adaptations: Apache-2.0.
+Modified: local mesh paths, home keyframe, flat standalone floor; terrain-only sensors omitted.
+Full texts: MODEL-LICENSE (BSD-3-Clause) and LICENSE / PLAYGROUND-LICENSE (Apache-2.0).

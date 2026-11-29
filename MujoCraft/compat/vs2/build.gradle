@@ -1,0 +1,81 @@
+plugins { id 'fabric-loom' version '1.9.2' }
+
+version = project.mod_version
+group = 'dev.mujocraft'
+base { archivesName = 'mujocraft-vs' }
+
+repositories { mavenCentral() }
+
+def kernelRoot = file('../..')
+def downloads = file('.runtime/downloads')
+def nativeResources = new File(kernelRoot, 'native/prebuilt')
+
+dependencies {
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    mappings "net.fabricmc:yarn:${project.yarn_mappings}:v2"
+    modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
+    modImplementation files(new File(downloads, 'valkyrienskies-120-2.4.11.jar'))
+    compileOnly 'org.jetbrains.kotlin:kotlin-stdlib:2.0.0'
+    // Full ecosystem jars are installed by the isolated production launcher.
+    // Clockwork 0.5.6 cannot be dev-remapped by Loom 1.9.2 (published bridge-method conflict).
+    testImplementation platform('org.junit:junit-bom:5.11.4')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+// Reuse the one MuJoCraft kernel implementation. Do not load the 1.21.1 mod in 1.20.1.
+def sharedJava = fileTree(new File(kernelRoot, 'src/main/java')) {
+    include 'dev/mujocraft/physics/NativePhysicsException.java'
+    include 'dev/mujocraft/physics/NativePhysicsWorld.java'
+    include 'dev/mujocraft/physics/PhysicsBackend.java'
+    include 'dev/mujocraft/physics/ColliderGeometry.java'
+    include 'dev/mujocraft/physics/PhysicsTimings.java'
+    include 'dev/mujocraft/physics/PhysicsBackends.java'
+    include 'dev/mujocraft/physics/BackendSnapshot.java'
+    include 'dev/mujocraft/physics/ModelVersions.java'
+    include 'dev/mujocraft/physics/MjcfLayout.java'
+    include 'dev/mujocraft/physics/NativeLoader.java'
+    include 'dev/mujocraft/physics/Frames.java'
+    include 'dev/mujocraft/api/RobotModel.java'
+    include 'dev/mujocraft/api/Impulsable.java' // shared hammer target interface, unchanged
+}
+
+
+tasks.named('compileJava') { source(sharedJava) }
+
+
+processResources {
+    from(nativeResources) { into 'natives' }
+    inputs.property 'version', project.version
+    filesMatching('fabric.mod.json') { expand(version: project.version) }
+}
+java { withSourcesJar() }
+tasks.named('sourcesJar') {
+    
+    from(sharedJava)
+    exclude 'natives/**'
+}
+jar {
+    from(new File(kernelRoot, 'LICENSE'))
+    from(new File(kernelRoot, 'THIRD_PARTY_NOTICES.md'))
+}
+tasks.withType(JavaCompile).configureEach { options.release = 17 }
+test {
+    useJUnitPlatform()
+    
+}
+loom {
+    runs {
+        gametest {
+            server()
+            name 'MuJoCraft VS2 integration tests'
+            vmArg '-Dfabric-api.gametest'
+            vmArg "-Dfabric-api.gametest.report-file=${layout.buildDirectory.file('reports/gametest.xml').get().asFile.absolutePath}"
+            runDir '.runtime/gametest'
+        }
+        client { runDir '.runtime/client' }
+        server { runDir '.runtime/server' }
+    }
+}
+

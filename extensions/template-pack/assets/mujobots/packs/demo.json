@@ -1,0 +1,32 @@
+{
+  "format": 1,
+  "id": "author_demo",
+  "version": "1.0.0",
+  "name": {
+    "en": "Demo"
+  },
+  "robots": [],
+  "exhibits": [
+    {
+      "id": "author_demo_bot",
+      "kind": "exhibit",
+      "root": "exhibits/author_demo_bot/"
+    }
+  ],
+  "files": [
+    {
+      "glob": "**",
+      "spdx": "Apache-2.0",
+      "holder": "MujoVerse contributors",
+      "notice": "exhibits/author_demo_bot/LICENSE"
+    }
+  ],
+  "provenance": "provenance.json",
+  "fabric": {
+    "id": "author_demo_pack",
+    "depends": {
+      "mujobots": "=0.5.1-rc.1",
+      "fabricloader": ">=0.16.10"
+    }
+  }
+}

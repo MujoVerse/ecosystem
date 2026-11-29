@@ -1,0 +1,2541 @@
+{
+ "format": "mujobots-exhibit",
+ "version": 1,
+ "id": "robot_soccer_kit",
+ "name": "Robot Soccer Kit",
+ "nameZh": "Robot Soccer Kit 足球机器人",
+ "maker": "Rhoban",
+ "year": null,
+ "category": "other",
+ "dof": 64,
+ "heightMetres": 0.078,
+ "blurb": "A small omnidirectional wheeled robot from an open-source educational robot-soccer kit.",
+ "blurbZh": "开源教育机器人足球套件中的小型全向轮式机器人。",
+ "licenseSpdx": "MIT",
+ "licenseFile": "LICENSE",
+ "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/robot_soccer_kit",
+ "sourceCommit": "98a70c569c4c1b6da467a20012f766ee1f8dc521",
+ "sourceModel": "mujoco_menagerie/robot_soccer_kit/robot_soccer_kit.xml",
+ "sourceModelSha256": "a1199aac15f36098a4bf5ce021b9077a49c0660cccf80ae1d5e2e95a55aadc71",
+ "coordinateTransform": "MuJoCo (x,y,z) -> Minecraft (x,z,-y); link poses relative to root",
+ "bodies": [
+  "base",
+  "wheel_no_passives",
+  "pin_bearing_oring",
+  "pin_bearing_oring_2",
+  "pin_bearing_oring_3",
+  "pin_bearing_oring_4",
+  "pin_bearing_oring_5",
+  "pin_bearing_oring_6",
+  "pin_bearing_oring_7",
+  "pin_bearing_oring_8",
+  "pin_bearing_oring_9",
+  "pin_bearing_oring_10",
+  "pin_bearing_oring_11",
+  "pin_bearing_oring_12",
+  "pin_bearing_oring_13",
+  "pin_bearing_oring_14",
+  "pin_bearing_oring_15",
+  "pin_bearing_oring_16",
+  "pin_bearing_oring_17",
+  "pin_bearing_oring_18",
+  "pin_bearing_oring_19",
+  "pin_bearing_oring_20",
+  "wheel_no_passives_2",
+  "pin_bearing_oring_21",
+  "pin_bearing_oring_22",
+  "pin_bearing_oring_23",
+  "pin_bearing_oring_24",
+  "pin_bearing_oring_25",
+  "pin_bearing_oring_26",
+  "pin_bearing_oring_27",
+  "pin_bearing_oring_28",
+  "pin_bearing_oring_29",
+  "pin_bearing_oring_30",
+  "pin_bearing_oring_31",
+  "pin_bearing_oring_32",
+  "pin_bearing_oring_33",
+  "pin_bearing_oring_34",
+  "pin_bearing_oring_35",
+  "pin_bearing_oring_36",
+  "pin_bearing_oring_37",
+  "pin_bearing_oring_38",
+  "pin_bearing_oring_39",
+  "pin_bearing_oring_40",
+  "wheel_no_passives_3",
+  "pin_bearing_oring_41",
+  "pin_bearing_oring_42",
+  "pin_bearing_oring_43",
+  "pin_bearing_oring_44",
+  "pin_bearing_oring_45",
+  "pin_bearing_oring_46",
+  "pin_bearing_oring_47",
+  "pin_bearing_oring_48",
+  "pin_bearing_oring_49",
+  "pin_bearing_oring_50",
+  "pin_bearing_oring_51",
+  "pin_bearing_oring_52",
+  "pin_bearing_oring_53",
+  "pin_bearing_oring_54",
+  "pin_bearing_oring_55",
+  "pin_bearing_oring_56",
+  "pin_bearing_oring_57",
+  "pin_bearing_oring_58",
+  "pin_bearing_oring_59",
+  "pin_bearing_oring_60",
+  "kicker_front"
+ ],
+ "meshes": [
+  {
+   "body": "base",
+   "resource": "meshes/00_base.rvmesh",
+   "color": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "base",
+   "resource": "meshes/01_base.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "base",
+   "resource": "meshes/02_base.rvmesh",
+   "color": [
+    0.604,
+    0.647,
+    0.686,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "base",
+   "resource": "meshes/03_base.rvmesh",
+   "color": [
+    0.918,
+    0.725,
+    0.49,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "base",
+   "resource": "meshes/04_base.rvmesh",
+   "color": [
+    0.918,
+    0.918,
+    0.918,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "base",
+   "resource": "meshes/05_base.rvmesh",
+   "color": [
+    0.231,
+    0.38,
+    0.706,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "base",
+   "resource": "meshes/06_base.rvmesh",
+   "color": [
+    0.4,
+    0.4,
+    0.4,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "base",
+   "resource": "meshes/07_base.rvmesh",
+   "color": [
+    0.98,
+    0.98,
+    0.98,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "base",
+   "resource": "meshes/08_base.rvmesh",
+   "color": [
+    0.302,
+    0.29,
+    0.263,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "base",
+   "resource": "meshes/09_base.rvmesh",
+   "color": [
+    0.086,
+    0.322,
+    0.58,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "base",
+   "resource": "meshes/10_base.rvmesh",
+   "color": [
+    0.922,
+    0.8,
+    0.655,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "wheel_no_passives",
+   "resource": "meshes/11_wheel_no_passives.rvmesh",
+   "color": [
+    0.918,
+    0.918,
+    0.918,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "wheel_no_passives",
+   "resource": "meshes/12_wheel_no_passives.rvmesh",
+   "color": [
+    0.604,
+    0.647,
+    0.686,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "wheel_no_passives",
+   "resource": "meshes/13_wheel_no_passives.rvmesh",
+   "color": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring",
+   "resource": "meshes/14_pin_bearing_oring.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring",
+   "resource": "meshes/15_pin_bearing_oring.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring",
+   "resource": "meshes/16_pin_bearing_oring.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_2",
+   "resource": "meshes/17_pin_bearing_oring_2.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_2",
+   "resource": "meshes/18_pin_bearing_oring_2.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_2",
+   "resource": "meshes/19_pin_bearing_oring_2.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_3",
+   "resource": "meshes/20_pin_bearing_oring_3.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_3",
+   "resource": "meshes/21_pin_bearing_oring_3.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_3",
+   "resource": "meshes/22_pin_bearing_oring_3.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_4",
+   "resource": "meshes/23_pin_bearing_oring_4.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_4",
+   "resource": "meshes/24_pin_bearing_oring_4.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_4",
+   "resource": "meshes/25_pin_bearing_oring_4.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_5",
+   "resource": "meshes/26_pin_bearing_oring_5.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_5",
+   "resource": "meshes/27_pin_bearing_oring_5.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_5",
+   "resource": "meshes/28_pin_bearing_oring_5.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_6",
+   "resource": "meshes/29_pin_bearing_oring_6.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_6",
+   "resource": "meshes/30_pin_bearing_oring_6.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_6",
+   "resource": "meshes/31_pin_bearing_oring_6.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_7",
+   "resource": "meshes/32_pin_bearing_oring_7.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_7",
+   "resource": "meshes/33_pin_bearing_oring_7.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_7",
+   "resource": "meshes/34_pin_bearing_oring_7.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_8",
+   "resource": "meshes/35_pin_bearing_oring_8.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_8",
+   "resource": "meshes/36_pin_bearing_oring_8.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_8",
+   "resource": "meshes/37_pin_bearing_oring_8.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_9",
+   "resource": "meshes/38_pin_bearing_oring_9.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_9",
+   "resource": "meshes/39_pin_bearing_oring_9.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_9",
+   "resource": "meshes/40_pin_bearing_oring_9.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_10",
+   "resource": "meshes/41_pin_bearing_oring_10.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_10",
+   "resource": "meshes/42_pin_bearing_oring_10.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_10",
+   "resource": "meshes/43_pin_bearing_oring_10.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_11",
+   "resource": "meshes/44_pin_bearing_oring_11.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_11",
+   "resource": "meshes/45_pin_bearing_oring_11.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_11",
+   "resource": "meshes/46_pin_bearing_oring_11.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_12",
+   "resource": "meshes/47_pin_bearing_oring_12.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_12",
+   "resource": "meshes/48_pin_bearing_oring_12.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_12",
+   "resource": "meshes/49_pin_bearing_oring_12.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_13",
+   "resource": "meshes/50_pin_bearing_oring_13.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_13",
+   "resource": "meshes/51_pin_bearing_oring_13.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_13",
+   "resource": "meshes/52_pin_bearing_oring_13.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_14",
+   "resource": "meshes/53_pin_bearing_oring_14.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_14",
+   "resource": "meshes/54_pin_bearing_oring_14.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_14",
+   "resource": "meshes/55_pin_bearing_oring_14.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_15",
+   "resource": "meshes/56_pin_bearing_oring_15.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_15",
+   "resource": "meshes/57_pin_bearing_oring_15.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_15",
+   "resource": "meshes/58_pin_bearing_oring_15.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_16",
+   "resource": "meshes/59_pin_bearing_oring_16.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_16",
+   "resource": "meshes/60_pin_bearing_oring_16.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_16",
+   "resource": "meshes/61_pin_bearing_oring_16.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_17",
+   "resource": "meshes/62_pin_bearing_oring_17.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_17",
+   "resource": "meshes/63_pin_bearing_oring_17.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_17",
+   "resource": "meshes/64_pin_bearing_oring_17.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_18",
+   "resource": "meshes/65_pin_bearing_oring_18.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_18",
+   "resource": "meshes/66_pin_bearing_oring_18.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_18",
+   "resource": "meshes/67_pin_bearing_oring_18.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_19",
+   "resource": "meshes/68_pin_bearing_oring_19.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_19",
+   "resource": "meshes/69_pin_bearing_oring_19.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_19",
+   "resource": "meshes/70_pin_bearing_oring_19.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_20",
+   "resource": "meshes/71_pin_bearing_oring_20.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_20",
+   "resource": "meshes/72_pin_bearing_oring_20.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_20",
+   "resource": "meshes/73_pin_bearing_oring_20.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "wheel_no_passives_2",
+   "resource": "meshes/74_wheel_no_passives_2.rvmesh",
+   "color": [
+    0.918,
+    0.918,
+    0.918,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "wheel_no_passives_2",
+   "resource": "meshes/75_wheel_no_passives_2.rvmesh",
+   "color": [
+    0.604,
+    0.647,
+    0.686,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "wheel_no_passives_2",
+   "resource": "meshes/76_wheel_no_passives_2.rvmesh",
+   "color": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_21",
+   "resource": "meshes/77_pin_bearing_oring_21.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_21",
+   "resource": "meshes/78_pin_bearing_oring_21.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_21",
+   "resource": "meshes/79_pin_bearing_oring_21.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_22",
+   "resource": "meshes/80_pin_bearing_oring_22.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_22",
+   "resource": "meshes/81_pin_bearing_oring_22.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_22",
+   "resource": "meshes/82_pin_bearing_oring_22.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_23",
+   "resource": "meshes/83_pin_bearing_oring_23.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_23",
+   "resource": "meshes/84_pin_bearing_oring_23.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_23",
+   "resource": "meshes/85_pin_bearing_oring_23.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_24",
+   "resource": "meshes/86_pin_bearing_oring_24.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_24",
+   "resource": "meshes/87_pin_bearing_oring_24.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_24",
+   "resource": "meshes/88_pin_bearing_oring_24.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_25",
+   "resource": "meshes/89_pin_bearing_oring_25.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_25",
+   "resource": "meshes/90_pin_bearing_oring_25.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_25",
+   "resource": "meshes/91_pin_bearing_oring_25.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_26",
+   "resource": "meshes/92_pin_bearing_oring_26.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_26",
+   "resource": "meshes/93_pin_bearing_oring_26.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_26",
+   "resource": "meshes/94_pin_bearing_oring_26.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_27",
+   "resource": "meshes/95_pin_bearing_oring_27.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_27",
+   "resource": "meshes/96_pin_bearing_oring_27.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_27",
+   "resource": "meshes/97_pin_bearing_oring_27.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_28",
+   "resource": "meshes/98_pin_bearing_oring_28.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_28",
+   "resource": "meshes/99_pin_bearing_oring_28.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_28",
+   "resource": "meshes/100_pin_bearing_oring_28.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_29",
+   "resource": "meshes/101_pin_bearing_oring_29.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_29",
+   "resource": "meshes/102_pin_bearing_oring_29.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_29",
+   "resource": "meshes/103_pin_bearing_oring_29.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_30",
+   "resource": "meshes/104_pin_bearing_oring_30.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_30",
+   "resource": "meshes/105_pin_bearing_oring_30.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_30",
+   "resource": "meshes/106_pin_bearing_oring_30.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_31",
+   "resource": "meshes/107_pin_bearing_oring_31.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_31",
+   "resource": "meshes/108_pin_bearing_oring_31.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_31",
+   "resource": "meshes/109_pin_bearing_oring_31.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_32",
+   "resource": "meshes/110_pin_bearing_oring_32.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_32",
+   "resource": "meshes/111_pin_bearing_oring_32.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_32",
+   "resource": "meshes/112_pin_bearing_oring_32.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_33",
+   "resource": "meshes/113_pin_bearing_oring_33.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_33",
+   "resource": "meshes/114_pin_bearing_oring_33.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_33",
+   "resource": "meshes/115_pin_bearing_oring_33.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_34",
+   "resource": "meshes/116_pin_bearing_oring_34.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_34",
+   "resource": "meshes/117_pin_bearing_oring_34.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_34",
+   "resource": "meshes/118_pin_bearing_oring_34.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_35",
+   "resource": "meshes/119_pin_bearing_oring_35.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_35",
+   "resource": "meshes/120_pin_bearing_oring_35.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_35",
+   "resource": "meshes/121_pin_bearing_oring_35.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_36",
+   "resource": "meshes/122_pin_bearing_oring_36.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_36",
+   "resource": "meshes/123_pin_bearing_oring_36.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_36",
+   "resource": "meshes/124_pin_bearing_oring_36.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_37",
+   "resource": "meshes/125_pin_bearing_oring_37.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_37",
+   "resource": "meshes/126_pin_bearing_oring_37.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_37",
+   "resource": "meshes/127_pin_bearing_oring_37.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_38",
+   "resource": "meshes/128_pin_bearing_oring_38.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_38",
+   "resource": "meshes/129_pin_bearing_oring_38.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_38",
+   "resource": "meshes/130_pin_bearing_oring_38.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_39",
+   "resource": "meshes/131_pin_bearing_oring_39.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_39",
+   "resource": "meshes/132_pin_bearing_oring_39.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_39",
+   "resource": "meshes/133_pin_bearing_oring_39.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_40",
+   "resource": "meshes/134_pin_bearing_oring_40.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_40",
+   "resource": "meshes/135_pin_bearing_oring_40.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_40",
+   "resource": "meshes/136_pin_bearing_oring_40.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "wheel_no_passives_3",
+   "resource": "meshes/137_wheel_no_passives_3.rvmesh",
+   "color": [
+    0.918,
+    0.918,
+    0.918,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "wheel_no_passives_3",
+   "resource": "meshes/138_wheel_no_passives_3.rvmesh",
+   "color": [
+    0.604,
+    0.647,
+    0.686,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "wheel_no_passives_3",
+   "resource": "meshes/139_wheel_no_passives_3.rvmesh",
+   "color": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_41",
+   "resource": "meshes/140_pin_bearing_oring_41.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_41",
+   "resource": "meshes/141_pin_bearing_oring_41.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_41",
+   "resource": "meshes/142_pin_bearing_oring_41.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_42",
+   "resource": "meshes/143_pin_bearing_oring_42.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_42",
+   "resource": "meshes/144_pin_bearing_oring_42.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_42",
+   "resource": "meshes/145_pin_bearing_oring_42.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_43",
+   "resource": "meshes/146_pin_bearing_oring_43.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_43",
+   "resource": "meshes/147_pin_bearing_oring_43.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_43",
+   "resource": "meshes/148_pin_bearing_oring_43.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_44",
+   "resource": "meshes/149_pin_bearing_oring_44.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_44",
+   "resource": "meshes/150_pin_bearing_oring_44.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_44",
+   "resource": "meshes/151_pin_bearing_oring_44.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_45",
+   "resource": "meshes/152_pin_bearing_oring_45.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_45",
+   "resource": "meshes/153_pin_bearing_oring_45.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_45",
+   "resource": "meshes/154_pin_bearing_oring_45.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_46",
+   "resource": "meshes/155_pin_bearing_oring_46.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_46",
+   "resource": "meshes/156_pin_bearing_oring_46.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_46",
+   "resource": "meshes/157_pin_bearing_oring_46.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_47",
+   "resource": "meshes/158_pin_bearing_oring_47.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_47",
+   "resource": "meshes/159_pin_bearing_oring_47.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_47",
+   "resource": "meshes/160_pin_bearing_oring_47.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_48",
+   "resource": "meshes/161_pin_bearing_oring_48.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_48",
+   "resource": "meshes/162_pin_bearing_oring_48.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_48",
+   "resource": "meshes/163_pin_bearing_oring_48.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_49",
+   "resource": "meshes/164_pin_bearing_oring_49.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_49",
+   "resource": "meshes/165_pin_bearing_oring_49.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_49",
+   "resource": "meshes/166_pin_bearing_oring_49.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_50",
+   "resource": "meshes/167_pin_bearing_oring_50.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_50",
+   "resource": "meshes/168_pin_bearing_oring_50.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_50",
+   "resource": "meshes/169_pin_bearing_oring_50.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_51",
+   "resource": "meshes/170_pin_bearing_oring_51.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_51",
+   "resource": "meshes/171_pin_bearing_oring_51.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_51",
+   "resource": "meshes/172_pin_bearing_oring_51.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_52",
+   "resource": "meshes/173_pin_bearing_oring_52.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_52",
+   "resource": "meshes/174_pin_bearing_oring_52.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_52",
+   "resource": "meshes/175_pin_bearing_oring_52.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_53",
+   "resource": "meshes/176_pin_bearing_oring_53.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_53",
+   "resource": "meshes/177_pin_bearing_oring_53.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_53",
+   "resource": "meshes/178_pin_bearing_oring_53.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_54",
+   "resource": "meshes/179_pin_bearing_oring_54.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_54",
+   "resource": "meshes/180_pin_bearing_oring_54.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_54",
+   "resource": "meshes/181_pin_bearing_oring_54.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_55",
+   "resource": "meshes/182_pin_bearing_oring_55.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_55",
+   "resource": "meshes/183_pin_bearing_oring_55.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_55",
+   "resource": "meshes/184_pin_bearing_oring_55.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_56",
+   "resource": "meshes/185_pin_bearing_oring_56.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_56",
+   "resource": "meshes/186_pin_bearing_oring_56.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_56",
+   "resource": "meshes/187_pin_bearing_oring_56.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_57",
+   "resource": "meshes/188_pin_bearing_oring_57.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_57",
+   "resource": "meshes/189_pin_bearing_oring_57.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_57",
+   "resource": "meshes/190_pin_bearing_oring_57.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_58",
+   "resource": "meshes/191_pin_bearing_oring_58.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_58",
+   "resource": "meshes/192_pin_bearing_oring_58.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_58",
+   "resource": "meshes/193_pin_bearing_oring_58.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_59",
+   "resource": "meshes/194_pin_bearing_oring_59.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_59",
+   "resource": "meshes/195_pin_bearing_oring_59.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_59",
+   "resource": "meshes/196_pin_bearing_oring_59.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_60",
+   "resource": "meshes/197_pin_bearing_oring_60.rvmesh",
+   "color": [
+    0.302,
+    0.302,
+    0.302,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_60",
+   "resource": "meshes/198_pin_bearing_oring_60.rvmesh",
+   "color": [
+    0.702,
+    0.682,
+    0.624,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "pin_bearing_oring_60",
+   "resource": "meshes/199_pin_bearing_oring_60.rvmesh",
+   "color": [
+    0.647,
+    0.647,
+    0.647,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "kicker_front",
+   "resource": "meshes/200_kicker_front.rvmesh",
+   "color": [
+    0.918,
+    0.918,
+    0.918,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "kicker_front",
+   "resource": "meshes/201_kicker_front.rvmesh",
+   "color": [
+    0.604,
+    0.647,
+    0.686,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "kicker_front",
+   "resource": "meshes/202_kicker_front.rvmesh",
+   "color": [
+    0.973,
+    0.529,
+    0.004,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  }
+ ],
+ "clips": {
+  "pose": {
+   "resource": "clips/pose.rmr",
+   "kind": "pose",
+   "frames": 1,
+   "fps": 1.0,
+   "loop": true,
+   "label": "pose"
+  }
+ },
+ "defaultClip": "pose",
+ "statistics": {
+  "vertices": 40619,
+  "triangles": 29218
+ }
+}

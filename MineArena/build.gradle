@@ -1,0 +1,133 @@
+plugins { id 'fabric-loom' version '1.9.2' }
+version = project.mod_version
+group = project.maven_group
+base { archivesName = project.archives_base_name }
+evaluationDependsOn(':mujocraft')
+evaluationDependsOn(':mujobots')
+repositories { mavenCentral() }
+repositories.configureEach { repository ->
+    if (repository instanceof MavenArtifactRepository && repository.url.host == 'maven.fabricmc.net') {
+        repository.content { includeGroupByRegex 'net\\.fabricmc.*' }
+    }
+}
+loom {
+    splitEnvironmentSourceSets()
+    mods {
+        minearena { sourceSet sourceSets.main; sourceSet sourceSets.client }
+        mujobots {
+            sourceSet project(':mujobots').sourceSets.main
+            sourceSet project(':mujobots').sourceSets.client
+        }
+        mujocraft {
+            sourceSet project(':mujocraft').sourceSets.main
+            sourceSet project(':mujocraft').sourceSets.client
+        }
+    }
+    runs {
+        gametest {
+            server()
+            name 'MineArena GameTests'
+            vmArg '-Dfabric-api.gametest'
+            vmArg "-Dminearena.footballGametest=${System.getProperty('minearena.footballGametest', 'false')}"
+            vmArg "-Dminearena.g1FootballGametest=${System.getProperty('minearena.g1FootballGametest', 'false')}"
+            vmArg "-Dfabric-api.gametest.report-file=${layout.buildDirectory.file('reports/gametest.xml').get().asFile.absolutePath}"
+            runDir 'run-gametest'
+        }
+        client { vmArg '-Dminearena.development=true' }
+    }
+}
+dependencies {
+    minecraft 'com.mojang:minecraft:1.21.1'
+    mappings 'net.fabricmc:yarn:1.21.1+build.3:v2'
+    modImplementation 'net.fabricmc:fabric-loader:0.16.10'
+    modImplementation 'net.fabricmc.fabric-api:fabric-api:0.116.17+1.21.1'
+    implementation 'net.java.dev.jna:jna:5.14.0'
+    include 'net.java.dev.jna:jna:5.14.0'
+    implementation project(':mujocraft').sourceSets.main.output
+    implementation project(':mujobots').sourceSets.main.output
+    clientImplementation project(':mujocraft').sourceSets.client.output
+    clientImplementation project(':mujobots').sourceSets.client.output
+    testImplementation platform('org.junit:junit-bom:5.11.4')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+project(':mujobots').configureRobotDevPacks(project)
+processResources {
+    inputs.property 'version', project.version
+    filesMatching('fabric.mod.json') { expand(version: project.version) }
+}
+tasks.withType(JavaCompile).configureEach { options.release = 21 }
+java { withSourcesJar() }
+jar { from('LICENSE') }
+tasks.named('build') { dependsOn ':mujocraft:remapJar', ':mujobots:remapJar', ':mujobots:packJars' }
+test {
+    useJUnitPlatform()
+    dependsOn ':mujocraft:buildNative'
+    systemProperty 'mujocraft.nativeDir', file('../MujoCraft/build/generated/native-resources').absolutePath
+}
+tasks.register('prepareClientLaunch') {
+    dependsOn project.robotPackSourceSets.collect { project.tasks.named(it.classesTaskName) }
+    dependsOn 'configureClientLaunch', 'downloadAssets', 'classes', 'clientClasses',
+        ':mujocraft:classes', ':mujocraft:clientClasses', ':mujobots:classes', ':mujobots:clientClasses'
+    doLast {
+        def game = tasks.named('runClient', JavaExec).get()
+        def cfg = net.fabricmc.loom.configuration.ide.RunConfig.runConfig(project, loom.runConfigs.getByName('client'))
+        def args = new ArrayList(cfg.vmArgs)
+        if (System.getProperty('os.name').contains('Mac') && !args.contains('-XstartOnFirstThread')) args.add('-XstartOnFirstThread')
+        def command = [game.javaLauncher.get().executablePath.asFile.absolutePath] + args + ['-cp', game.classpath.asPath, cfg.mainClass] + cfg.programArgs
+        def output = file('.tools/client-launch.json')
+        output.parentFile.mkdirs()
+        output.text = groovy.json.JsonOutput.prettyPrint(groovy.json.JsonOutput.toJson([command: command, directory: file(cfg.runDir).absolutePath]))
+    }
+}
+
+// The rules engine is the official HSL GameController, pinned in native/README.md.
+def gcResources = layout.buildDirectory.dir('generated/gc-resources')
+sourceSets.main.resources.srcDir(gcResources)
+// On Windows a bare 'bash' resolves to System32\bash.exe (WSL) before PATH; use Git Bash.
+def bashExecutable = {
+    if (!System.getProperty('os.name').toLowerCase(Locale.ROOT).contains('win')) return 'bash'
+    def onPath = (System.getenv('PATH') ?: '').split(File.pathSeparator).collect { new File(it, 'bash.exe') }
+        .find { it.isFile() && !(it.path.toLowerCase(Locale.ROOT) =~ /\\windows\\|windowsapps/) }
+    def gitBash = new File(System.getenv('ProgramFiles') ?: 'C:/Program Files', 'Git/bin/bash.exe')
+    if (onPath == null && !gitBash.isFile()) throw new GradleException('Git Bash is required on Windows (bash.exe on PATH or Program Files\\Git)')
+    (onPath ?: gitBash).absolutePath
+}()
+tasks.register('buildGameController', Exec) {
+    inputs.file('scripts/build-gamecontroller.sh')
+    outputs.dir(gcResources)
+    commandLine bashExecutable, 'scripts/build-gamecontroller.sh'
+}
+processResources.dependsOn 'buildGameController'
+// Libraries built on other machines are staged in native/prebuilt/<os>-<arch>/ (native/README.md);
+// the platform built here always replaces its staged copy.
+def gcPlatform = {
+    def os = System.getProperty('os.name').toLowerCase(Locale.ROOT)
+    def arch = [aarch64: 'arm64', arm64: 'arm64', amd64: 'x86_64', x86_64: 'x86_64'][System.getProperty('os.arch')]
+    "${os.contains('mac') ? 'macos' : os.contains('win') ? 'windows' : 'linux'}-${arch}"
+}()
+processResources {
+    from('native/prebuilt') {
+        into 'natives'
+        exclude "${gcPlatform}/**"
+    }
+}
+tasks.register('stageGameController', Sync) {
+    dependsOn 'buildGameController'
+    from(gcResources.map { it.dir("natives/${gcPlatform}") })
+    into("native/prebuilt/${gcPlatform}")
+}
+tasks.named('sourcesJar') { dependsOn 'buildGameController' }
+
+// Compile once, then the statistics runner snapshots metadata for one opt-in test.
+tasks.register('prepareFootballLaunch') {
+    dependsOn project.robotPackSourceSets.collect { project.tasks.named(it.classesTaskName) }
+    dependsOn 'configureLaunch', 'classes', ':mujocraft:classes', ':mujobots:classes'
+    doLast {
+        def game = tasks.named('runGametest', JavaExec).get()
+        def cfg = net.fabricmc.loom.configuration.ide.RunConfig.runConfig(project, loom.runConfigs.getByName('gametest'))
+        def command = [game.javaLauncher.get().executablePath.asFile.absolutePath] + cfg.vmArgs + ['-cp', game.classpath.asPath, cfg.mainClass] + cfg.programArgs
+        def output = file('.tools/football-server-launch.json'); output.parentFile.mkdirs()
+        output.text = groovy.json.JsonOutput.prettyPrint(groovy.json.JsonOutput.toJson([command: command, directory: file(cfg.runDir).absolutePath]))
+    }
+}

@@ -1,0 +1,321 @@
+{
+ "format": "mujobots-exhibit",
+ "version": 1,
+ "id": "wonik_allegro",
+ "name": "Wonik Allegro Hand",
+ "nameZh": "Allegro 灵巧手",
+ "maker": "Wonik Robotics",
+ "year": null,
+ "category": "hand",
+ "dof": 16,
+ "heightMetres": 0.237,
+ "blurb": "A four-fingered robot hand with 16 actuated joints, widely used in dexterous-manipulation research.",
+ "blurbZh": "一款具有 16 个主动关节的四指机械手，在灵巧操作研究中被广泛使用。",
+ "licenseSpdx": "BSD-2-Clause",
+ "licenseFile": "LICENSE",
+ "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/wonik_allegro",
+ "sourceCommit": "98a70c569c4c1b6da467a20012f766ee1f8dc521",
+ "sourceModel": "mujoco_menagerie/wonik_allegro/right_hand.xml",
+ "sourceModelSha256": "cec3efe34be49c8220c23afdae0cfacbce10164a5bc7c34075b6668ee0a862a6",
+ "coordinateTransform": "MuJoCo (x,y,z) -> Minecraft (x,z,-y); link poses relative to root",
+ "bodies": [
+  "palm",
+  "ff_base",
+  "ff_proximal",
+  "ff_medial",
+  "ff_distal",
+  "ff_tip",
+  "mf_base",
+  "mf_proximal",
+  "mf_medial",
+  "mf_distal",
+  "mf_tip",
+  "rf_base",
+  "rf_proximal",
+  "rf_medial",
+  "rf_distal",
+  "rf_tip",
+  "th_base",
+  "th_proximal",
+  "th_medial",
+  "th_distal",
+  "th_tip"
+ ],
+ "meshes": [
+  {
+   "body": "palm",
+   "resource": "meshes/00_palm.rvmesh",
+   "color": [
+    0.2,
+    0.2,
+    0.2,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "ff_base",
+   "resource": "meshes/01_ff_base.rvmesh",
+   "color": [
+    0.2,
+    0.2,
+    0.2,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "ff_proximal",
+   "resource": "meshes/02_ff_proximal.rvmesh",
+   "color": [
+    0.2,
+    0.2,
+    0.2,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "ff_medial",
+   "resource": "meshes/03_ff_medial.rvmesh",
+   "color": [
+    0.2,
+    0.2,
+    0.2,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "ff_distal",
+   "resource": "meshes/04_ff_distal.rvmesh",
+   "color": [
+    0.2,
+    0.2,
+    0.2,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "ff_tip",
+   "resource": "meshes/05_ff_tip.rvmesh",
+   "color": [
+    0.9,
+    0.9,
+    0.9,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "mf_base",
+   "resource": "meshes/06_mf_base.rvmesh",
+   "color": [
+    0.2,
+    0.2,
+    0.2,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "mf_proximal",
+   "resource": "meshes/07_mf_proximal.rvmesh",
+   "color": [
+    0.2,
+    0.2,
+    0.2,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "mf_medial",
+   "resource": "meshes/08_mf_medial.rvmesh",
+   "color": [
+    0.2,
+    0.2,
+    0.2,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "mf_distal",
+   "resource": "meshes/09_mf_distal.rvmesh",
+   "color": [
+    0.2,
+    0.2,
+    0.2,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "mf_tip",
+   "resource": "meshes/10_mf_tip.rvmesh",
+   "color": [
+    0.9,
+    0.9,
+    0.9,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "rf_base",
+   "resource": "meshes/11_rf_base.rvmesh",
+   "color": [
+    0.2,
+    0.2,
+    0.2,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "rf_proximal",
+   "resource": "meshes/12_rf_proximal.rvmesh",
+   "color": [
+    0.2,
+    0.2,
+    0.2,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "rf_medial",
+   "resource": "meshes/13_rf_medial.rvmesh",
+   "color": [
+    0.2,
+    0.2,
+    0.2,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "rf_distal",
+   "resource": "meshes/14_rf_distal.rvmesh",
+   "color": [
+    0.2,
+    0.2,
+    0.2,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "rf_tip",
+   "resource": "meshes/15_rf_tip.rvmesh",
+   "color": [
+    0.9,
+    0.9,
+    0.9,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "th_base",
+   "resource": "meshes/16_th_base.rvmesh",
+   "color": [
+    0.2,
+    0.2,
+    0.2,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "th_proximal",
+   "resource": "meshes/17_th_proximal.rvmesh",
+   "color": [
+    0.2,
+    0.2,
+    0.2,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "th_medial",
+   "resource": "meshes/18_th_medial.rvmesh",
+   "color": [
+    0.2,
+    0.2,
+    0.2,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "th_distal",
+   "resource": "meshes/19_th_distal.rvmesh",
+   "color": [
+    0.2,
+    0.2,
+    0.2,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "th_tip",
+   "resource": "meshes/20_th_tip.rvmesh",
+   "color": [
+    0.9,
+    0.9,
+    0.9,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  }
+ ],
+ "clips": {
+  "sweep": {
+   "resource": "clips/sweep.rmr",
+   "kind": "sweep",
+   "frames": 100,
+   "fps": 20.0,
+   "loop": true,
+   "label": "sweep"
+  },
+  "pose": {
+   "resource": "clips/pose.rmr",
+   "kind": "pose",
+   "frames": 1,
+   "fps": 1.0,
+   "loop": true,
+   "label": "pose"
+  }
+ },
+ "defaultClip": "sweep",
+ "statistics": {
+  "vertices": 16410,
+  "triangles": 19978
+ }
+}

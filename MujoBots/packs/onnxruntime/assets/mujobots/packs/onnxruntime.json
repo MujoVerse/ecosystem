@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "id": "onnxruntime",
+  "version": "1.31.1",
+  "name": {"en": "MujoBots ONNX Runtime", "zh": "MujoBots ONNX Runtime"},
+  "license": "MIT",
+  "robots": [],
+  "exhibits": [],
+  "files": [
+    {
+      "glob": "packs/onnxruntime.json",
+      "spdx": "MIT",
+      "notice": "packs/ONNX-RUNTIME-LICENSE",
+      "holder": "Microsoft Corporation / MujoVerse contributors"
+    },
+    {
+      "glob": "packs/ONNX-RUNTIME-LICENSE",
+      "spdx": "MIT",
+      "notice": "packs/ONNX-RUNTIME-LICENSE",
+      "holder": "Microsoft Corporation"
+    }
+  ],
+  "fabric": {
+    "id": "mujobots_onnxruntime",
+    "depends": {"mujobots": "=0.5.1-rc.1", "fabricloader": ">=0.16.10"}
+  },
+  "jars": [{"file": "META-INF/jars/onnxruntime-1.31.1.jar"}],
+  "provenance": "provenance.json"
+}

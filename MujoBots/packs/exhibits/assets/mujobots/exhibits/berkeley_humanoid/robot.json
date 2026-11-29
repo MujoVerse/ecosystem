@@ -1,0 +1,209 @@
+{
+ "format": "mujobots-exhibit",
+ "version": 1,
+ "id": "berkeley_humanoid",
+ "name": "Berkeley Humanoid",
+ "nameZh": "伯克利人形机器人",
+ "maker": "Hybrid Robotics Lab, UC Berkeley",
+ "year": 2024,
+ "category": "biped",
+ "dof": 12,
+ "heightMetres": 0.825,
+ "blurb": "A mid-size, low-cost legged research robot built for learning-based locomotion control.",
+ "blurbZh": "一款面向基于学习的运动控制研究的中等尺寸低成本腿足机器人。",
+ "licenseSpdx": "BSD-3-Clause",
+ "licenseFile": "LICENSE",
+ "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/berkeley_humanoid",
+ "sourceCommit": "98a70c569c4c1b6da467a20012f766ee1f8dc521",
+ "sourceModel": "mujoco_menagerie/berkeley_humanoid/berkeley_humanoid.xml",
+ "sourceModelSha256": "253d161d2928de8f69920b9d3c7467a6b28cf0c0257b233b8bfefc474ca17e71",
+ "coordinateTransform": "MuJoCo (x,y,z) -> Minecraft (x,z,-y); link poses relative to root",
+ "bodies": [
+  "torso",
+  "ll_hr",
+  "ll_haa",
+  "ll_hfe",
+  "ll_kfe",
+  "ll_ffe",
+  "ll_faa",
+  "lr_hr",
+  "lr_haa",
+  "lr_hfe",
+  "lr_kfe",
+  "lr_ffe",
+  "lr_faa"
+ ],
+ "meshes": [
+  {
+   "body": "torso",
+   "resource": "meshes/00_torso.rvmesh",
+   "color": [
+    0.3,
+    0.3,
+    0.3,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "ll_hr",
+   "resource": "meshes/01_ll_hr.rvmesh",
+   "color": [
+    0.3,
+    0.3,
+    0.3,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "ll_haa",
+   "resource": "meshes/02_ll_haa.rvmesh",
+   "color": [
+    0.3,
+    0.3,
+    0.3,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "ll_hfe",
+   "resource": "meshes/03_ll_hfe.rvmesh",
+   "color": [
+    0.3,
+    0.3,
+    0.3,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "ll_kfe",
+   "resource": "meshes/04_ll_kfe.rvmesh",
+   "color": [
+    0.3,
+    0.3,
+    0.3,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "ll_ffe",
+   "resource": "meshes/05_ll_ffe.rvmesh",
+   "color": [
+    0.3,
+    0.3,
+    0.3,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "ll_faa",
+   "resource": "meshes/06_ll_faa.rvmesh",
+   "color": [
+    0.3,
+    0.3,
+    0.3,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "lr_hr",
+   "resource": "meshes/07_lr_hr.rvmesh",
+   "color": [
+    0.3,
+    0.3,
+    0.3,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "lr_haa",
+   "resource": "meshes/08_lr_haa.rvmesh",
+   "color": [
+    0.3,
+    0.3,
+    0.3,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "lr_hfe",
+   "resource": "meshes/09_lr_hfe.rvmesh",
+   "color": [
+    0.3,
+    0.3,
+    0.3,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "lr_kfe",
+   "resource": "meshes/10_lr_kfe.rvmesh",
+   "color": [
+    0.3,
+    0.3,
+    0.3,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "lr_ffe",
+   "resource": "meshes/11_lr_ffe.rvmesh",
+   "color": [
+    0.3,
+    0.3,
+    0.3,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  },
+  {
+   "body": "lr_faa",
+   "resource": "meshes/12_lr_faa.rvmesh",
+   "color": [
+    0.3,
+    0.3,
+    0.3,
+    1.0
+   ],
+   "metallic": 0.2,
+   "smoothness": 0.45
+  }
+ ],
+ "clips": {
+  "pose": {
+   "resource": "clips/pose.rmr",
+   "kind": "pose",
+   "frames": 1,
+   "fps": 1.0,
+   "loop": true,
+   "label": "pose"
+  }
+ },
+ "defaultClip": "pose",
+ "statistics": {
+  "vertices": 54034,
+  "triangles": 31592
+ }
+}

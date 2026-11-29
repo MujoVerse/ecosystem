@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "minearena",
+  "version": "${version}",
+  "name": "MineArena",
+  "icon": "assets/minearena/icon.png",
+  "description": "Extensible robot activities and RoboCup football with the official GameController.",
+  "authors": [
+    "MineArena contributors"
+  ],
+  "license": "Apache-2.0",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.minearena.MineArena"
+    ],
+    "client": [
+      "dev.minearena.client.MineArenaClient"
+    ],
+    "fabric-gametest": [
+      "dev.minearena.testing.FootballItemGameTests",
+      "dev.minearena.arena.ArenaMapGameTests",
+      "dev.minearena.testing.FootballGameTests",
+      "dev.minearena.testing.MatchLifecycleGameTests",
+      "dev.minearena.testing.FiveVsFiveGameTests",
+      "dev.minearena.testing.G1FootballGameTests",
+      "dev.minearena.testing.ChampionShowcaseGameTests",
+      "dev.minearena.testing.ChampionReviewGameTests"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "mujobots": "=0.5.1-rc.1",
+    "mujocraft": "=0.3.2-rc.1"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "minepilot",
+  "version": "${version}",
+  "name": "MinePilot",
+  "icon": "assets/minepilot/icon.png",
+  "description": "Player robot driving, FPV drone flight and Arena-style targeting for MujoBots.",
+  "authors": [
+    "MinePilot contributors"
+  ],
+  "license": "Apache-2.0",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.minepilot.MinePilot"
+    ],
+    "client": [
+      "dev.minepilot.client.MinePilotClient"
+    ],
+    "fabric-gametest": [
+      "dev.minepilot.testing.RobotDriveGameTests",
+      "dev.minepilot.testing.BridgeGameTests",
+      "dev.minepilot.testing.ChampionBridgeGameTests"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "minepilot.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "mujobots": "=0.5.1-rc.1",
+    "mujobots_drone_control_v1": "*",
+    "mujobots_football_api_v1": "*",
+    "mujobots_football_options_v1": "*",
+    "mujocraft": "=0.3.2-rc.1"
+  }
+}

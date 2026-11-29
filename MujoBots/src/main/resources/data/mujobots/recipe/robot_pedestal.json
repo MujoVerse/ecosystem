@@ -1,0 +1,3 @@
+{"type":"minecraft:crafting_shaped","category":"redstone","pattern":["SSS","IRI","DDD"],
+ "key":{"S":{"item":"minecraft:smooth_stone_slab"},"I":{"item":"minecraft:iron_ingot"},"R":{"item":"minecraft:redstone"},"D":{"item":"minecraft:polished_deepslate"}},
+ "result":{"id":"mujobots:robot_pedestal","count":2}}

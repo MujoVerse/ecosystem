@@ -1,0 +1,24 @@
+{
+  "version": "1.31.1-mvrc.1",
+  "libraries": [
+    {
+      "coordinate": "com.microsoft.onnxruntime:onnxruntime:1.31.1",
+      "file": "META-INF/jars/onnxruntime-1.31.1.jar",
+      "metadata": {
+        "schemaVersion": 1,
+        "id": "com_microsoft_onnxruntime_onnxruntime",
+        "version": "1.31.1",
+        "name": "ONNX Runtime",
+        "license": "MIT",
+        "environment": "*"
+      },
+      "exclude": [
+        "**/*.dSYM/**",
+        "ai/onnxruntime/native/linux-aarch64/**",
+        "META-INF/*.SF",
+        "META-INF/*.RSA",
+        "META-INF/*.DSA"
+      ]
+    }
+  ]
+}

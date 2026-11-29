@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "robomuseum",
+  "version": "${version}",
+  "name": "RoboMuseum · 人形运控博物馆",
+  "description": "An interactive G1 motion-control museum: recorded exhibits and one on-demand physical robot.",
+  "authors": [
+    "zgdllt"
+  ],
+  "license": "Apache-2.0",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.robomuseum.RoboMuseum"
+    ],
+    "client": [
+      "dev.robomuseum.client.MuseumClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "mujobots": "=0.5.1-rc.1",
+    "mujocraft": "=0.3.2-rc.1",
+    "mujobots_g1": "=0.5.1-rc.1"
+  }
+}
